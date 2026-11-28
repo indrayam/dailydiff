@@ -63,8 +63,12 @@
     document.getElementById("masthead-story-count").textContent = countLabel;
 
     const updated = document.getElementById("masthead-updated");
-    if (updated) {
-      const updatedAt = new Date();
+    // Show a publish time only when the edition supplies one (an ISO 8601
+    // "updated" field); the reader's clock says nothing about the edition.
+    const updatedAt = edition.updated ? new Date(edition.updated) : null;
+    const hasUpdated = Boolean(updatedAt) && !isNaN(updatedAt);
+    if (updated) updated.hidden = !hasUpdated;
+    if (updated && hasUpdated) {
       updated.textContent =
         "Updated " +
         updatedAt.toLocaleTimeString("en-US", {

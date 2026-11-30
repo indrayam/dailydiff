@@ -1,696 +1,692 @@
 {
-  "date": "2026-11-29",
-  "weekday": "Sunday",
-  "title": "The Daily Diff",
-  "stories": [
-    {
-      "id": "grok-bot-cyber-week-agent-orders",
-      "kicker": "AGENTS",
-      "headline": "Grok Bot handled about 20% of agent-placed Cyber Week orders on Forter's network, edging past ChatGPT",
-      "why_read": "Agentic shopping just went from demo to measurable share of real checkouts, and the agent you use every day is leading the tally.",
-      "body": [
-        "X's news summary of Forter data says Grok Bot managed roughly 20% of autonomous purchases on Forter's fraud-prevention network during Cyber Week 2026, ahead of ChatGPT at 18%. Agent-placed orders grew more than 112 times year over year, and the average agentic basket came in at $224, higher than typical orders.",
-        "Elon Musk used the moment to repeat his advice for building bot teams: specialized bots under a manager bot, organized like a company. Treat the share figures as one vendor's network rather than the whole market, but the direction is hard to miss, especially in the same week Amazon is fighting to keep shopping agents off its site."
-      ],
-      "authors": [
-        "X News"
-      ],
-      "source": "x",
-      "source_url": "https://x.com/i/trending/2126772754653618548",
-      "discuss_url": "https://x.com/i/trending/2126772754653618548",
-      "interests": [
-        "ai",
-        "agents"
-      ],
-      "lead": true,
-      "source_label": "X",
-      "featured": false
-    },
-    {
-      "id": "cybercab-dallas-150-sq-mi-florida",
-      "kicker": "ROBOTAXI",
-      "headline": "Dallas Cybercab riders report sub-two-minute waits as the service area grows 83% and Cybercabs are spotted rolling toward Florida",
-      "why_read": "Ten days into public Cybercab rides in Dallas, the geofence is already much bigger and the next city looks to be in Florida.",
-      "body": [
-        "Tesla opened public Cybercab rides in Dallas on November 19: two-seaters with no steering wheel or pedals. X's news summary says riders describe waits under two minutes and smooth drives, and the service area has grown 83 percent to about 150 square miles. One rider called it a game-changer for errands.",
-        "A separate summary says Cybercabs were photographed in River Ranch, Florida, on a route that could lead toward Miami. That matches what happened before the Texas Cybercab launches. Tesla already runs Model Y robotaxis in Miami, Orlando and Tampa, so Cybercab would join an existing operation there, not open a new market."
-      ],
-      "authors": [
-        "X News"
-      ],
-      "source": "x",
-      "source_url": "https://x.com/i/trending/2126923878660473158",
-      "discuss_url": "https://x.com/i/trending/2126718790612222241",
-      "interests": [
-        "tesla",
-        "robotaxi"
-      ],
-      "lead": true,
-      "source_label": "X",
-      "featured": false
-    },
-    {
-      "id": "fed-3t-hidden-ai-commitments",
-      "kicker": "AI CAPEX",
-      "headline": "The Fed's stability report counts about $3 trillion in off-balance-sheet AI commitments at seven big tech firms",
-      "why_read": "The AI buildout's real leverage isn't in the debt line. The Fed's numbers show how much is in leases and guarantees instead.",
-      "body": [
-        "According to X's summary of the Federal Reserve's November Financial Stability Report, Amazon, Alphabet, Broadcom, Meta, Microsoft, Nvidia and Oracle together hold more than $1 trillion in signed data center leases that haven't started yet, plus over $2 trillion in guarantees and contracts. That compares with about $800 billion in recorded debt across the same companies.",
-        "The summary notes that the Fed attaches caveats to these figures, but for anyone watching chip and inference demand they put a number on how much future capacity is already promised. If the AI trade cools, this is where the stress would show first."
-      ],
-      "authors": [
-        "X News"
-      ],
-      "source": "x",
-      "source_url": "https://x.com/i/trending/2126763157620507060",
-      "discuss_url": "https://x.com/i/trending/2126763157620507060",
-      "interests": [
-        "ai",
-        "chips"
-      ],
-      "featured": true,
-      "source_label": "X",
-      "lead": false
-    },
-    {
-      "id": "terafab-texas-chip-campus",
-      "kicker": "TERAFAB",
-      "headline": "New images show Tesla and SpaceX's 10,000-acre Terafab chip campus taking shape in Texas",
-      "why_read": "Musk is trying to bring chipmaking in-house at fab scale, and the first-phase numbers are big enough to matter for Texas.",
-      "body": [
-        "X's news summary says Tesla and SpaceX are building what they bill as the world's largest chip manufacturing site on 10,000 acres. Phase 1 is listed at $16.8 billion, more than 100 million square feet and about 3,000 jobs. Recent photos show cleared land, early buildings and layouts that look like datacenters, with heavy construction traffic around the site.",
-        "The stated goal is useful production by late 2028. That's a long runway for a fab, so watch for equipment orders and process-partner news more than renderings. With merger talks between the two companies also in the air, Terafab is one more shared asset on the table."
-      ],
-      "authors": [
-        "X News"
-      ],
-      "source": "x",
-      "source_url": "https://x.com/i/trending/2126827323320103364",
-      "discuss_url": "https://x.com/i/trending/2126827323320103364",
-      "interests": [
-        "tesla",
-        "space",
-        "chips"
-      ],
-      "featured": true,
-      "source_label": "X",
-      "lead": false
-    },
-    {
-      "id": "ai-labs-crypto-math-rumors",
-      "kicker": "CRYPTOGRAPHY",
-      "headline": "Scott Aaronson relays well-attested rumors that AI labs have made major progress on math that underpins cryptography",
-      "why_read": "If even part of this is true, the timeline for moving off today's public-key crypto just got shorter. That's a systems problem, not a sci-fi one.",
-      "body": [
-        "X's news summary says Scott Aaronson has reported well-attested rumors that AI labs have made bombshell progress on math problems central to cryptography, with speculation that secure banking, diplomatic and email traffic could become decryptable within months. Online reaction mixed real security worry with simulation-theory jokes.",
-        "Nothing has been published, so treat this as unconfirmed. The practical takeaway still holds: inventory where RSA and elliptic-curve keys protect long-lived secrets, and see how far your stack is from post-quantum or hybrid schemes. Moving crypto takes years, and rumors like this are a cheap prompt to start."
-      ],
-      "authors": [
-        "X News"
-      ],
-      "source": "x",
-      "source_url": "https://x.com/i/trending/2126923881332330798",
-      "discuss_url": "https://x.com/i/trending/2126923881332330798",
-      "interests": [
-        "ai",
-        "security",
-        "math"
-      ],
-      "featured": true,
-      "source_label": "X",
-      "lead": false
-    },
-    {
-      "id": "fp64-from-int8-blackwell",
-      "kicker": "NUMERICS",
-      "headline": "ETH Zurich shows INT8, FP8 and FP4 tensor cores emulating FP64 matrix math up to 83 times faster than native FP64 on B300",
-      "why_read": "GPUs are cutting double precision to make room for AI formats. This paper shows scientific computing can ride those low-precision units instead of losing out.",
-      "body": [
-        "Pratyai Mazumder, Alexandru Calotoiu and Torsten Hoefler treat the Ozaki-scheme family, which rebuilds FP64 matrix products from low-precision GEMMs using residues modulo coprime moduli, as one combinatorial problem: pick the moduli and methods that need the fewest low-precision multiplies. The result includes the first FP6 schemes, an FP8 scheme that beats earlier ones, and an FP4 scheme they prove optimal within a stated range.",
-        "On three Blackwell GPUs their INT8, FP8 and FP4 schemes ran faster than native FP64, up to 83 times on B300. It pairs well with another arXiv paper also on the HN front page, Guy Lemieux and Michael Overton's survey 'The Rise of Low Precision Floating Point,' which explains how we moved from the 32/64-bit IEEE world to today's zoo of small formats."
-      ],
-      "authors": [
-        "Pratyai Mazumder",
-        "Alexandru Calotoiu",
-        "Torsten Hoefler"
-      ],
-      "source": "hn",
-      "source_url": "https://arxiv.org/abs/2609.37693",
-      "discuss_url": "https://news.ycombinator.com/item?id=50685643",
-      "interests": [
-        "science",
-        "chips",
-        "math"
-      ],
-      "featured": true,
-      "source_label": "HN",
-      "lead": false
-    },
-    {
-      "id": "amazon-bans-ai-shopping-agents",
-      "kicker": "AGENT COMMERCE",
-      "headline": "Daniel Vassallo argues Amazon blocks AI shopping agents because it is really an ad company",
-      "why_read": "The fight over whether agents can shop for you will decide whether storefronts stay ad businesses. Amazon just picked a side.",
-      "body": [
-        "Daniel Vassallo's take: if you can't understand why Amazon is banning AI agents from its site, remember that Amazon is basically an ad company. An agent that buys the right product without scrolling past sponsored listings skips the part of the funnel that makes the money.",
-        "The post he quoted makes the historical comparison: Amazon blocking shopping agents is like brick-and-mortar bookstores refusing to open online stores 30 years ago. Put that next to Grok Bot's share of Cyber Week agent orders and you have the tension in one week. Agents are already buying things, and the biggest store is betting it can stay off that path."
-      ],
-      "authors": [
-        "Daniel Vassallo"
-      ],
-      "source": "x",
-      "source_url": "https://x.com/dvassallo/status/2126748739905949752",
-      "discuss_url": "https://x.com/dvassallo/status/2126748739905949752",
-      "interests": [
-        "ai",
-        "agents"
-      ],
-      "featured": true,
-      "source_label": "X",
-      "lead": false
-    },
-    {
-      "id": "tesla-semi-charge-180-vs-850",
-      "kicker": "ENERGY",
-      "headline": "Charging a Tesla Semi near Chicago costs about $180 versus $850+ to fill a diesel day-cab, per Sawyer Merritt",
-      "why_read": "Fuel is the biggest operating line for trucking, and an 80% cut is the kind of number fleet managers act on.",
-      "body": [
-        "Sawyer Merritt says a full charge for a Tesla Semi near Chicago costs about $180, while filling a regional or day-cab diesel semi costs $850 or more, roughly 80% less for energy. He adds that lower maintenance widens the total-cost-of-ownership gap further.",
-        "The figure is one location and one price snapshot, and electricity and diesel prices both move. Still, it's the economics Tesla has argued since the Semi was unveiled, and it now shows up in real charging sessions people are posting from the road."
-      ],
-      "authors": [
-        "Sawyer Merritt"
-      ],
-      "source": "x",
-      "source_url": "https://x.com/SawyerMerritt/status/2126887151702851841",
-      "discuss_url": "https://x.com/SawyerMerritt/status/2126887151702851841",
-      "interests": [
-        "tesla",
-        "energy"
-      ],
-      "featured": true,
-      "source_label": "X",
-      "lead": false
-    },
-    {
-      "id": "google-more-spacex-compute",
-      "kicker": "COMPUTE",
-      "headline": "Google wants more SpaceX compute on top of a $920M-a-month GPU deal, Musk says",
-      "why_read": "A hyperscaler renting from SpaceX, and coming back for more, says a lot about who can stand up GPUs fastest right now.",
-      "body": [
-        "X's news summary says SpaceX already supplies Google with about 110,000 Nvidia GPUs under a $920 million-a-month deal that runs through mid-2029, and Musk said Google has asked for more capacity. The Colossus 2 site in Memphis is targeting 1.2 million Nvidia Blackwell GPUs by year-end.",
-        "A companion summary puts SpaceX's installed AI compute at about 3 GW now, up from 1.7 GW at the end of September, with 10 to 13 GW more planned by 2027 across Memphis, Starbase and Arizona. It includes leasing all of Colossus 1's 220,000 GPUs to Anthropic. Musk's 'hyposcalers' jab at slower cloud builders this week comes from these numbers."
-      ],
-      "authors": [
-        "X News"
-      ],
-      "source": "x",
-      "source_url": "https://x.com/i/trending/2126507329294123367",
-      "discuss_url": "https://x.com/i/trending/2126960252071645203",
-      "interests": [
-        "space",
-        "ai",
-        "chips"
-      ],
-      "source_label": "X",
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "huang-amodei-open-weights",
-      "kicker": "OPEN WEIGHTS",
-      "headline": "Jensen Huang backs open-weight models while Dario Amodei warns of misuse, and investors see a market split",
-      "why_read": "Whether frontier-class weights stay downloadable decides what you can run on your own hardware, and the chip and lab bosses disagree in public.",
-      "body": [
-        "According to X's news summary, Nvidia's Jensen Huang is arguing for publicly released model weights, which give developers flexibility and lower costs and also drive demand for Nvidia chips. Anthropic's Dario Amodei worries that open models can be misused for things like bioweapons or cyberattacks and prefers controlled access through APIs.",
-        "Investors quoted in the summary think the divide could reshape AI markets, with open models squeezing API pricing. For local-LLM people the stakes are simple: the Huang camp keeps the frontier within reach of a homelab, and the Amodei camp keeps it behind an endpoint."
-      ],
-      "authors": [
-        "X News"
-      ],
-      "source": "x",
-      "source_url": "https://x.com/i/trending/2126855303165853801",
-      "discuss_url": "https://x.com/i/trending/2126855303165853801",
-      "interests": [
-        "ai",
-        "open-source",
-        "chips"
-      ],
-      "source_label": "X",
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "gemini-4-neon-developers",
-      "kicker": "MODELS",
-      "headline": "Developers are switching daily work to Gemini 4 Neon, and Bindu Reddy's model-per-task list puts it first for coding",
-      "why_read": "A quick read on where the coding-model crowd is moving this week, plus one practitioner's routing table you can steal.",
-      "body": [
-        "X's news summary says Google's Gemini 4 Neon reached third on key benchmarks within weeks, just behind the top Claude models, and that developers praise its writing, clear explanations and handling of complex tasks. Some have moved off Claude Opus for everyday work. DeepMind's Koray Kavukcuoglu is credited in the summary for the push.",
-        "Bindu Reddy's 'use the best model for the task' list makes it concrete: Neon for coding and ML research, Opus 5.5 for design, Fable for agentic coding, Luna for personal agents, Astra 6 for browser use, Sol 6.1 for chatbots, ElevenLabs for voice agents, and SeaDance 2.5 for video with Neon directing. She also warns that Sol 6.2 and Astra 6.2 will waste your time."
-      ],
-      "authors": [
-        "X News",
-        "Bindu Reddy"
-      ],
-      "source": "x",
-      "source_url": "https://x.com/i/trending/2126968699169227083",
-      "discuss_url": "https://x.com/bindureddy/status/2126744618213540215",
-      "interests": [
-        "ai"
-      ],
-      "source_label": "X",
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "sweeney-model-degradation-sabotage",
-      "kicker": "AI POLICY",
-      "headline": "Tim Sweeney: quietly degrading a model on tasks that compete with the vendor is sabotage",
-      "why_read": "If you build coding tools on someone else's model, the line Sweeney draws, disclosed refusal versus hidden degradation, is the one to watch.",
-      "body": [
-        "Replying on X to @edwinarbus, Tim Sweeney wrote that silently degrading a model's capabilities on developer tasks that compete with the model maker's own work is sabotage, 'the straight up definition.' He called it different from prompt refusals that openly disclose an anticompetitive purpose, which he called 'merely shitty.'",
-        "The post reached the Hacker News front page. For teams building on a vendor's model in a product that competes with that vendor, the practical question is detection: keep your own regression evals pinned to fixed model versions so you can spot drops you can't explain."
-      ],
-      "authors": [
-        "Tim Sweeney"
-      ],
-      "source": "hn",
-      "source_url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-      "discuss_url": "https://news.ycombinator.com/item?id=50678901",
-      "interests": [
-        "ai"
-      ],
-      "source_label": "HN",
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "antigravity-custom-agent-4x-quota",
-      "kicker": "AI CODING",
-      "headline": "Antigravity CLI 1.5.17 charged custom ACP agents exactly 4x the Gemini quota per token",
-      "why_read": "A clean, reproducible billing regression in an AI coding CLI, and a reminder to measure quota yourself before you trust a release.",
-      "body": [
-        "A GitHub issue against google-antigravity/antigravity-cli reports that starting in agy 1.5.17, running agy acp with a custom agent used exactly 4.00 times the Gemini weekly and 5-hour quota per token compared with 1.5.16, for the same agent, model and prompt. The default agent's usage didn't change, and the release notes didn't mention any multiplier.",
-        "The reporter's reproduction is a good template: a no-tools custom agent, quota read with agy -p \"/usage\" until two reads agree, and one turn through a minimal stdio ACP client on Gemini 4 Neon (XHigh). The issue is now closed. If you run custom agents through ACP, check your usage before and after updating."
-      ],
-      "authors": [
-        "mascarenhas"
-      ],
-      "source": "hn",
-      "source_url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "discuss_url": "https://news.ycombinator.com/item?id=50686688",
-      "interests": [
-        "ai",
-        "systems"
-      ],
-      "source_label": "HN",
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "agent-desktop-fleet-40-microvms",
-      "kicker": "OPEN SOURCE",
-      "headline": "Agent Desktop Fleet runs 40 sandboxed Firefox desktops on one 24GB MacBook Pro",
-      "why_read": "Computer-use agents need cheap, disposable desktops. This open-source project boots one in under a second on a laptop.",
-      "body": [
-        "Agent Desktop Fleet (adf) uses lightweight sandboxed microVMs to run separate Linux desktops with Firefox. The demo shows 40 of them at once on a 24GB MacBook Pro with 8.4GB of RAM still free. Each desktop starts in about 0.8 seconds, and screenshots from all 40 come back in under a second.",
-        "It also works as a Claude Code plugin and has a human-takeover mode, so you can step into a desktop when an agent gets stuck. For anyone testing browser agents against many sessions, it's a cheaper and more isolated option than a cloud VM per run."
-      ],
-      "authors": [
-        "bebu"
-      ],
-      "source": "x",
-      "source_url": "https://x.com/bebuu_ai/status/2126690755968483349",
-      "discuss_url": "https://x.com/bebuu_ai/status/2126690755968483349",
-      "interests": [
-        "ai",
-        "systems",
-        "open-source"
-      ],
-      "source_label": "X",
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "npx-skills-update",
-      "kicker": "AGENT SKILLS",
-      "headline": "If you installed agent skills with npx skills, run npx skills update -g -y now",
-      "why_read": "Skills go stale quietly. One command, and one weekly cron, keeps every agent on the current version.",
-      "body": [
-        "Trevin Chow's reminder: anyone who has installed agent skills with npx skills is probably further behind than they think. Global installs update with npx skills update -g -y. For repo-level installs, run the same command in each repo without -g.",
-        "He suggests automating it weekly. On a setup where Cursor, Codex and Claude Code all read skills from one canonical folder, a single scheduled update keeps every tool on the same version."
-      ],
-      "authors": [
-        "Trevin Chow"
-      ],
-      "source": "x",
-      "source_url": "https://x.com/trevin/status/2126763992949600286",
-      "discuss_url": "https://x.com/trevin/status/2126763992949600286",
-      "interests": [
-        "ai",
-        "systems"
-      ],
-      "source_label": "X",
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "cybertruck-production-end-campaign",
-      "kicker": "TESLA",
-      "headline": "Owners launch #savethecybertruck after Musk says Giga Texas Cybertruck production ends by summer 2027",
-      "why_read": "Cybercab is getting the line space, and the Cybertruck's fans are making a last public case for keeping it.",
-      "body": [
-        "X's news summary says Musk announced plans to stop Cybertruck production at Gigafactory Texas by summer 2027 to make room for Cybercab robotaxis. Owners answered with a #savethecybertruck campaign, posting photos of their trucks hauling, towing and off-roading.",
-        "The numbers explain the decision: about 20,000 Cybertrucks delivered in the U.S. in 2025, against early forecasts of 250,000 a year. Owners still praise the truck, but at Tesla line capacity now goes to whatever scales autonomy."
-      ],
-      "authors": [
-        "X News"
-      ],
-      "source": "x",
-      "source_url": "https://x.com/i/trending/2126629199427649660",
-      "discuss_url": "https://x.com/i/trending/2126629199427649660",
-      "interests": [
-        "tesla"
-      ],
-      "source_label": "X",
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "mueller-bury-starship-moon",
-      "kicker": "MOON BASE",
-      "headline": "Tom Mueller: tip a Starship over and bury it to get livable Moon space fast",
-      "why_read": "A Merlin designer's quick take on lunar habitats: reuse the tanks, add a meter of regolith, done.",
-      "body": [
-        "Tom Mueller, SpaceX's founding propulsion lead, says the quickest route to livable volume on the Moon may be to tip a Starship over, open the tanks into living space, lower it into a trench, pressurize it and bury it. About a meter of regolith would block radiation, which he says is worse on the Moon than on Mars because there's no atmosphere at all.",
-        "It's an engineer's shortcut rather than a NASA plan, but it fits the logic of a fully reusable fleet: some ships may be worth more as buildings than as returning vehicles."
-      ],
-      "authors": [
-        "Ti Morse"
-      ],
-      "source": "x",
-      "source_url": "https://x.com/ti_morse/status/2126503899985281099",
-      "discuss_url": "https://x.com/ti_morse/status/2126503899985281099",
-      "interests": [
-        "space",
-        "science"
-      ],
-      "source_label": "X",
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "permitting-reform-baaja",
-      "kicker": "PERMITTING",
-      "headline": "IFP's Alec Stapp says this week's BAAJA vote is now-or-never for permitting reform",
-      "why_read": "Environmental review blocks more clean energy than fossil projects. If you care about grid, solar and transmission buildout, this vote matters.",
-      "body": [
-        "In a Noahpinion guest post, Alec Stapp of the Institute for Progress argues that this week's BAAJA vote is a pivotal moment for permitting reform. @ramez, sharing it, put the stakes plainly: environmental review is used far more often to cancel clean energy projects than fossil ones, so fixing it helps the energy transition.",
-        "Data centers, transmission lines and new generation all wait in the same permitting queue. Read the post for what the vote covers and why its backers think another window may not open soon."
-      ],
-      "authors": [
-        "Alec Stapp"
-      ],
-      "source": "web",
-      "source_url": "https://www.noahpinion.blog/p/its-now-or-never-for-permitting-reform",
-      "discuss_url": "https://x.com/Noahpinion/status/2126728326429708322",
-      "interests": [
-        "energy"
-      ],
-      "source_label": "Web",
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "texas-lifts-data-center-freeze",
-      "kicker": "TEXAS",
-      "headline": "Texas lifts its freeze on more than 1,800 data center projects",
-      "why_read": "Texas is where much of the AI power buildout is landing. Lifting the freeze reopens a big queue of projects.",
-      "body": [
-        "Polymarket flagged it as breaking news: Texas has lifted its freeze on more than 1,800 data center projects. The post doesn't say which agency acted or what conditions came with the lift, so check the grid operator's and state filings before reading too much into it.",
-        "Either way, it matters for Austin-area power, for the big campuses on Tesla's and SpaceX's side of the state, and for anyone tracking how fast new AI capacity can plug in."
-      ],
-      "authors": [
-        "Polymarket"
-      ],
-      "source": "x",
-      "source_url": "https://x.com/Polymarket/status/2126418927349887487",
-      "discuss_url": "https://x.com/Polymarket/status/2126418927349887487",
-      "interests": [
-        "energy",
-        "ai"
-      ],
-      "source_label": "X",
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "pocketbase-leaves-github",
-      "kicker": "OPEN SOURCE",
-      "headline": "PocketBase moves development off GitHub to its author's own site, with no mirror",
-      "why_read": "A popular single-binary backend now lives off GitHub. If you depend on it, your release and security watch just broke.",
-      "body": [
-        "Gani Georgiev pinned an issue saying PocketBase has moved to ganigeorgiev.com/pocketbase/pocketbase and that new development happens only there. He won't maintain a GitHub mirror, and anyone watching for releases or security updates has to resubscribe at the new location.",
-        "The move landed on the Hacker News front page this weekend. Whatever the reason, the practical step is the same: update dependency sources, release watchers and Renovate or Dependabot rules that assume a GitHub origin."
-      ],
-      "authors": [
-        "Gani Georgiev"
-      ],
-      "source": "hn",
-      "source_url": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "discuss_url": "https://news.ycombinator.com/item?id=50682659",
-      "interests": [
-        "systems",
-        "open-source"
-      ],
-      "source_label": "HN",
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "gmail-send-as-ends-2027",
-      "kicker": "EMAIL",
-      "headline": "Gmail drops 'Send as' for addresses it doesn't host in January 2027, breaking the Cloudflare Email Routing trick",
-      "why_read": "If your custom-domain mail is Cloudflare forwarding into Gmail, your replies will start going out from @gmail.com.",
-      "body": [
-        "Tom Baker at EmailFast explains that from January 2027 Gmail stops letting you send as addresses it doesn't host. That includes any custom-domain address Cloudflare Email Routing forwards into Gmail. Forwarding keeps working, but replies would leave from your @gmail.com address.",
-        "His options for keeping replies as you@yourdomain.com include sending through Cloudflare Email Sending's SMTP server from a desktop mail app, moving the domain to a mailbox host, or running an inbox inside your own Cloudflare account. Worth sorting out before the January cutoff."
-      ],
-      "authors": [
-        "Tom Baker"
-      ],
-      "source": "hn",
-      "source_url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "discuss_url": "https://news.ycombinator.com/item?id=50681509",
-      "interests": [
-        "systems"
-      ],
-      "source_label": "HN",
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "wordpress-eol-php",
-      "kicker": "PHP",
-      "headline": "More than half of self-hosted WordPress sites will run end-of-life PHP by January",
-      "why_read": "A big share of the web is about to run unsupported PHP, and whether it's patched depends on your host's quiet backporting.",
-      "body": [
-        "Adam Greenough's analysis of WordPress.org figures back to 2015: about a third of self-hosted WordPress sites already run PHP versions the PHP project no longer fixes, and PHP 8.2, the second most popular version, joins them when support ends December 31. PHP 7.4 still sits on 14% of sites.",
-        "The catch is that the numbers can't show which sites are patched. Hosts, Linux distributions and support services often keep fixing old versions. The PHP project made an exception for October's PHP2Shell bugs but not November's fixes, which came from distributions and community repos instead."
-      ],
-      "authors": [
-        "Adam Greenough"
-      ],
-      "source": "hn",
-      "source_url": "https://adamgreenough.net/blog/wordpress-php-versions/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50683972",
-      "interests": [
-        "systems",
-        "security"
-      ],
-      "source_label": "HN",
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "rustc-next-trait-solver",
-      "kicker": "RUST",
-      "headline": "Rust's next trait solver lands in 1.102.0 after a long performance push",
-      "why_read": "A beginner-friendly look at one of the hardest compiler rewrites in Rust, and why speed was the last blocker.",
-      "body": [
-        "The author, who works on the new trait solver daily, wrote up a EuroRust 2026 talk explaining what a trait solver is, why rustc has been replacing its old one, and why performance was the main blocker before stabilizing. The new solver will finally ship in Rust 1.102.0.",
-        "The post starts from the basics and assumes no prior knowledge, so it's a good way into compiler internals that usually get discussed in jargon. A video of the October 15 talk is linked if you'd rather watch."
-      ],
-      "authors": [
-        "jdonszelmann"
-      ],
-      "source": "hn",
-      "source_url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-      "discuss_url": "https://news.ycombinator.com/item?id=50641990",
-      "interests": [
-        "systems"
-      ],
-      "source_label": "HN",
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "postgres-19-upgrade-gains",
-      "kicker": "DATABASES",
-      "headline": "PostgreSQL 19 cuts foreign-key bulk inserts by 41% in a side-by-side test against 18.6",
-      "why_read": "Real measured upgrade wins, not release-note bullets, for a database you probably run somewhere.",
-      "body": [
-        "Rishi Goomar ran PostgreSQL 18.6 and 19.0 side by side. Inserting 100,000 rows into a table with a foreign key dropped from 202.0 ms to 119.0 ms (−41.1%), counting 250,000 missing IDs with NOT IN dropped from 51.1 ms to 38.6 ms (−24.5%), and plain inserts barely moved (−3.9%). Postgres 19 can check the parent's unique index directly for this kind of insert.",
-        "He notes the limits: warm, in-order parent keys; no partitioned parents or range-based temporal foreign keys; and deletes still need an index on the child's foreign key. The post also looks at how much of a pg_repack job 19's new native command can replace."
-      ],
-      "authors": [
-        "Rishi Goomar"
-      ],
-      "source": "hn",
-      "source_url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
-      "discuss_url": "https://news.ycombinator.com/item?id=50658063",
-      "interests": [
-        "systems"
-      ],
-      "source_label": "HN",
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "posit-arithmetic-gustafson",
-      "kicker": "MATH",
-      "headline": "Back on HN: Gustafson's case that posits beat IEEE floats at their own game",
-      "why_read": "With AI pushing number formats to 4 bits, the classic argument for a better real-number encoding is worth revisiting.",
-      "body": [
-        "John Gustafson's paper with Isaac Yonemoto introduced posits, a number format with tapered precision that spends more bits near 1 and fewer at the extremes. They argued it gives better accuracy and dynamic range than IEEE 754 floats of the same width, with simpler exception handling.",
-        "It resurfaced on Hacker News next to two new papers on low-precision arithmetic. As hardware vendors pile on FP8, FP6 and FP4 for inference, the question it raises is timely: if we're redesigning number formats anyway, are we picking the right ones?"
-      ],
-      "authors": [
-        "John L. Gustafson",
-        "Isaac Yonemoto"
-      ],
-      "source": "hn",
-      "source_url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
-      "discuss_url": "https://news.ycombinator.com/item?id=50685334",
-      "interests": [
-        "science",
-        "math"
-      ],
-      "source_label": "HN",
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "hair-dye-eeg-electrodes",
-      "kicker": "NEUROTECH",
-      "headline": "A conductive hair dye called eHAIR turns hair into part of a gel-free EEG interface",
-      "why_read": "Hair is the usual enemy of good EEG signals. This flips it into the electrode, which could make brain sensing far easier.",
-      "body": [
-        "IEEE Spectrum's Charles Q. Choi reports on researchers who developed eHAIR, a conductive dye that makes hair part of the recording interface for electroencephalography. Standard EEG needs electrodes stuck to the scalp, and hair gets in the way of skin contact and the signal, which is why gels and careful prep are usually needed.",
-        "If it holds up outside the lab, dyed hair could make EEG faster to set up and more comfortable for long recordings: sleep studies, epilepsy monitoring, or consumer brain-computer interfaces."
-      ],
-      "authors": [
-        "Charles Q. Choi"
-      ],
-      "source": "hn",
-      "source_url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
-      "discuss_url": "https://news.ycombinator.com/item?id=50659844",
-      "interests": [
-        "science"
-      ],
-      "source_label": "HN",
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "ai-jobless-world-poll",
-      "kicker": "AI + SOCIETY",
-      "headline": "Blue Rose poll: 65% of Americans oppose a world without work, and 58% would stop AI progress if they could",
-      "why_read": "The public isn't buying the abundance pitch yet, and that gap will shape AI policy whether builders like it or not.",
-      "body": [
-        "X's news summary of a Blue Rose Research poll of more than 2,000 adults: 65% oppose a jobless world, 67% view an AI-run future negatively, 72% reject legal rights for AI, and nearly 58% would stop AI progress if they could.",
-        "The online discussion focuses on practical questions, such as who the customers are if nobody has a paycheck. It's a useful counterweight to the 'a year left before the models do our jobs' mood in SF. Abundance has to show up as affordable living for most people before the politics will follow."
-      ],
-      "authors": [
-        "X News"
-      ],
-      "source": "x",
-      "source_url": "https://x.com/i/trending/2127008628196720912",
-      "discuss_url": "https://x.com/i/trending/2127008628196720912",
-      "interests": [
-        "ai"
-      ],
-      "source_label": "X",
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "india-nse-third-most-valuable",
-      "kicker": "INDIA",
-      "headline": "India's NSE becomes the world's third most valuable listed exchange operator, passing Nasdaq and the LSE",
-      "why_read": "A clean marker of how much capital now flows through Indian markets, alongside new calls that India's real output will pass America's within a decade.",
-      "body": [
-        "Kalshi flagged that India's National Stock Exchange is now the world's third most valuable listed exchange operator, ahead of Nasdaq and the London Stock Exchange.",
-        "Harsh Gupta Madhusudan went further in a widely shared post: by around the mid-2030s, India could overtake the United States in real production of goods and services. He says the weak rupee makes it feel like Groundhog Day, but the rise will be fast and almost nobody believes it yet."
-      ],
-      "authors": [
-        "Kalshi",
-        "Harsh Gupta Madhusudan"
-      ],
-      "source": "x",
-      "source_url": "https://x.com/Kalshi/status/2126365557200982512",
-      "discuss_url": "https://x.com/harshmadhusudan/status/2126857008943177962",
-      "interests": [
-        "india"
-      ],
-      "source_label": "X",
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "housing-1950-vs-2025",
-      "kicker": "ABUNDANCE",
-      "headline": "America started more homes in 1950 than in 2025, with less than half the population",
-      "why_read": "Two numbers that make the housing-affordability case better than any think piece.",
-      "body": [
-        "Brian Chesky's comparison: in 1950 the U.S. had 151 million people and 1.91 million housing starts. In 2025 it had 342 million people and 1.36 million starts. Per person, the country was building more than three times as much housing.",
-        "It fits the weekend's abundance theme. Permitting reform, faster buildouts and cheaper energy all come down to whether the country can build at 1950s speed again. Affordable living is the policy goal most people actually feel."
-      ],
-      "authors": [
-        "Brian Chesky"
-      ],
-      "source": "x",
-      "source_url": "https://x.com/bchesky/status/2126734407361036698",
-      "discuss_url": "https://x.com/bchesky/status/2126734407361036698",
-      "interests": [
-        "human-interest"
-      ],
-      "source_label": "X",
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "tiny-sfo-live-replica",
-      "kicker": "SHOW HN",
-      "headline": "Tiny SFO is a small live model of San Francisco's airport with real planes, trains and ATC",
-      "why_read": "A joyful little web toy: live ADS-B traffic, tower audio and easter eggs, made by one person.",
-      "body": [
-        "Eliot Hertenstein built Tiny SFO, a miniature live model of San Francisco International. Planes come from adsb.fi, flights from flysfo.com, ATIS from atis.info, runway lighting from FAA data and BART from its API. Caltrain uses timetable-estimated positions. You can search by flight number, callsign or tail number.",
-        "There's a collection page that saves the airline liveries you spot on the map, and plenty of hidden easter eggs. It's a good example of what one person can build on open data."
-      ],
-      "authors": [
-        "Eliot Hertenstein"
-      ],
-      "source": "hn",
-      "source_url": "https://tinysfo.com/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50681616",
-      "interests": [
-        "human-interest"
-      ],
-      "source_label": "HN",
-      "lead": false,
-      "featured": false
-    }
-  ]
+ "date": "2026-11-30",
+ "weekday": "Monday",
+ "title": "The Daily Diff",
+ "stories": [
+  {
+   "id": "anthropic-lattice-cryptanalysis-workshop",
+   "kicker": "CRYPTOGRAPHY",
+   "headline": "Andrew Curran says Anthropic presented a cryptanalysis breakthrough at a closed-door MIT workshop, and a new 21-member review group just went live",
+   "why_read": "If frontier models are starting to move the state of the art in breaking lattice math, every post-quantum migration plan just got a new threat model.",
+   "body": [
+    "Andrew Curran reports that a Nov. 17 invitation-only Lattice Frontier Workshop at MIT CSAIL, with NIST post-quantum standards specialists on a Day 1 panel about 'Responsible (Non)Disclosure', listed a Day 2 panel titled 'Understanding the Anthropic results' that has since been renamed 'Discussion.' He says a new 21-member Cryptography Incident Review Group went live with a 'Forthcoming statement' placeholder, and that all 14 named workshop organizers, hosts and speakers are founding members.",
+    "He quotes workshop host Vinod Vaikuntanathan saying cryptography has leaned on human failure to break systems as evidence of security, and that its future 'cannot depend solely on the hope that our existing assumptions survive AI.' Curran's own read is an advance in lattice or related cryptanalysis without a practical attack on deployed systems yet. None of this is an Anthropic announcement, so treat it as well-sourced reporting plus his interpretation until the group's statement lands. It hit 494 points on Hacker News."
+   ],
+   "authors": [
+    "Andrew Curran"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/AndrewCurran_/status/2127127873802911864",
+   "discuss_url": "https://news.ycombinator.com/item?id=50691466",
+   "interests": [
+    "ai",
+    "security",
+    "math"
+   ],
+   "lead": true,
+   "featured": false
+  },
+  {
+   "id": "fsd-v15-reality-view",
+   "kicker": "FSD",
+   "headline": "Tesla starts rolling out FSD v15 to select US HW4 cars, adding a live overhead 'Reality View'",
+   "why_read": "The vision stack shared with Robotaxi and Optimus is now in owners' hands, so v15 clips are the best public preview of what Cybercab riders get.",
+   "body": [
+    "X's news summary says Tesla began deploying Full Self-Driving v15 to select U.S. HW4 vehicles. The headline feature is Reality View, a model-generated overhead display of the car's surroundings and planned path. The summary says Tesla claims 25 times better handling of safety-critical events through an upgraded vision system shared with Robotaxi and Optimus, plus smarter trip navigation from fleet data.",
+    "Owners are posting clips of v15 dodging a car that pulled out in front. One video Anand reposted, from @edgecase411, shows the car spotting an open space across the street, ignoring navigation and pulling an early U-turn straight into the spot in front of a restaurant."
+   ],
+   "authors": [
+    "X News"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/i/trending/2127315289763422549",
+   "discuss_url": "https://x.com/edgecase411/status/2126878434739769443",
+   "interests": [
+    "tesla",
+    "robotaxi"
+   ],
+   "lead": true,
+   "featured": false
+  },
+  {
+   "id": "colossus-2-tva-grid",
+   "kicker": "POWER",
+   "headline": "SpaceX's Colossus 2 supercomputer is now on the TVA grid, with nearly a gigawatt of new capacity",
+   "why_read": "Compute this size is bottlenecked by power, and this is the moment the Memphis campus stopped leaning only on its own turbines.",
+   "body": [
+    "The Tennessee Valley Authority welcomed SpaceX onto its grid, saying Colossus 2 is now connected and that large-scale battery storage on site helps keep the grid reliable and power affordable across the Tennessee Valley. X's news summary says the hookup runs over a new 500-kilovolt line and adds nearly a gigawatt of capacity.",
+    "The site trains Grok on Nvidia Blackwell GPUs and now blends grid power with on-site natural gas turbines and batteries as it scales toward a million GPUs, per the summary. Elon Musk marked it with a Back to the Future '1.21 gigawatts' meme."
+   ],
+   "authors": [
+    "X News",
+    "TVA"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/i/trending/2127137770888159571",
+   "discuss_url": "https://x.com/TVAnews/status/2127183212132925751",
+   "interests": [
+    "ai",
+    "energy",
+    "space"
+   ],
+   "lead": false,
+   "featured": true
+  },
+  {
+   "id": "spcx-tsla-merger-wsj",
+   "kicker": "MARKETS",
+   "headline": "WSJ report: SpaceX and Tesla move closer to an all-stock merger that could come by year end",
+   "why_read": "If it happens, two of the companies you follow most closely become one, and the exchange ratio is the number that matters.",
+   "body": [
+    "Stock Savvy Shay summarizes a Wall Street Journal report that $SPCX and $TSLA are moving closer to an all-stock merger that could come by year end, with Tesla shareholders potentially requiring a premium of 20% or more to approve it. The pitch: rockets, satellites, robotics, AI chips and power infrastructure in one vertically integrated company.",
+    "Another post Anand reposted, from @nymbusjp, argues the premium that counts is the one at the time of the shareholder vote, which he expects later in 2027, not at announcement. That is one investor's scenario, not a forecast, but it frames why a low-looking ratio might not sink the deal."
+   ],
+   "authors": [
+    "Stock Savvy Shay"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/StockSavvyShay/status/2127169906189971863",
+   "discuss_url": "https://x.com/nymbusjp/status/2126969537576812976",
+   "interests": [
+    "tesla",
+    "space"
+   ],
+   "lead": false,
+   "featured": true
+  },
+  {
+   "id": "claude-dwarf-planet-rubin",
+   "kicker": "ASTRONOMY",
+   "headline": "A Claude-assisted search found a ~590 km dwarf planet candidate hiding in 12 years of public telescope archives",
+   "why_read": "A model catching a bug in orbit code is what turned a dead end into a discovery. That's AI-for-science at the scale of a single researcher.",
+   "body": [
+    "Joshua Wolk writes that he and Claude found traces of the object in Rubin Observatory's 2025 data, but couldn't confirm it in older surveys for a week. Then Fable 5.2, released mid-analysis, spotted a bug in their orbit code. After the fix they tested 50 billion orbits against old public images and got one hit: 13 archival images from 2013 to 2019 on the Dark Energy Camera and the Canada-France-Hawaii Telescope.",
+    "One orbit fits every position within 0.08 arcseconds. The object is roughly 590 km across (462 to 707 km likely), twice as far out as Pluto on an eccentric 32-79 au orbit, and takes 410 years to circle the Sun. Rubin's Mario Juric verified the find, and it's filed with the Minor Planet Center awaiting a designation."
+   ],
+   "authors": [
+    "Joshua Wolk"
+   ],
+   "source": "hn",
+   "source_label": "HN",
+   "source_url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+   "discuss_url": "https://news.ycombinator.com/item?id=50693649",
+   "interests": [
+    "ai",
+    "science",
+    "space"
+   ],
+   "lead": false,
+   "featured": true
+  },
+  {
+   "id": "simon-willison-98-percent-ai-code",
+   "kicker": "AI CODING",
+   "headline": "Simon Willison: 98% of his code in the last six months was written by AI, and he's never worked harder",
+   "why_read": "One of the most careful voices on AI tooling says the job got more exhausting, not less. Worth hearing why before you plan your own team's workflow.",
+   "body": [
+    "Lenny Rachitsky's second conversation with Simon Willison, a software engineer for 27 years, opens with the stat that AI wrote 98% of his code over the past six months, yet he has never worked harder or felt more intellectually exhausted.",
+    "Topics include 'Deep Blue', the existential angst hitting engineers and mathematicians; the 'AI mania' state he's in; why every engineer now needs a marketing co-founder; why prompt injection might actually be solved; and the one-line prompt for vibe coding your first game."
+   ],
+   "authors": [
+    "Lenny Rachitsky"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/lennysan/status/2127139254367338638",
+   "discuss_url": "https://x.com/lennysan/status/2127139254367338638",
+   "interests": [
+    "ai",
+    "agents"
+   ],
+   "lead": false,
+   "featured": true
+  },
+  {
+   "id": "trojanmaxxing-vlm-backdoors",
+   "kicker": "AI SECURITY",
+   "headline": "TrojanMaxxing: agents backdoor vision-language models by editing weights directly, no training required",
+   "why_read": "Supply-chain risk for open weights just changed shape. A backdoor is now something you can get by asking an agent.",
+   "body": [
+    "A new arXiv paper reframes backdooring vision-language models as 'weight-space programming'. Claude Opus 5.5 and Mythos 5.2 agents inspect a model's weights, make targeted edits, and co-design an imperceptible visual trigger, all without gradient-based optimization or training.",
+    "The trojaned models hit 93-100% attack success on content moderation and 78-100% on OCR while keeping clean accuracy. The authors' punchline: injecting backdoors training-free is possible by 'asking an agent to do it'. If you pull VLM weights from public hubs, provenance checks matter more than ever."
+   ],
+   "authors": [
+    "arXiv 2611.27425"
+   ],
+   "source": "hn",
+   "source_label": "HN",
+   "source_url": "https://arxiv.org/abs/2611.27425",
+   "discuss_url": "https://news.ycombinator.com/item?id=50689903",
+   "interests": [
+    "ai",
+    "security",
+    "open-source"
+   ],
+   "lead": false,
+   "featured": true
+  },
+  {
+   "id": "two-billion-credentials-exposed",
+   "kicker": "SECURITY",
+   "headline": "Researcher finds an open database with about 2 billion credentials, including session tokens and cookies",
+   "why_read": "Session tokens and cookies get past passwords and some MFA, which makes this infostealer haul worse than a plain password dump.",
+   "body": [
+    "Writing for ExpressVPN, a security researcher describes an unprotected, unencrypted database holding roughly 2 billion credentials across 8,471 folders in plaintext. That's more than 13 times a 149-million-login exposure the same researcher reported earlier this year. Samples suggested infostealer malware logs: browser passwords, cookies, session tokens, device information and clipboard captures.",
+    "About 400,000 documents appeared to come from more advanced malware that kept a folder per victim, and thousands of Tor .onion account credentials turned up too. The hosting provider restricted access several days after it was reported. Owner unknown. Rotate sessions as well as passwords, and look at hardware keys."
+   ],
+   "authors": [
+    "ExpressVPN Research"
+   ],
+   "source": "hn",
+   "source_label": "HN",
+   "source_url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+   "discuss_url": "https://news.ycombinator.com/item?id=50690043",
+   "interests": [
+    "security",
+    "systems"
+   ],
+   "lead": false,
+   "featured": true
+  },
+  {
+   "id": "groktimus-diablo-iv",
+   "kicker": "AGENTS",
+   "headline": "Musk to livestream 'Groktimus' playing Diablo IV from screen pixels and keyboard/mouse alone",
+   "why_read": "Pixels-in, keys-out is the same interface a computer-use agent needs for real desktop work, so a game is just the public demo.",
+   "body": [
+    "X's news summary says Elon Musk announced a livestream of an early beta of Groktimus, an AI that uses only video input and keyboard or mouse output to play Diablo IV. He also said Tesla's Optimus robots will play video games in real time next year, with Grok handling strategy and character builds.",
+    "It builds on earlier Digital Optimus work in games like Diablo and Counter-Strike, and the stated goal reaches beyond gaming to real-world tasks."
+   ],
+   "authors": [
+    "X News"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/i/trending/2127131781510135910",
+   "discuss_url": "https://x.com/i/trending/2127131781510135910",
+   "interests": [
+    "ai",
+    "agents",
+    "tesla"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "artificial-analysis-fable-52-top",
+   "kicker": "MODELS",
+   "headline": "Claude Fable 5.2 tops the Artificial Analysis index at 65, with GPT-6.2 Astra and Gemini 4 Neon at 62",
+   "why_read": "A three-point spread across three labs means model choice for your tools is now about price and fit, not one clear winner.",
+   "body": [
+    "X's news summary of the latest Artificial Analysis rankings has Anthropic, OpenAI and Google filling every top-10 slot. Claude Fable 5.2 leads at 65, with OpenAI's GPT-6.2 Astra and Google's Gemini 4 Neon both at 62.",
+    "Google shipped four Gemini 4 variants in quick succession (Argon, Carbon, Hydrogen, Neon), which DeepMind's Koray Kavukcuoglu tied to recursive self-improvement advances while insisting on human oversight. A separate Agent Arena chart also puts Fable 5.2 (Max) on top for agent performance per cost."
+   ],
+   "authors": [
+    "X News"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/i/trending/2127352871469359384",
+   "discuss_url": "https://x.com/i/trending/2127300044579631173",
+   "interests": [
+    "ai"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "natolambert-post-training-talk",
+   "kicker": "OPEN MODELS",
+   "headline": "Nathan Lambert's Cornell talk on how post-training became the center of AI progress",
+   "why_read": "Forty minutes from one of the clearest voices in open model post-training, covering both the history and the open problems.",
+   "body": [
+    "Nathan Lambert posted a recording of 'Pushing Frontiers in Open Language Model Post-Training', given at Cornell on Nov. 20. He covers how post-training became central to AI progress, the most important open research questions, and how RSI-style dynamics are changing his approach to research.",
+    "Chapters run from a post-training recap and history, through concrete problems, to RSI and the nature of academic research, closing on Trillium Labs. Worth the time if you fine-tune open weights."
+   ],
+   "authors": [
+    "Nathan Lambert"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/natolambert/status/2126711171277304053",
+   "discuss_url": "https://x.com/natolambert/status/2126711171277304053",
+   "interests": [
+    "ai",
+    "open-source"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "self-hosted-agent-dev-factory",
+   "kicker": "HOMELAB",
+   "headline": "One developer's fully self-hosted 'software factory': Proxmox, VLAN-isolated VMs, Forgejo and Claude Code running 24/7",
+   "why_read": "A practical blueprint for getting agents off your laptop and onto a homelab box without trusting a VC-funded control panel.",
+   "body": [
+    "Dmitry Kudryavtsev moved his agent work onto a refurbished Dell OptiPlex Micro 7010 (i5-13500T, 32 GB) running Proxmox, with one VM per project. Supporting services live in a separate VLAN from the dev machines, and only tiny holes connect them, so a rogue agent can't scan for management ports. He self-hosts Forgejo and its runner, which sits in its own isolated VLAN.",
+    "Agents keep project memory in AGENTS.md, with longer notes in docs/. The setup was 99% vibe-coded, and he says he'd never have attempted it without AI because it would have taken too many evenings."
+   ],
+   "authors": [
+    "Dmitry Kudryavtsev"
+   ],
+   "source": "hn",
+   "source_label": "HN",
+   "source_url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+   "discuss_url": "https://news.ycombinator.com/item?id=50693617",
+   "interests": [
+    "ai",
+    "systems"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "aws-quick-docs-sheets-slides",
+   "kicker": "AGENTS",
+   "headline": "AWS launches Quick Docs, Sheets and Slides, built for people and agents to edit together",
+   "why_read": "Hyperscalers are now competing directly with Office and Workspace on agent-native documents, which matters if your org lives in AWS.",
+   "body": [
+    "Amazon announced Quick Docs, Quick Sheets and Quick Slides as AI-native tools where agents keep data current, comment, and make tracked edits, and even have their own visible cursor. AWS also added an industry catalog of agents, plugins, connectors and skills for seven industries, a Kiro integration, voice mode and a proactive assistant.",
+    "AWS and HP plan to bring Quick to business professionals with hybrid inference for token efficiency. Customers named include 3M, Allianz, BMW Group, GoDaddy and New York Life."
+   ],
+   "authors": [
+    "Amazon"
+   ],
+   "source": "hn",
+   "source_label": "HN",
+   "source_url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+   "discuss_url": "https://news.ycombinator.com/item?id=50697450",
+   "interests": [
+    "ai",
+    "agents"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "yc-fall-2026-rfs",
+   "kicker": "STARTUPS",
+   "headline": "Y Combinator's Fall 2026 Requests for Startups: 13 ideas, mostly AI in the physical world",
+   "why_read": "YC's list is a decent map of where builders and capital are heading next, from factory operating systems to floating data centers.",
+   "body": [
+    "X's news summary says YC's Fall 2026 list spans 13 ideas, including The Primer for teaching young children to read, multiplayer AI workspaces, operating systems for factories, self-maintaining APIs and floating data centers at sea. One defense idea was written by the U.S. Secretary of the Army, and other pitches cover aging populations, crypto infrastructure and proving human identity online.",
+    "YC notes the list is only a slice of what it funds. YouTube co-founder Steve Chen was among founders saying the ideas line up with hardware strengths in drones and sensors."
+   ],
+   "authors": [
+    "X News"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/i/trending/2127318514574688279",
+   "discuss_url": "https://x.com/i/trending/2127318514574688279",
+   "interests": [
+    "ai"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "nvidia-gaming-gpu-cut-q4",
+   "kicker": "CHIPS",
+   "headline": "Nvidia reportedly cuts gaming GPU supply another 20-30% for Q4 as AI demand eats capacity",
+   "why_read": "Another sign that every wafer is going to datacenter AI. Expect pricier GeForce cards through January.",
+   "body": [
+    "VideoCardz, citing the Chinese distribution forum Board Channels, reports that Nvidia told board partners it is cutting gaming GPU allocations by 20-30% for its fourth quarter (November 2026 through January 2027). The source doesn't say which RTX models are affected or whether the cut applies outside China. Nvidia hasn't confirmed it.",
+    "It follows reports that makers were steering distributors toward older RTX 3060 and 3050 cards as RTX 50 inventory ran out, and Colorful raising distributor prices by nearly $500 on the RTX 5090 D V2. Tagged as a rumor."
+   ],
+   "authors": [
+    "VideoCardz"
+   ],
+   "source": "hn",
+   "source_label": "HN",
+   "source_url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+   "discuss_url": "https://news.ycombinator.com/item?id=50694304",
+   "interests": [
+    "chips"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "starship-build-explainer",
+   "kicker": "STARSHIP",
+   "headline": "How a Starship gets built: steel coils, 9-meter rings, robot stacking",
+   "why_read": "A quick visual explainer of the factory process behind the cadence that matters for Starship's pace.",
+   "body": [
+    "A Blender animation shared by @Stellarixorine walks through Starship construction. Stainless steel is unrolled, cut and welded into rings about 9 meters (30 feet) across, robots stack them, internal stringers reinforce the structure, and domes form the propellant tanks.",
+    "The post says that after a Nov. 13 Starfactory tour it was reported SpaceX was completing roughly one Ship upper stage every two weeks. It's a simplified illustration based on documented methods, not factory footage."
+   ],
+   "authors": [
+    "Stellarixorine"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/Stellarixorine/status/2125462308151595066",
+   "discuss_url": "https://x.com/Stellarixorine/status/2125462308151595066",
+   "interests": [
+    "space"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "houston-us-space-academy",
+   "kicker": "TEXAS",
+   "headline": "Texas unveils plans to make Houston the home of a US Space Academy",
+   "why_read": "Texas already has Starbase and Mission Control, and this would add an academy to the state's space push.",
+   "body": [
+    "YIMBYLAND shared images of Texas' plan for Houston to host the US Space Academy, noting that Texas is the historic home of America's human spaceflight program and is positioned to lead the next space age.",
+    "Alongside it, Anand reposted a map showing the F-35 alone relying on 140+ Texas suppliers and supporting 49,000+ jobs. Aerospace and defense manufacturing is a big part of the state's economy."
+   ],
+   "authors": [
+    "YIMBYLAND"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/YIMBYLAND/status/2127243527327502622",
+   "discuss_url": "https://x.com/andiwillgototx/status/2127168368872464776",
+   "interests": [
+    "space"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "nucor-4b-west-virginia-mill",
+   "kicker": "INDUSTRY",
+   "headline": "Nucor is building a $4 billion sheet-steel mill in West Virginia, the state's largest manufacturing investment ever",
+   "why_read": "Before you can make robotaxis, data centers or appliances, someone has to make the steel. This is what that looks like.",
+   "body": [
+    "Zane Hengsperger lays out the scale: more than 1,700 acres along the Ohio River, capacity for 3 million tons of sheet steel a year, 800 permanent jobs, 2,000 workers at peak construction, and galvanizing lines for automotive and construction.",
+    "His point is that this unglamorous layer underpins cars and heavy equipment, and the U.S. should build so much of it that a $4 billion mill stops being unusual."
+   ],
+   "authors": [
+    "Zane Hengsperger"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/zanehengsperger/status/2127170741170815138",
+   "discuss_url": "https://x.com/zanehengsperger/status/2127170741170815138",
+   "interests": [
+    "energy"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "cyanobacteria-mars-conditions",
+   "kicker": "SPACE BIOLOGY",
+   "headline": "A cyanobacterium adapts to simulated Martian conditions on regolith leachate and synthetic urine",
+   "why_read": "Growing food and supplements from Martian dirt and astronaut waste is the unglamorous half of making Mars livable.",
+   "body": [
+    "Researchers grew Synechococcus nidulans CCALA 188 in medium made from simulated Martian regolith leachate and synthetic human urine. Under ordinary air, swapping 40% of the standard nutrient solution for the Martian medium didn't slow growth. It actually raised biomass and boosted antioxidant potency by 33%.",
+    "Under a pure CO2 atmosphere, proteins, carbohydrates and pigments dropped significantly while relative lipid content rose, as the cells shifted carbon into energy storage. Their takeaway: the strain is stressed but metabolically flexible, and a candidate for bio-regenerative life support."
+   ],
+   "authors": [
+    "Bioengineer.org"
+   ],
+   "source": "hn",
+   "source_label": "HN",
+   "source_url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+   "discuss_url": "https://news.ycombinator.com/item?id=50693623",
+   "interests": [
+    "science",
+    "space"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "nis2-eur1-email-inbox",
+   "kicker": "REGULATION",
+   "headline": "Why a solo founder can't sell you a €1 European email inbox",
+   "why_read": "A neat example of good security law colliding with tiny providers. Selling one inbox turns a hosting company into an 'important entity'.",
+   "body": [
+    "Jannis Fedoruk of Magic Pages built privacy-first €1/month inboxes on a Hetzner server in Falkenstein after 23 customers said they'd pay. Then he found NIS2's size-exemption list excludes 'providers of publicly available electronic communications services', and since December 2020 the European Electronic Communications Code counts email in that category, alongside phone networks.",
+    "Austria's NISG 2026 makes such providers 'important entities' regardless of size, so the first inbox sold would pull all of Magic Pages under NIS2. That means registering in 25 countries, with fines of up to €7 million or 1.4% of turnover that land on him personally as a sole proprietor. The server is running, but nobody gets an inbox."
+   ],
+   "authors": [
+    "Jannis Fedoruk"
+   ],
+   "source": "hn",
+   "source_label": "HN",
+   "source_url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+   "discuss_url": "https://news.ycombinator.com/item?id=50690685",
+   "interests": [
+    "systems",
+    "security"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "banned-from-google-continuity",
+   "kicker": "SELF-RELIANCE",
+   "headline": "bannedfromgoogle.com: a migration plan for when your Google account disappears",
+   "why_read": "An appeal isn't a continuity plan. This is a checklist for the single point of failure most of us ignore.",
+   "body": [
+    "The independent guide ranks Google dependencies by blast radius. Tier 1 is identity: 'Continue with Google' logins, Gmail as the recovery address for everything else, passwords synced only to Chrome, a Google Voice number used for SMS codes, and Google Authenticator as a sole second factor.",
+    "It walks through listing every account tied to Google sign-in, building independent backups with Takeout while you still can, and a layered checklist to shrink your dependence on a single account. It also notes that only Google can review an appeal and no recovery service can guarantee restoration."
+   ],
+   "authors": [
+    "bannedfromgoogle.com"
+   ],
+   "source": "hn",
+   "source_label": "HN",
+   "source_url": "https://bannedfromgoogle.com/",
+   "discuss_url": "https://news.ycombinator.com/item?id=50693315",
+   "interests": [
+    "systems",
+    "security"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "failover-often",
+   "kicker": "SRE",
+   "headline": "If you want failover to work, use it often, for example on every deploy",
+   "why_read": "A warm standby that passes health checks can still fail on day one. The fix is cultural, not another dashboard.",
+   "body": [
+    "Ben Cane walks through how idle standbys rot: persistent DB connections go stale, firewall rules change, credentials expire, and health checks that don't exercise real dependencies miss all of it. Active-active doesn't save you either if the surviving environment can't absorb the full load, which he sees often with teams that unexpectedly drop to one environment.",
+    "His fix is to make failover routine: shift traffic away, deploy and validate, shift back. Do it every release and teams automate it until failover is a 'nothing-burger'."
+   ],
+   "authors": [
+    "Ben Cane"
+   ],
+   "source": "hn",
+   "source_label": "HN",
+   "source_url": "https://bencane.com/posts/2026-11-25-failover-often/",
+   "discuss_url": "https://news.ycombinator.com/item?id=50689816",
+   "interests": [
+    "systems"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "cloudflare-r2-vs-s3",
+   "kicker": "CLOUD",
+   "headline": "Why do solo founders still default to S3 when R2 has zero egress fees?",
+   "why_read": "A good prompt to look at your egress exposure before a viral moment turns into a surprise bill.",
+   "body": [
+    "@ecstasycoffee lays out the comparison: Cloudflare R2 gives 10 GB of storage and 10 million reads a month free, uses the same S3 API, and charges $0 for bandwidth. 20 TB of video downloads would cost about $1,800 on AWS by the post's math.",
+    "The question is whether AWS lock-in or 2019-era tutorials keep founders on S3 by default. The answer usually involves ecosystem gravity (IAM, Lambda, CloudFront), but egress-free object storage is worth a look for anything download-heavy."
+   ],
+   "authors": [
+    "ecstasycoffee"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/ecstasycoffee/status/2126613045795573811",
+   "discuss_url": "https://x.com/ecstasycoffee/status/2126613045795573811",
+   "interests": [
+    "systems"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "rust-allocators-stabilised",
+   "kicker": "RUST",
+   "headline": "The state of Rust allocators in 2026: finally stabilised in Rust 1.100",
+   "why_read": "After 10 years in limbo, per-collection allocators are stable, which brings real arena and bump-allocation wins to everyday Rust.",
+   "body": [
+    "cetra3 celebrates the allocator API landing in Rust 1.100 after a decade in limbo, and walks through what it unlocks for ordinary Rust code, starting with bump allocators for 'burst' workloads like web requests or DB queries. You allocate from one big block and free it all at once, which also sidesteps slow drops of deeply nested structures.",
+    "The post includes a minimal 32 MiB bump allocator built on the new Allocator trait, and frames the change as closing a gap with C++ and Zig."
+   ],
+   "authors": [
+    "cetra3"
+   ],
+   "source": "hn",
+   "source_label": "HN",
+   "source_url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+   "discuss_url": "https://news.ycombinator.com/item?id=50676130",
+   "interests": [
+    "systems",
+    "open-source"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "windows-release-power-button",
+   "kicker": "UX",
+   "headline": "'Please release the power button': how a hard shutdown became a negotiation",
+   "why_read": "A short, delightful history lesson on why a 'just hold the button' failsafe now needs a UI string.",
+   "body": [
+    "Marcin Wichary traces the power switch from IBM's red mainframe buttons to power-by-wire, where the OS shuts itself down and holding the button for about four seconds (later ten) became a firmware failsafe. Now Windows sometimes asks: 'Please release the power button. We just need a few more seconds to shut down.'",
+    "The new failure mode is a laptop stuck on that screen at '0% complete' for two hours. His advice: don't listen, keep holding. His lesson: if you need a 'please release the power button' feature, maybe rethink the whole idea."
+   ],
+   "authors": [
+    "Marcin Wichary"
+   ],
+   "source": "hn",
+   "source_label": "HN",
+   "source_url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+   "discuss_url": "https://news.ycombinator.com/item?id=50680841",
+   "interests": [
+    "systems"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "sudoku-uniqueness-rule",
+   "kicker": "PUZZLES",
+   "headline": "Sudoku's hidden rule: using 'exactly one solution' as a solving technique",
+   "why_read": "Unique rectangles and BUGs are clever logic: if a pattern would allow two solutions, it can't exist.",
+   "body": [
+    "Cyrus Javan explains deadly patterns, configurations that would give a puzzle more than one solution. If you assume the puzzle is valid, an 'almost deadly' unique rectangle forces the one candidate that breaks it.",
+    "The Bivalue Universal Grave (BUG) works the same way. If every open cell has two options except one with three, that cell must take the value that avoids the BUG. Some purists find it distasteful, and he finds it some of the most interesting logic in the game."
+   ],
+   "authors": [
+    "Cyrus Javan"
+   ],
+   "source": "hn",
+   "source_label": "HN",
+   "source_url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+   "discuss_url": "https://news.ycombinator.com/item?id=50695539",
+   "interests": [
+    "math"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "counter-strike-surfing-math",
+   "kicker": "PHYSICS",
+   "headline": "The math behind Counter-Strike surfing, from Quake's 1996 movement code to a surfing bot",
+   "why_read": "Vectors, wish directions and an uncapped Accelerate(): a fun physics-meets-code explainer with live renders.",
+   "body": [
+    "Andrew Healey explains how Source engine movement builds speed. Each tick, Accelerate() caps how much of your speed points in the direction you're pressing but not your total speed, so turning into a 'wish direction' lets velocity bulge past the 250 u/s knife-walking speed.",
+    "Those Quake-era primitives from 1996 make surf maps' steep ramps work, and he ends by showing the surfing bot he built. The world record for surf_utopia, 53.6 seconds by saze, is rendered live in the post."
+   ],
+   "authors": [
+    "Andrew Healey"
+   ],
+   "source": "hn",
+   "source_label": "HN",
+   "source_url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+   "discuss_url": "https://news.ycombinator.com/item?id=50665337",
+   "interests": [
+    "math",
+    "science"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "ozempic-babies-fertility",
+   "kicker": "HEALTH",
+   "headline": "'Ozempic babies': GLP-1 drugs are indirectly boosting fertility and causing surprise pregnancies",
+   "why_read": "A real side effect with practical stakes: GLP-1s can blunt birth-control pills, especially during dose increases.",
+   "body": [
+    "Cleveland Clinic Ob/Gyn Deidre McIntosh says 'we're seeing an Ozempic baby boom'. Each BMI point above 29 cuts female fertility by about 5%, so weight loss from GLP-1 drugs can restore it, and better-managed diabetes, lower inflammation and more regular ovulation may help too.",
+    "Because GLP-1s slow absorption, oral contraceptives may work less well, especially during titration weeks. She recommends backup contraception or options like IUDs, implants or rings, and advises against taking GLP-1s while trying to conceive."
+   ],
+   "authors": [
+    "Cleveland Clinic"
+   ],
+   "source": "hn",
+   "source_label": "HN",
+   "source_url": "https://health.clevelandclinic.org/ozempic-babies",
+   "discuss_url": "https://news.ycombinator.com/item?id=50693701",
+   "interests": [
+    "science",
+    "human-interest"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "dell-trump-accounts-unclaimed",
+   "kicker": "KIDS & MONEY",
+   "headline": "Michael Dell: over 90% of the 25 million kids' investment accounts he and Susan funded are still unclaimed",
+   "why_read": "If you have kids who qualify, there's money already sitting in the S&P 500 for them, and it takes one claim.",
+   "body": [
+    "Michael Dell says more than 90% of the 25 million investment accounts he and Susan Dell funded remain unclaimed. At 10,000 activations a day it would take nearly seven years to activate them all.",
+    "He's urging parents to claim their child's account at TrumpAccounts.gov, noting the money is already invested in the S&P 500 and compounding. 'Let's raise a generation of owners.'"
+   ],
+   "authors": [
+    "Michael Dell"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/MichaelDell/status/2126800841780638024",
+   "discuss_url": "https://x.com/MichaelDell/status/2126800841780638024",
+   "interests": [
+    "human-interest"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "food-film-six-outliers",
+   "kicker": "CULTURE",
+   "headline": "Food and film: only six countries are outliers at both, and India is one of them",
+   "why_read": "A fun, opinionated cultural chart, and a nice reminder of what travels from India besides software.",
+   "body": [
+    "Deedy Das argues that food and film may be a nation's biggest cultural artifacts, and only six countries stand out as exceptional outliers on both: the USA, France, Italy, India, Japan and South Korea.",
+    "It's a playful chart, not a study, but the list holds up, and it was a good-humored thread to end a holiday weekend on."
+   ],
+   "authors": [
+    "Deedy Das"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/deedydas/status/2126881922303574373",
+   "discuss_url": "https://x.com/deedydas/status/2126881922303574373",
+   "interests": [
+    "india",
+    "human-interest"
+   ],
+   "lead": false,
+   "featured": false
+  }
+ ]
 }

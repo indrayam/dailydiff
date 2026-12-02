@@ -38,6 +38,11 @@
       .replace(/"/g, "&quot;");
   }
 
+  // Only http(s) links from edition.json become hrefs (same rule as Sightings).
+  function safeUrl(url) {
+    return /^https?:\/\//i.test(String(url || "")) ? String(url) : null;
+  }
+
   async function loadEdition() {
     // Default caching lets this reuse the <link rel="preload"> in index.html;
     // vercel.json makes the browser revalidate edition.json on every load.
@@ -158,11 +163,12 @@
   function renderStory(story, type) {
     const classes = ["story", "is-" + type, "no-image"];
     const authors = bylineAuthors(story.authors);
-    const sourceHref = story.source_url || "#";
+    const sourceHref = safeUrl(story.source_url) || "#";
     const sourceLabel = story.source_label || String(story.source || "").toUpperCase();
-    const discuss = story.discuss_url
+    const discussHref = safeUrl(story.discuss_url);
+    const discuss = discussHref
       ? '<span class="story-source-sep">·</span><a class="story-source-link" href="' +
-        escapeHtml(story.discuss_url) +
+        escapeHtml(discussHref) +
         '" target="_blank" rel="noopener noreferrer">Discuss</a>'
       : "";
     const byline =

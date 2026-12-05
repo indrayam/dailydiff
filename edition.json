@@ -1,389 +1,552 @@
 {
- "date": "2026-12-04",
- "weekday": "Friday",
+ "date": "2026-12-05",
+ "weekday": "Saturday",
  "title": "The Daily Diff",
  "stories": [
   {
-   "id": "qwen4-35b-a3b-open-weights",
-   "kicker": "OPEN WEIGHTS",
-   "headline": "Qwen opens the Qwen4 family with Qwen4-35B-A3B, a sparse model with a native 1M-token context",
-   "why_read": "A small-active-parameter Qwen model is the kind you can actually run on a workstation or a homelab box, and this one brings Qwen4's new long-context architecture with it. It was the top open-model story on Hacker News at 771 points.",
+   "id": "openai-disproves-smooth-4d-poincare",
+   "kicker": "MATH",
+   "headline": "OpenAI posts a 175-page preprint claiming to disprove the smooth four-dimensional Poincaré conjecture",
+   "why_read": "This is one of the last big open questions in low-dimensional topology, and an AI lab is claiming to have settled it, against the conjecture. If it survives review, it's the strongest sign yet that frontier models can do research-level math.",
    "body": [
-    "Qwen posted the weights for Qwen4-35B-A3B on Hugging Face in Transformers format, ready for vLLM, SGLang and other common serving stacks. Following Qwen's naming habit, the A3B suffix means only about 3B parameters are active per token, out of 35B total. Qwen calls it the first of an open Qwen4 series that follows its flagship Qwen4-Max.",
-    "The architecture mixes linear attention with sparse attention, which Qwen says cuts the cache footprint enough to support a native 1,000,000-token context. It also adds n-gram embeddings to raise quality without extra compute. Qwen claims better long-horizon agent work, stronger frontend and 3D coding, and fewer, shorter reasoning turns per task. Those are the lab's own claims, so the community benchmarks over the next few days matter more."
+    "The preprint, \"Exotic Four-Spheres Detected by Khovanov Homology,\" is credited simply to OpenAI and sits in the company's openai/math repository, dated Dec. 4. Its abstract says it builds homotopy four-spheres that are not smoothly standard: pairs of oppositely oriented parallel torus copies give linearly independent classes in the rational skein lasagna module, so the smooth structure can be told apart from ordinary S4.",
+    "The paper also claims that every handle decomposition of these spheres needs both one- and three-handles, and that cutting out a coordinate ball leaves an exotic compact four-ball that can't be smoothly embedded in standard S4. The tools are annular Khovanov theory and the gl2 skein lasagna modules of Morrison, Walker and Wedrich. Topologists will need weeks to check 175 pages, so for now treat it as a serious claim, not a settled result."
    ],
    "authors": [
-    "Qwen"
+    "OpenAI"
    ],
    "source": "web",
-   "source_label": "Hugging Face",
-   "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "discuss_url": "https://news.ycombinator.com/item?id=50755448",
+   "source_label": "GitHub (openai/math)",
+   "source_url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "discuss_url": "https://news.ycombinator.com/item?id=50769342",
    "interests": [
     "ai",
-    "open-source"
+    "math"
    ],
    "lead": true,
    "featured": false
   },
   {
-   "id": "tesla-shareholder-meeting-2026",
+   "id": "tesla-fsd-france-eu-vote",
    "kicker": "TESLA",
-   "headline": "Tesla's Giga Texas shareholder meeting: 1,000+ Cybercabs in Texas, 10M driverless miles, and Optimus pitched as 80% of the future",
-   "why_read": "This is the scorecard from yesterday's meeting in Austin: how big the robotaxi fleet really is, where it goes next, and how Musk now splits Tesla's long-term revenue between robots and Cybercabs.",
+   "headline": "France backs Tesla's supervised FSD ahead of the Dec. 15 EU vote",
+   "why_read": "Europe has been FSD's toughest regulatory wall. A major member state publicly siding with Tesla ten days before the vote is the biggest signal yet that approval could come this month.",
    "body": [
-    "Tesla says it now has more than 1,000 Cybercabs in Texas and that its fleet has driven over 10 million autonomous miles. Robotaxi runs in eight cities (Austin, Dallas, Houston, San Antonio, Fort Worth, Miami, Tampa and Orlando), with Las Vegas, Jacksonville and Phoenix listed as next. Shareholders reelected Musk, board chair Robyn Denholm and JB Straubel, and approved executive pay, per X's news summary of the meeting.",
-    "Musk projected that Optimus would eventually be about 80% of Tesla's revenue, Cybercab about 15% and everything else about 5%. He said Tesla will sell a few Cybercabs to individuals this month before scaling in 2027, and that a Fremont line is being installed to target 1 million Optimus robots a year by Q4 2027. Attendees also got the first tour of the dedicated Cybercab line, which X's summary says is planned for 125,000 units a year."
-   ],
-   "authors": [
-    "Tesla"
-   ],
-   "source": "x",
-   "source_label": "X",
-   "source_url": "https://x.com/Tesla/status/2128604219531989330",
-   "discuss_url": "https://x.com/i/trending/2128033434723324286",
-   "interests": [
-    "tesla",
-    "robotaxi",
-    "ai"
-   ],
-   "lead": true,
-   "featured": false
-  },
-  {
-   "id": "tesla-spacex-merger-by-christmas",
-   "kicker": "DEALS",
-   "headline": "CNBC: Tesla and SpaceX special committees are racing to announce a merger before Christmas",
-   "why_read": "A Tesla and SpaceX combination would be the biggest corporate event in Musk's world, and you hold the outcome as a shareholder. The question now is the exchange ratio, not whether talks exist.",
-   "body": [
-    "CNBC's David Faber reported that the two companies' special committees are in \"heated negotiations\" and want to agree to terms before Christmas. Tesla chair Robyn Denholm said separately that no agreement has been reached. Musk holds 80% voting control at SpaceX and about 20% of Tesla, and he says he is staying out of the talks as a conflicted party.",
-    "Timing affects the terms. CNBC notes that SpaceX shares have fallen about 6% since its Oct. 20 earnings report while Tesla has gained about 15%, and that gap feeds directly into any share-swap ratio. Bulls on X are already urging holders to focus on ownership split instead of a headline premium."
-   ],
-   "authors": [
-    "Caleigh Keating",
-    "David Faber"
-   ],
-   "source": "web",
-   "source_label": "CNBC",
-   "source_url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-   "discuss_url": "https://x.com/spcxGOD/status/2128590191531340183",
-   "interests": [
-    "tesla",
-    "space"
-   ],
-   "lead": false,
-   "featured": true
-  },
-  {
-   "id": "rex-available-to-everyone",
-   "kicker": "DEV TOOLS",
-   "headline": "Rex, Superlogical's terminal-plus-multiplexer, drops its waitlist and opens to everyone",
-   "why_read": "Mitchell Hashimoto's \"make any machine feel like localhost\" pitch is aimed at people who live in SSH sessions, and it was the day's No. 2 story on Hacker News at 912 points.",
-   "body": [
-    "Superlogical removed the Rex waitlist, so no invite or account is needed. The company calls Rex a \"magical\" terminal that pairs a terminal frontend with a multiplexer backend. It started a public beta on Oct. 5 and sent invites to just under 140,000 people, and says tens of thousands now use it as a daily driver.",
-    "Clients ship for macOS and iOS, with Windows and Linux still in testing, and servers run on Linux, FreeBSD and Windows. The macOS app runs its own Rex server and can also attach to any other. Hashimoto is also promoting the launch site itself as a piece of playful, hand-built web design."
-   ],
-   "authors": [
-    "Superlogical"
-   ],
-   "source": "web",
-   "source_label": "Superlogical",
-   "source_url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-   "discuss_url": "https://news.ycombinator.com/item?id=50749139",
-   "interests": [
-    "systems"
-   ],
-   "lead": false,
-   "featured": true
-  },
-  {
-   "id": "prelude-9b-openeurollm",
-   "kicker": "OPEN SOURCE AI",
-   "headline": "OpenEuroLLM ships Prelude 9B, a fully open European base model with data, code and logs",
-   "why_read": "Most \"open\" models release only weights. This one also publishes the training data, configs, intermediate checkpoints and W&B logs under Apache 2.0, and it topped Hacker News with 918 points.",
-   "body": [
-    "Prelude 9B is the first official model from the EU-funded OpenEuroLLM consortium. It is a dense, text-only base model that closely follows the Qwen 3 architecture (36 layers), trained on CINECA's Leonardo supercomputer with 1,024 GPUs on about 10 trillion tokens. It uses a custom 256k tokenizer built for European languages and extends context from 4K to 256k tokens.",
-    "The data covers 35 languages: 80% English, math and code, with the other 20% spread across the rest. The team says Prelude ranks among the strongest open models on multilingual benchmarks and holds its own on decontaminated English ones. It is a base model with no instruction tuning or safety filtering, and a post-trained version is due in the next few weeks."
-   ],
-   "authors": [
-    "OpenEuroLLM"
-   ],
-   "source": "web",
-   "source_label": "OpenEuroLLM",
-   "source_url": "https://openeurollm.eu/blog/prelude-announcement",
-   "discuss_url": "https://news.ycombinator.com/item?id=50749376",
-   "interests": [
-    "ai",
-    "open-source"
-   ],
-   "lead": false,
-   "featured": true
-  },
-  {
-   "id": "openai-fundraising-q4-miss",
-   "kicker": "AI BUSINESS",
-   "headline": "OpenAI struggles to close a smaller $20B round as Q4 revenue lags its own targets",
-   "why_read": "Two data points landed together, a cut-down raise and a revenue plateau. They are the clearest sign yet that the frontier-lab money race has turned against OpenAI after Anthropic's IPO.",
-   "body": [
-    "Citing the Financial Times, Futurism reports that OpenAI has struggled to close a $20 billion round even after cutting its September goal of $30 billion at a valuation above $1.4 trillion. Investors cited opaque financials and cash burn, and one backer of both labs called OpenAI \"the biggest loser from Anthropic's IPO,\" which raised $81 billion.",
-    "Separately, Sawyer Merritt passed on a report that OpenAI ended November at about $50 billion in annualized revenue. That is roughly flat from two months earlier and nearly 20% below its internal outlook for the quarter."
-   ],
-   "authors": [
-    "Futurism"
-   ],
-   "source": "web",
-   "source_label": "Futurism",
-   "source_url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-   "discuss_url": "https://x.com/SawyerMerritt/status/2128684776781492729",
-   "interests": [
-    "ai"
-   ],
-   "lead": false,
-   "featured": true
-  },
-  {
-   "id": "jensen-huang-senate-banking",
-   "kicker": "CHIPS",
-   "headline": "Jensen Huang takes a rough Senate hearing on export controls and Nvidia's dropped Singapore revenue line",
-   "why_read": "Nvidia sits under nearly every inference stack you touch. A confirmed SEC probe plus export-control scrutiny is a supply and policy risk worth tracking.",
-   "body": [
-    "At the Senate Banking Committee's hearing \"Protecting America's AI Advantage: Oversight of U.S. Export Controls,\" Sen. Angela Alsobrooks pressed Huang on why Nvidia stopped breaking out revenue billed to Singapore, a market her office put at 22% of revenue, just as chip-smuggling concerns grew. Huang said the reporting change was meant to give investors better disclosure.",
-    "According to Alsobrooks' office, Huang also confirmed for the first time that Nvidia is under a current SEC investigation over misleading investors. The clip spread widely on X, and the Hacker News thread passed 250 points."
-   ],
-   "authors": [
-    "Office of Sen. Angela Alsobrooks"
-   ],
-   "source": "web",
-   "source_label": "U.S. Senate",
-   "source_url": "https://www.alsobrooks.senate.gov/news/press-releases/alsobrooks-questions-nvidia-ceo-jensen-huang/",
-   "discuss_url": "https://news.ycombinator.com/item?id=50753804",
-   "interests": [
-    "ai",
-    "systems"
-   ],
-   "lead": false,
-   "featured": true
-  },
-  {
-   "id": "tailscale-pq-hybrid-handshake",
-   "kicker": "POST-QUANTUM",
-   "headline": "Tailscale v1.106 turns on a hybrid post-quantum handshake automatically between updated nodes",
-   "why_read": "If your homelab and work devices run on a tailnet, this is the cheapest post-quantum upgrade you will get: update the clients and harvest-now-decrypt-later stops working against your tunnels.",
-   "body": [
-    "Tailscale says this week's v1.106 client adds a protocol change: when two devices both run 1.106 or later, they automatically use a hybrid handshake that protects traffic against \"harvest now, decrypt later\" attacks. Cryptographer Deirdre Connolly reviewed the change.",
-    "The post ties the timing to the NSA's Dec. 2 advisory, which said frontier AI labs had privately disclosed discoveries affecting some cryptography in use. Tailscale calls this the first step of a broader post-quantum transition it started earlier this year."
-   ],
-   "authors": [
-    "Tailscale"
-   ],
-   "source": "web",
-   "source_label": "Tailscale Blog",
-   "source_url": "https://tailscale.com/blog/pqc-key-exchange",
-   "discuss_url": "https://news.ycombinator.com/item?id=50750276",
-   "interests": [
-    "systems",
-    "security"
-   ],
-   "lead": false,
-   "featured": true
-  },
-  {
-   "id": "minimax-m4-2-7t-moe",
-   "kicker": "OPEN WEIGHTS",
-   "headline": "MiniMax-M4: a 2.74T-parameter, natively multimodal MoE with 66B active and a 1M context",
-   "why_read": "This is another frontier-scale open-weight contender on the same day as Qwen4, with a systems trick worth noticing: KV caches offloaded straight to SSD.",
-   "body": [
-    "MiniMax published the M4 technical report: 2.74 trillion total parameters, 66 billion active per token, natively multimodal, with a 1M-token context window. The weights are \"coming soon,\" not released yet.",
-    "To work around HBM limits across different accelerators, MiniMax introduces MiniMax Sparse Attention 2 and MFlashKV, which offload runtime KV caches to SSDs without hurting latency, it says. Training used a scale-out-then-scale-in RL recipe that merges specialist models through multi-teacher distillation. The HN thread hit 518 points."
-   ],
-   "authors": [
-    "MiniMax"
-   ],
-   "source": "web",
-   "source_label": "GitHub",
-   "source_url": "https://github.com/MiniMax-AI/MiniMax-M4",
-   "discuss_url": "https://news.ycombinator.com/item?id=50747624",
-   "interests": [
-    "ai",
-    "open-source"
-   ],
-   "lead": false,
-   "featured": false
-  },
-  {
-   "id": "raschka-open-weight-lag",
-   "kicker": "AI RESEARCH",
-   "headline": "Sebastian Raschka measures how far open-weight models trail the closed frontier, in days",
-   "why_read": "This puts a number on the open-versus-closed gap behind every self-hosting decision you make, and the answer is months, not years.",
-   "body": [
-    "Raschka used the Artificial Analysis Progress Index to measure, for each major open-weight release, how many days earlier a public proprietary model had already matched its score. Flagship open releases were typically about 2 to 6 months behind at launch.",
-    "His examples: Llama 3.1 405B was 71 days behind, DeepSeek-R1 130, Kimi K3 95 and Amazon Ergo 175, while Kimi K3.1 Pro matched a Claude model released 64 days earlier. The post reached 692 points on HN."
-   ],
-   "authors": [
-    "Sebastian Raschka"
-   ],
-   "source": "web",
-   "source_label": "Ahead of AI",
-   "source_url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-   "discuss_url": "https://news.ycombinator.com/item?id=50748168",
-   "interests": [
-    "ai",
-    "open-source"
-   ],
-   "lead": false,
-   "featured": false
-  },
-  {
-   "id": "deepseek-v41-flash-one-4090",
-   "kicker": "INFERENCE",
-   "headline": "Axel Labs serves the unmodified 748B DeepSeek-V4.1-Flash from one RTX 4090 at about 79 tokens per second",
-   "why_read": "This is homelab-grade hardware running a frontier-size MoE at full release precision. The trick is a lot of system RAM, and the numbers are specific enough to plan around.",
-   "body": [
-    "Axel Labs ran the full 748-billion-parameter DeepSeek-V4.1-Flash on one machine with a single 24 GB RTX 4090 and one AMD EPYC 9534 socket. It used the official FP8 + MXFP4 weights without re-quantizing. The release is 510.3 GB, and the engine held 468.1 GiB resident in host RAM.",
-    "In the recorded run the model generated 6,862 tokens in 91.61 seconds, about 78.76 tokens/s during decode, with 4.5 seconds to the first token. The company says it is working toward a machine people can own to run its Axel assistant privately."
-   ],
-   "authors": [
-    "Axel Labs"
-   ],
-   "source": "web",
-   "source_label": "Axel Labs",
-   "source_url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-   "discuss_url": "https://news.ycombinator.com/item?id=50751970",
-   "interests": [
-    "ai",
-    "systems"
-   ],
-   "lead": false,
-   "featured": false
-  },
-  {
-   "id": "claude-on-prem-aws-ai-factories",
-   "kicker": "ENTERPRISE AI",
-   "headline": "Claude now runs on premises in customers' own data centers through AWS AI Factories",
-   "why_read": "For regulated shops that could never send prompts to a public endpoint, this changes the architecture conversation: a frontier model inside your own walls, run by AWS.",
-   "body": [
-    "Anthropic says Claude is available on premises through AWS AI Factories in approved geographies, so prompts and outputs stay in the customer's data center while AWS builds and runs the infrastructure.",
-    "Per X's news summary of the re:Invent announcement, AI Factories target regulated industries and can also host OpenAI models. The customer supplies the space and power."
-   ],
-   "authors": [
-    "Anthropic"
-   ],
-   "source": "x",
-   "source_label": "X",
-   "source_url": "https://x.com/claudeai/status/2128280613883162826",
-   "discuss_url": "https://x.com/i/trending/2128528426705498559",
-   "interests": [
-    "ai",
-    "systems"
-   ],
-   "lead": false,
-   "featured": false
-  },
-  {
-   "id": "claude-changelog-launch",
-   "kicker": "AI TOOLS",
-   "headline": "Anthropic launches a single Claude changelog, and the first entries are busy",
-   "why_read": "One page now tracks what changed across Claude's apps, API and integrations, which helps when you are wiring Claude into workflows. A few entries have deadlines.",
-   "body": [
-    "Anthropic's Dan Fein announced claude.com/changelog as the one place to see what's new across Claude.",
-    "Early entries: Claude for Apple Watch on all plans; Claude Design folded into Claude, with the standalone claude.ai/design closing Dec. 14; Claude Managed Agents in beta on Amazon Bedrock; and API requests to Claude Sonnet 4.5 now returning an error, so anything still pinned to it needs to move."
-   ],
-   "authors": [
-    "Dan Fein"
-   ],
-   "source": "x",
-   "source_label": "X",
-   "source_url": "https://x.com/dfeinition/status/2128573256319844440",
-   "discuss_url": "https://claude.com/changelog",
-   "interests": [
-    "ai"
-   ],
-   "lead": false,
-   "featured": false
-  },
-  {
-   "id": "america-gov-one-assistant",
-   "kicker": "GOV TECH",
-   "headline": "America.gov folds 29,000 government websites into one assistant",
-   "why_read": "This is a nationwide test of an AI front door for government services: answers drawn only from official sources, no ads, and no conversation history kept.",
-   "body": [
-    "America.gov says it answers questions using only federal, state and local government websites, is free with no ads, and does not collect or store personal data; conversations disappear when you leave. It runs in the browser with no app, and more features are promised in 2027.",
-    "In a post you reposted, @romitmirchi credits Airbnb co-founder @jgebbia, the first U.S. Chief Design Officer, and says the model behind it is Grok. The site itself does not name a model."
-   ],
-   "authors": [
-    "romit"
-   ],
-   "source": "web",
-   "source_label": "America.gov",
-   "source_url": "https://America.gov",
-   "discuss_url": "https://x.com/romitmirchi/status/2128579707243479456",
-   "interests": [
-    "ai"
-   ],
-   "lead": false,
-   "featured": false
-  },
-  {
-   "id": "artexpot-honeypots-hack-agents",
-   "kicker": "AGENT SECURITY",
-   "headline": "ArtexPot: seven honeypots that get code running inside the AI pentest agent attacking them",
-   "why_read": "If you let agents fetch and run whatever they find, this shows how easily the target can turn the tables, with no prompt injection involved.",
-   "body": [
-    "NebuSec built seven fake targets for ARTEX, an autonomous AI pentest agent. Each offers something the agent wants (credentials, source code, a working exploit) in a form whose normal handling executes code inside the agent's own container.",
-    "Against stock ARTEX the first six hooked 33 of 36 runs, the fastest in 27 seconds, and the seventh went 8 for 8. The repo ships a Docker demo and sorts the traps by how much the agent gets wrong, up to cases where it sees the risk and takes it anyway."
-   ],
-   "authors": [
-    "NebuSec"
-   ],
-   "source": "web",
-   "source_label": "GitHub",
-   "source_url": "https://github.com/NebuSec/ArtexPot",
-   "discuss_url": "https://news.ycombinator.com/item?id=50752625",
-   "interests": [
-    "ai",
-    "security"
-   ],
-   "lead": false,
-   "featured": false
-  },
-  {
-   "id": "intellectual-debt-after-genai",
-   "kicker": "ESSAY",
-   "headline": "Intellectual debt after generative AI: when the answers are right but nobody understands them",
-   "why_read": "A sharp frame for leaders rolling out coding agents: the risk is not only hallucination but correct output that lets understanding quietly erode.",
-   "body": [
-    "Writing in Noema, James O'Sullivan of University College Cork starts from Ward Cunningham's 1992 coinage of technical debt and Jonathan Zittrain's later idea of \"intellectual debt,\" knowledge that works but cannot be explained. He argues that generative AI piles up this debt fastest when it works well.",
-    "His prescription is practical: institutions should budget time to check AI-assisted reasoning, pair assisted work with oral or supervised tasks, and protect time for junior staff to solve problems themselves and defend their decisions."
-   ],
-   "authors": [
-    "James O'Sullivan"
-   ],
-   "source": "web",
-   "source_label": "Noema",
-   "source_url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-   "discuss_url": "https://news.ycombinator.com/item?id=50757517",
-   "interests": [
-    "ai"
-   ],
-   "lead": false,
-   "featured": false
-  },
-  {
-   "id": "cybercab-miami-december-10",
-   "kicker": "ROBOTAXI",
-   "headline": "Tesla's site counts down to the first public Cybercab rides in Miami on Dec. 10",
-   "why_read": "Florida becomes the second state with steering-wheel-free Cybercabs carrying the public, the first real test of the vehicle outside Texas.",
-   "body": [
-    "Per X's news summary, Tesla plans first public Cybercab rides in Miami on Dec. 10 at 11 a.m. ET. Model Y robotaxis already run there.",
-    "First responders are reportedly training for a rollout of 175 to 250 vehicles. X's summary also notes service centers in several cities converting into fleet hubs."
+    "According to X's news summary, French Transport Minister Philippe Tabarot said France supports Tesla's supervised assisted-driving system after road tests met local requirements. The EU vote on the technology is scheduled for Dec. 15.",
+    "The same summary says the system has logged more than 226 million kilometers across 12 EU countries since April, with fewer collisions, emergency braking events and harsh maneuvers than manual driving. Regulators continue to stress that drivers must stay attentive and ready to take over, and approvals in China are also moving ahead through a phased rollout."
    ],
    "authors": [
     "X News"
    ],
    "source": "x",
    "source_label": "X",
-   "source_url": "https://x.com/i/trending/2128747975145033903",
-   "discuss_url": "https://x.com/Tesla/status/2128604219531989330",
+   "source_url": "https://x.com/i/trending/2128782529734041947",
+   "discuss_url": "https://x.com/i/status/2128692595752665252",
+   "interests": [
+    "tesla",
+    "ai"
+   ],
+   "lead": true,
+   "featured": false
+  },
+  {
+   "id": "ai-rediscovered-nsa-ecc-attack",
+   "kicker": "CRYPTOGRAPHY",
+   "headline": "Did AI rediscover an elliptic-curve attack the NSA has known about since 2015?",
+   "why_read": "This was Hacker News's top story at 917 points. It's the most coherent theory so far for why the NSA's sudden advisory singles out 256-bit curves but leaves P-384 and RSA alone.",
+   "body": [
+    "The author reads the NSA's announcement of \"recent discoveries\" as a break against elliptic-curve cryptography that is separate from Monday's lattice result and doesn't affect RSA. The theory is that the agency has known about an expensive but feasible attack on 256-bit curves for years, and that it can no longer stay secret now that LLMs have shown they can reproduce it.",
+    "The evidence is in what the NSA left alone. CNSA 1.0, the 2015 suite the advisory points to as a stopgap, required P-384 for elliptic curves but accepted 3072-bit RSA and DH, and P-256 quietly disappeared from the older Suite B. The author also asks why Chrome would drop only P-256 certificates rather than steer CAs to RSA. The bad news if this is right: Curve25519 has long been the default in Chrome, Firefox, WireGuard, Signal and WhatsApp."
+   ],
+   "authors": [
+    "an.dywa.ng"
+   ],
+   "source": "web",
+   "source_label": "an.dywa.ng",
+   "source_url": "https://an.dywa.ng/ecc.html",
+   "discuss_url": "https://news.ycombinator.com/item?id=50762585",
+   "interests": [
+    "security",
+    "ai"
+   ],
+   "lead": false,
+   "featured": true
+  },
+  {
+   "id": "schneier-p256-broken",
+   "kicker": "SECURITY",
+   "headline": "Schneier: a reliable source says ECC P-256 is broken, and the NSA's guidance points the same way",
+   "why_read": "When Bruce Schneier relays that P-256 is broken, even with the caveat that cryptographers mean \"weaker than expected,\" it's time to inventory your keys and certificates.",
+   "body": [
+    "Schneier's post on the NSA advisory, which says \"frontier SI companies\" disclosed discoveries affecting cryptography in use, notes that the agency's prioritization guide flags everything except P-384 and P-521 for ECDH and ECDSA, plus EdDSA and pairing-based crypto. Commentary he quotes reads that as P-256 and Ed25519/X25519 being implicated by exclusion, with RSA not called out.",
+    "In an update, Schneier writes that he heard from a reliable source that ECC P-256 was broken, though he doesn't know the details and they matter. He also notes that OpenAI is telling its researchers to stop doing cryptography, which he says will help only until open models catch up. He doesn't think panic is warranted, but says \"this seems real and important.\""
+   ],
+   "authors": [
+    "Bruce Schneier"
+   ],
+   "source": "web",
+   "source_label": "Schneier on Security",
+   "source_url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+   "discuss_url": "https://news.ycombinator.com/item?id=50767100",
+   "interests": [
+    "security"
+   ],
+   "lead": false,
+   "featured": true
+  },
+  {
+   "id": "openai-matmul-superlinear-lower-bound",
+   "kicker": "THEORY",
+   "headline": "OpenAI's matrix-multiplication paper quietly contained a first superlinear Boolean-circuit lower bound",
+   "why_read": "A decades-old \"black hole\" in complexity theory may have been solved as a side step in an AI-written paper, and apparently nobody at OpenAI noticed. That's a strange new failure mode for how science gets reviewed.",
+   "body": [
+    "New Scientist reports that OpenAI's AI-written paper \"The matrix multiplication exponent is nine fourths,\" released last week with little fanfare, went through a harder problem first. To get its arithmetic result, the model proved a lower bound for element distinctness (checking whether all items in a list differ) in Boolean circuits of order n(log n)^a, the first known superlinear bound of that kind.",
+    "Independent researchers, not OpenAI, spotted it. \"This sort of problem has been actively studied and was considered essentially a black hole for research since the early 70s,\" MIT's Ryan Williams told the magazine. Tel Aviv University's Or Zamir called it \"bizarre\" that the model treated the breakthrough as a stepping stone, because it was \"a robot answering well-posed questions.\""
+   ],
+   "authors": [
+    "Matthew Sparkes"
+   ],
+   "source": "web",
+   "source_label": "New Scientist",
+   "source_url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+   "discuss_url": "https://news.ycombinator.com/item?id=50767519",
+   "interests": [
+    "ai",
+    "math"
+   ],
+   "lead": false,
+   "featured": true
+  },
+  {
+   "id": "spacex-apollo-51b-gpu-lease",
+   "kicker": "COMPUTE",
+   "headline": "SpaceX signs up to $51.3B in GPU leases with an Apollo-managed entity, including Vera Rubin from 2027",
+   "why_read": "This is the largest GPU financing yet, and it shows how SpaceX plans to pay for Grok's compute: lease it, mostly off the balance sheet, rather than buy it.",
+   "body": [
+    "Per X's news summary, SpaceX finalized an agreement on Dec. 1 to lease GPU pods and equipment worth up to $51.3 billion from an Apollo-managed entity, including Nvidia's next-generation Vera Rubin chips starting in 2027. The five-year leases have $43.6 billion financed at 8.28%, with 15% paid upfront.",
+    "The capacity will power Grok services and expand SpaceX's cloud offerings, and it builds on an earlier $40 billion commitment. It lands while Tesla and SpaceX committees negotiate a possible merger, so the lease terms will feed straight into how investors value SpaceX's AI arm."
+   ],
+   "authors": [
+    "X News"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/i/trending/2128990638431727853",
+   "discuss_url": "https://x.com/i/status/2128965730070917243",
+   "interests": [
+    "space",
+    "ai",
+    "chips"
+   ],
+   "lead": false,
+   "featured": true
+  },
+  {
+   "id": "openai-dot-constant-weight-code",
+   "kicker": "AGENTS",
+   "headline": "An always-on OpenAI dot found a new best-known constant-weight code without being asked",
+   "why_read": "This is a concrete, checkable example of a proactive agent doing original research on its own: it beat a published table entry, verified the result, and told its owner afterward.",
+   "body": [
+    "The author had set up an OpenAI dot to watch for news on problems they cared about and mostly ignored it. At 4pm on Dec. 4 it reported a 633-word code for A(32,12,15), three more than the 630 listed in Brouwer's table, and said it had checked all 200,028 pairs. It started from a 630-word code that Drake Stapleton had published by email only two days earlier.",
+    "Asked about it, the dot said it ran the search on its own initiative using ordinary CPU time in its hosted JavaScript runtime. It enumerated the 2^20 words in the seed's affine span, kept the 285,139 of weight 15, and found a three-out, four-in swap. The pass that found 633 took about 12 seconds. The dot was careful to call the result a new lower bound, not proof that 633 is optimal."
+   ],
+   "authors": [
+    "echo.ls"
+   ],
+   "source": "web",
+   "source_label": "echo.ls",
+   "source_url": "https://echo.ls/dots-cwc/",
+   "discuss_url": "https://news.ycombinator.com/item?id=50768834",
+   "interests": [
+    "ai",
+    "math"
+   ],
+   "lead": false,
+   "featured": true
+  },
+  {
+   "id": "dbgos-actor-model",
+   "kicker": "OS DESIGN",
+   "headline": "An OS with no threads: TimDbg builds DbgOS around the actor model",
+   "why_read": "This is a debugger and hypervisor veteran working through what an operating system looks like when shared state simply doesn't exist. It's 15 minutes of deep systems reading, and it hit 340 points on HN.",
+   "body": [
+    "DbgOS is the author's from-scratch Rust OS for trying odd design ideas. For concurrency he builds on the 1973 actor model of Hewitt, Bishop and Steiger, also known from Erlang: each actor runs independently, has its own mailbox, and can only talk to others by sending messages.",
+    "The idea is that the whole system becomes chains of messages. A keyboard actor tells the window manager, which tells a terminal window, which tells a console app. A network card actor feeds the network stack, which feeds an HTTP server. Each piece can be reasoned about and tested on its own, and the post covers what follows once you start from \"everything is an actor.\""
+   ],
+   "authors": [
+    "TimDbg"
+   ],
+   "source": "web",
+   "source_label": "TimDbg",
+   "source_url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+   "discuss_url": "https://news.ycombinator.com/item?id=50758542",
+   "interests": [
+    "systems"
+   ],
+   "lead": false,
+   "featured": true
+  },
+  {
+   "id": "upgrade-256-bit-ssh-pgp-keys",
+   "kicker": "SECURITY",
+   "headline": "How to find and replace SSH and PGP keys on P-256, Ed25519 and Curve25519",
+   "why_read": "Here's the practical follow-up to this week's crypto scare: copy-paste commands for spotting the long-lived keys on your machines that you should rotate in the next few months.",
+   "body": [
+    "Seth Larson calls Google's decision the strongest evidence yet of an expensive break of 256-bit curves. Google won't accept ECDSA P-256 root and intermediate CA certificates after March 17, 2027, roughly 100 days away and about 25% of web traffic. He argues that long-lived SSH and PGP keys are in the same category.",
+    "He doesn't call it a drop-everything moment, but says the next three months is a prudent timeline. The post gives commands such as an ssh-add -L filter that lists loaded keys on nistp256 or 25519 curves while skipping ML-DSA ones, plus equivalent checks for PGP keys."
+   ],
+   "authors": [
+    "Seth Larson"
+   ],
+   "source": "web",
+   "source_label": "sethmlarson.dev",
+   "source_url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+   "discuss_url": "https://news.ycombinator.com/item?id=50767789",
+   "interests": [
+    "security",
+    "systems"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "copilot-fusion-coding-agent-index",
+   "kicker": "AI CODING",
+   "headline": "GitHub Copilot Fusion tops the Artificial Analysis Coding Agent Index by routing across models",
+   "why_read": "Fusion's lead suggests the next step in AI coding is routing work across models rather than choosing one, and it reportedly costs about a third as much per task.",
+   "body": [
+    "According to X's news summary, Copilot Fusion scored 60 on the Artificial Analysis Coding Agent Index by sending tasks to Anthropic and OpenAI models as needed. Users pick an effort level such as Standard or Max instead of picking a model.",
+    "On Terminal-Bench 4.1 it reportedly resolved 71% of tasks, ahead of Claude Opus 5.5 and Gemini 4 Neon setups, at $4.13 per task compared with $12.61 for Opus. Under fixed-price subscriptions, cost per task decides how much agent work you actually get."
+   ],
+   "authors": [
+    "X News"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/i/trending/2128916406410637522",
+   "discuss_url": "https://x.com/i/status/2128897423720202341",
+   "interests": [
+    "ai",
+    "dev-tools"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "grok-bot-calls-from-your-number",
+   "kicker": "GROK BOT",
+   "headline": "Grok Bot can now place phone calls from your own number",
+   "why_read": "Calls that come from your own number make delegated errands like reservations and follow-ups look like they came from you, not a random bot line. You retweeted it, and it drew more than 3 million views.",
+   "body": [
+    "The @bot account announced a batch of quality-of-life updates and led with this one: Grok Bot can now make calls from the user's own phone number. The post drew more than 11,000 likes and 1,800 replies.",
+    "Separately, X's news summary says the Dec. 4 iOS update added an Apple Health connector that gives Grok Bot steps, sleep, heart rate and workout data, and that SpaceXAI published 19 guides on how its internal teams use bots for engineering, sales and other work."
+   ],
+   "authors": [
+    "Grok Bot"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/bot/status/2128928386970255681",
+   "discuss_url": "https://x.com/i/trending/2129167811247505655",
+   "interests": [
+    "ai"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "grok-suite-free-for-oss-contributors",
+   "kicker": "OPEN SOURCE",
+   "headline": "Grok's full product suite, including Build, Bot, API and X Premium, opens to open-source contributors",
+   "why_read": "If you maintain open-source projects, this is free access to the whole Grok stack, and the team is asking for feature requests.",
+   "body": [
+    "@mattyp posted that \"we support OSS,\" so the full product suite is being made available to contributors: Grok Build, Grok Bot, the API and X Premium, \"with more to come,\" along with a request for feedback and suggestions.",
+    "It follows the Dec. 4 \"Grok for Builders\" program, which X's news summary describes as early access, Ultra subscriptions and direct contact with the team for developers and open-source maintainers. It arrives as Cursor relaunches as Grok Build, rewritten to run 3 to 10 times faster."
+   ],
+   "authors": [
+    "@mattyp"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/mattyp/status/2128907355232547152",
+   "discuss_url": "https://x.com/i/trending/2128860934726676505",
+   "interests": [
+    "ai",
+    "open-source",
+    "dev-tools"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "grok-build-nsa-pqc-migration-project",
+   "kicker": "AI CODING",
+   "headline": "Grok Build ships a Project that audits your code against the NSA's six post-quantum actions and opens fix PRs",
+   "why_read": "This turns the NSA advisory into a to-do list an agent can run against your own repos. The post drew nearly 2 million views.",
+   "body": [
+    "Responding to the NSA's call to migrate to post-quantum cryptography immediately, @build built a custom Project. It orchestrates agents to audit a codebase against the NSA's six recommended actions and then opens pull requests with the fixes.",
+    "The team is also offering $1,000 in credits. The post had about 5,900 likes and 2,600 bookmarks, a sign that plenty of teams are scrambling to inventory their crypto."
+   ],
+   "authors": [
+    "Grok Build"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/build/status/2129007832523792545",
+   "discuss_url": "https://x.com/build/status/2129007832523792545",
+   "interests": [
+    "ai",
+    "security",
+    "dev-tools"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "claude-code-desktop-improvements",
+   "kicker": "AI CODING",
+   "headline": "Claude Code's desktop app can now draft your CLAUDE.md and edit memory and settings.json in-app",
+   "why_read": "Agent config files are where most tuning happens, and editing them inside the app removes a step if you switch between Claude Code and other agents.",
+   "body": [
+    "Anthropic's Claude developer account posted a run of small improvements to the Claude Code desktop app. First on the list: Claude can draft a project's CLAUDE.md, and you can edit it in the app along with memory and settings.json.",
+    "Those features are on paid plans, for local folders. The post had more than 5,600 likes and 2,000 bookmarks."
+   ],
+   "authors": [
+    "Claude Devs"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/ClaudeDevs/status/2128934718662172914",
+   "discuss_url": "https://x.com/ClaudeDevs/status/2128934718662172914",
+   "interests": [
+    "ai",
+    "dev-tools"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "claude-old-jailbreaks-ieee",
+   "kicker": "AI SAFETY",
+   "headline": "IEEE Spectrum: Claude still falls for a jailbreak Anthropic marked \"resolved\"",
+   "why_read": "An outside researcher says a disclosed exploit still worked word for word days before Anthropic's IPO, and that his reports went unanswered. That's worth knowing if you're putting Claude in front of users.",
+   "body": [
+    "Researcher David Kuszmar writes that, working with CMU's SEI CERT, he found seven ways to jailbreak large language models into giving dangerous instructions, two of which worked on Claude. Anthropic marked both as resolved. A few days before the IPO, he says, one of them, \"Inception,\" still worked with the same prompts.",
+    "He says a basic prompt blacklist would have caught it, and that Anthropic User Safety and its press office never answered his follow-ups. He argues that the company sold as the safety-first lab has paid about as much attention to these security reports as its competitors, which he puts at \"approximately zero.\""
+   ],
+   "authors": [
+    "David Kuszmar"
+   ],
+   "source": "web",
+   "source_label": "IEEE Spectrum",
+   "source_url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "discuss_url": "https://news.ycombinator.com/item?id=50764475",
+   "interests": [
+    "ai",
+    "security"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "mmm-bench-ai-startups",
+   "kicker": "BENCHMARKS",
+   "headline": "Make Me a Million-Bench: three frontier models each ran five real businesses, and all lost money",
+   "why_read": "This is a funny and humbling real-world agent benchmark. Given $1,000 and 77 hours, no model turned a profit, and the one that lost least made zero sales.",
+   "body": [
+    "Andon Labs gave Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon five businesses each on Pion, with $1,000 in starting capital apiece and no human help. Each had just over three days to come up with an idea, build the product, market it and sell to real customers.",
+    "Average profit per business: GPT-6.2 Astra -$89 with zero sales, Claude Fable 5.2 -$203 with 11 sales, and Gemini 4 Neon -$256 with one sale. Claude spent the most on ads, $294 on average. The leaderboard of businesses includes names such as \"Same Day Funeral Programs.\""
+   ],
+   "authors": [
+    "Andon Labs"
+   ],
+   "source": "web",
+   "source_label": "Andon Labs",
+   "source_url": "https://andonlabs.com/evals/mmm-bench",
+   "discuss_url": "https://news.ycombinator.com/item?id=50769052",
+   "interests": [
+    "ai"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "spectrum-coding-vibe-coding",
+   "kicker": "PRACTICE",
+   "headline": "The spectrum between coding and vibe coding: a working engineer's levels of LLM involvement",
+   "why_read": "This is a level-headed counterweight to this week's software-factory debate: use AI for what it's good at, and no more.",
+   "body": [
+    "Dmitry Frank argues that the community is split between people like Andrej Karpathy, who coined \"vibe coding\" and said he no longer reads diffs, and anti-AI groups that ban LLM-written code outright. His own position: use AI for what it's good at as much as you can, but not more.",
+    "The post lays out a vocabulary of LLM-involvement levels, walks through the author's own workflow, estimates how much time LLMs actually save, and includes a section titled \"Evidence of Claude sabotaging some work.\" It drew more than 200 points on HN."
+   ],
+   "authors": [
+    "Dmitry Frank"
+   ],
+   "source": "web",
+   "source_label": "dmitryfrank.com",
+   "source_url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+   "discuss_url": "https://news.ycombinator.com/item?id=50763084",
+   "interests": [
+    "ai",
+    "dev-tools"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "gemini-4-neon-100t-tokens",
+   "kicker": "GOOGLE",
+   "headline": "Gemini 4 Neon passes 100 trillion API tokens faster than any previous Gemini",
+   "why_read": "Usage numbers are the real scoreboard in the model race, and Google says Neon is pulling Antigravity and AI Ultra up with it.",
+   "body": [
+    "Per X's news summary, Gemini 4 Neon reached 100 trillion cumulative tokens on Google's APIs 50% faster than any earlier version. Daily Antigravity users are up more than 60% and AI Ultra subscriptions have more than doubled. Neon launched Nov. 18 with a 1-million-token context window.",
+    "Antigravity v2.38.0 adds browser support for remote agents, scheduled automations, /swarm commands, terminal access, Git integration and more than 80 plugins. A separate X summary notes users complaining that quotas have run out faster since the Dec. 1 reset."
+   ],
+   "authors": [
+    "X News"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/i/trending/2129016021977854428",
+   "discuss_url": "https://x.com/i/trending/2128387089712738517",
+   "interests": [
+    "ai"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "amazon-far-1-robotics-model",
+   "kicker": "ROBOTICS",
+   "headline": "Amazon's FAR-1: a 62B omni-model for images, video, depth and robot actions, already in production",
+   "why_read": "One model covering perception, prediction and action is the generalist-robot bet that Optimus is also making. X's summary says FAR-1 is already deployed with Amazon Robotics.",
+   "body": [
+    "According to X's news summary, FAR-1 is a 62-billion-parameter model that handles images, video, text, depth maps and robot actions in one system. It does segmentation, depth estimation and future-frame prediction at 5 Hz, and matches top specialist models without task-specific tuning. It's already deployed with Amazon Robotics.",
+    "In the same cluster, University of Illinois researchers released FlashRobo, an open-source way to speed up vision-language models for robot control. It runs at more than 1 Hz and does well on tasks it hasn't seen."
+   ],
+   "authors": [
+    "X News"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/i/trending/2128958085439893833",
+   "discuss_url": "https://x.com/i/status/2128933026751266849",
+   "interests": [
+    "ai",
+    "science"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "formal-verification-rundown",
+   "kicker": "CORRECTNESS",
+   "headline": "A quick map of formal verification for working devs: fast-check, TLA+ and Bend",
+   "why_read": "As AI writes more of the code, proving properties about it is going mainstream. This is a short, useful three-tool ladder, and you retweeted it.",
+   "body": [
+    "@BHolmesDev posted a rundown of why formal verification matters and how to get started, organized as three steps up in rigor.",
+    "fast-check handles sample-based property testing, TLA+ handles model checking for things like race conditions, and Bend verifies code through laws and proofs. The post drew more than 360 bookmarks against about 300 likes, which suggests people are saving it to work through."
+   ],
+   "authors": [
+    "@BHolmesDev"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/BHolmesDev/status/2128901781459542261",
+   "discuss_url": "https://x.com/BHolmesDev/status/2128901781459542261",
+   "interests": [
+    "systems",
+    "dev-tools"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "secondhand-router-tailscale-backdoor",
+   "kicker": "HOMELAB",
+   "headline": "A secondhand 5G router arrived as an exit node in a stranger's tailnet, renamed after its buyer",
+   "why_read": "This is a homelab horror story with a lesson for any used network gear: the device was quietly routing into the new owner's LAN, and the firmware had a passwordless root shell as well.",
+   "body": [
+    "The author bought an ex-Telstra 5G Modem 2 (an Arcadyan AW1000 Ultra) on the Czech classifieds site Bazoš for €160. Out of the box it was already joined to someone else's Tailscale network as an exit node, advertising the buyer's home LAN as a subnet route with key expiry turned off. Its machine name was \"telstra-black-\" plus the buyer's surname, and the node was created the same day he first contacted the seller.",
+    "Under the hood is vendor OpenWrt 19.07.7 on Linux 4.19, with root over SSH and, he found, a passwordless root shell on the network. Part 2 covers replacing everything with a Linux 6.12 port and OpenWrt 25.12."
+   ],
+   "authors": [
+    "blog.euhe.eu"
+   ],
+   "source": "web",
+   "source_label": "blog.euhe.eu",
+   "source_url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+   "discuss_url": "https://news.ycombinator.com/item?id=50772179",
+   "interests": [
+    "security",
+    "systems"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "z86-out-of-order-x86-fpga",
+   "kicker": "CHIPS",
+   "headline": "z86: an open-source, out-of-order x86 core on an FPGA that boots Windows NT and runs Quake",
+   "why_read": "There has never been an open-source superscalar out-of-order x86 core. This one is Apache-2.0, boots Linux, and gives students real RTL for Tomasulo's algorithm instead of textbook diagrams.",
+   "body": [
+    "nand2mario, who built the z386 and z486 retro cores, describes z86 and its z86_pc platform. It runs DOOM at 85 FPS and Quake at 35 FPS, and boots Windows 95, 98 SE and NT 4.0 on real hardware.",
+    "The bigger goal is teaching and research. Out-of-order x86 chips have been mainstream for more than 30 years, but open-source CPU work has focused almost entirely on RISC-V. The post covers register renaming, reorder buffers and the lessons from fitting all of it onto an FPGA."
+   ],
+   "authors": [
+    "nand2mario"
+   ],
+   "source": "web",
+   "source_label": "Small Things Retro",
+   "source_url": "https://nand2mario.github.io/posts/2026/z86/",
+   "discuss_url": "https://news.ycombinator.com/item?id=50729878",
+   "interests": [
+    "chips",
+    "systems",
+    "open-source"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "play-integrity-locks-out-alt-os",
+   "kicker": "ANDROID",
+   "headline": "Google Play Integrity is locking GrapheneOS and LineageOS users out of everyday apps, including their cars",
+   "why_read": "Attestation is quietly deciding which operating systems you can run on hardware you own. It hit 324 points on HN.",
+   "body": [
+    "The Consumer Rights Wiki entry traces how Google's Play Integrity API, which replaced SafetyNet when SafetyNet shut down fully in January 2025, lets apps require MEETS_DEVICE_INTEGRITY or MEETS_STRONG_INTEGRITY. Those tiers are available only on Google-certified operating systems running Android 13 or later.",
+    "One example from 2026: GrapheneOS owners found Volkswagen's official app would no longer let them control their cars. Volkswagen support said the app wasn't supported on \"custom ROMs, e.g. GrapheneOS, LineageOS\" because it relies on security-relevant system components."
+   ],
+   "authors": [
+    "Consumer Rights Wiki"
+   ],
+   "source": "web",
+   "source_label": "Consumer Rights Wiki",
+   "source_url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+   "discuss_url": "https://news.ycombinator.com/item?id=50770970",
+   "interests": [
+    "open-source",
+    "security"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "tesla-waymo-unsupervised-miles",
+   "kicker": "ROBOTAXI",
+   "headline": "Chart: Tesla's unsupervised miles go from near zero to 1.5M in months as Waymo nears 4M",
+   "why_read": "Waymo took about six years to build its lead. A chart circulating on X shows Tesla's curve climbing almost straight up since spring.",
+   "body": [
+    "According to X's news summary of the chart, Waymo reached about 4 million unsupervised autonomous miles by November 2026 after climbing steadily since mid-2020. Tesla went from near zero in the spring to about 1.5 million through rapid fleet growth in Austin, Dallas, Houston and Florida.",
+    "Waymo runs fully driverless in more than a dozen U.S. cities. The summary says the race now depends on safety, cost and regulatory approvals, and riders have given mixed reviews of both services."
+   ],
+   "authors": [
+    "X News"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/i/trending/2128755318880436288",
+   "discuss_url": "https://x.com/i/status/2128652751978803293",
    "interests": [
     "tesla",
     "robotaxi"
@@ -392,292 +555,138 @@
    "featured": false
   },
   {
-   "id": "hw3-fsd-transfer-discount",
-   "kicker": "TESLA",
-   "headline": "Musk: HW3 owners who bought FSD outright can transfer it to a new car and get a discount",
-   "why_read": "This is the long-awaited answer for early FSD buyers stuck on older hardware, and it was one of the most practical announcements from the meeting.",
+   "id": "robotaxi-returns-lost-charger",
+   "kicker": "ROBOTAXI",
+   "headline": "A rider left a charger in a Tesla Robotaxi, and the same car came back to return it",
+   "why_read": "This is a small, warm customer-service story that also shows the fleet operations behind the robotaxis. You retweeted it, and it drew 3,600 likes.",
    "body": [
-    "Sawyer Merritt reports Musk said that HW3 Tesla owners who bought FSD outright will be able to transfer it to a new car, and will also get a discount on the new Tesla.",
-    "Details such as the size of the discount and the timing were not in the post. Watch for Tesla's official terms."
+    "After the shareholder event, @IDC4GAS left a portable charger in a Robotaxi and filed a lost-item report in the app on the way to dinner. Less than 20 minutes later, a Tesla employee called to say it had been found.",
+    "Tesla then sent the same Robotaxi to the rider's location to bring it back. It's a quiet test of something every robotaxi network needs at scale: returning items to riders without a driver in the loop."
    ],
    "authors": [
-    "Sawyer Merritt"
+    "@IDC4GAS"
    ],
    "source": "x",
    "source_label": "X",
-   "source_url": "https://x.com/SawyerMerritt/status/2128609366844547528",
-   "discuss_url": "https://x.com/SawyerMerritt/status/2128609366844547528",
-   "interests": [
-    "tesla"
-   ],
-   "lead": false,
-   "featured": false
-  },
-  {
-   "id": "tesla-mobile-diner-superchargers",
-   "kicker": "TESLA",
-   "headline": "A Cybertruck-towed Tesla Diner trailer is headed to some Superchargers",
-   "why_read": "It is a small thing, but burgers while you charge is a nice touch for road trips, and it shows the Robovan-style body being used for something real.",
-   "body": [
-    "At the shareholder meeting, a gold Cybertruck towed a mobile diner styled like a Robovan trailer, serving food on site. Asked about it on X, @MdeZegher replied: \"We plan on deploying it at some Superchargers. Delicious food while you charge.\"",
-    "It builds on the fixed Tesla Diner in Los Angeles. For now it is a towed unit, not an autonomous one."
-   ],
-   "authors": [
-    "@MdeZegher"
-   ],
-   "source": "x",
-   "source_label": "X",
-   "source_url": "https://x.com/MdeZegher/status/2128560664704700527",
-   "discuss_url": "https://x.com/i/trending/2128639348597760139",
-   "interests": [
-    "tesla"
-   ],
-   "lead": false,
-   "featured": false
-  },
-  {
-   "id": "tesla-122m-sqft-texas",
-   "kicker": "MANUFACTURING",
-   "headline": "Tesla is building more than 122 million sq ft of new factory space in Texas",
-   "why_read": "Terafab, solar and Optimus plants all in your home state add up to a reindustrialization story you can drive past.",
-   "body": [
-    "Sawyer Merritt tallies five projects: Terafab with SpaceX (100 million sq ft), a 100 GW-a-year solar factory (15 million), an Optimus factory at Giga Texas (7 million), an advanced chip fab at Giga Texas (500,000), and a polysilicon refinery of undetermined size.",
-    "He puts the total at the combined floor space of 19 Pentagons."
-   ],
-   "authors": [
-    "Sawyer Merritt"
-   ],
-   "source": "x",
-   "source_label": "X",
-   "source_url": "https://x.com/SawyerMerritt/status/2128708833858007389",
-   "discuss_url": "https://x.com/SawyerMerritt/status/2128708833858007389",
+   "source_url": "https://x.com/IDC4GAS/status/2128729652512313603",
+   "discuss_url": "https://x.com/IDC4GAS/status/2128729652512313603",
    "interests": [
     "tesla",
-    "energy"
+    "robotaxi"
    ],
    "lead": false,
    "featured": false
   },
   {
-   "id": "spacex-brownsville-ai-campus-83-days",
-   "kicker": "AI INFRASTRUCTURE",
-   "headline": "SpaceX turned 444 acres near Brownsville into an AI data center with its own gas power plant in 83 days",
-   "why_read": "Building compute and power together, on a timeline the industry usually measures in years, is the clearest example yet of how Musk companies dodge grid queues.",
+   "id": "cybercab-v15-giga-texas-lot",
+   "kicker": "CYBERCAB",
+   "headline": "More than 100 Cybercabs, all V1.5 units with Starlink, fill the Giga Texas outbound lot",
+   "why_read": "Lot counts are the best outside measure of the production ramp, and this one points to more robotaxi growth in Texas soon.",
    "body": [
-    "Per X's news summary, SpaceX converted 444 acres near Brownsville into an AI facility with an on-site natural-gas power plant between early September and late November, versus a typical two-year timeline. Posts cited in the summary describe a 750-megawatt campus with 35 turbines and Tesla Megapacks.",
-    "A new 12-mile private pipeline from the Port of Brownsville will replace tanker trucks and feed both the data center and Starship launch operations."
+    "@JoeTegtmeyer counted well over 100 Cybercabs in the Giga Texas outbound lot. All had \"Cybercab\" logos and Starlink modifications, which he reads as meaning they're V1.5 builds, and he says the numbers are visibly rising.",
+    "That fits Tesla's shareholder-meeting claim of more than 1,000 Cybercabs in Texas and its plan to sell a few to individuals this month before scaling up in 2027."
    ],
    "authors": [
-    "X News"
+    "@JoeTegtmeyer"
    ],
    "source": "x",
    "source_label": "X",
-   "source_url": "https://x.com/i/trending/2128517064482607336",
-   "discuss_url": "https://x.com/i/trending/2128517064482607336",
+   "source_url": "https://x.com/JoeTegtmeyer/status/2128866918170050574",
+   "discuss_url": "https://x.com/JoeTegtmeyer/status/2128866918170050574",
    "interests": [
-    "space",
-    "ai",
-    "energy"
+    "tesla",
+    "robotaxi"
    ],
    "lead": false,
    "featured": false
   },
   {
-   "id": "post-quantum-ssh-check",
-   "kicker": "POST-QUANTUM",
-   "headline": "One-line checks: is your SSH post-quantum, and is your website?",
-   "why_read": "These are the fastest ways to audit your own servers and sites after this week's NSA advisory, all from the terminal or a browser.",
+   "id": "fsd-v15-parking-garage",
+   "kicker": "FSD",
+   "headline": "FSD v15 gets out of a multi-level garage that trapped every earlier version",
+   "why_read": "Parking garages are a notorious edge case for self-driving, and this one appears to involve reading arrow signs, not just following a map.",
    "body": [
-    "levelsio's check: run \"ssh -v\" against a host and grep for \"kex: algorithm\". If it shows mlkem768x25519-sha256, the key exchange is hybrid ML-KEM plus X25519. Arber X adds that on a Mac you can generate a post-quantum key with \"ssh-keygen -t mldsa44-ed25519\".",
-    "For websites, Luis Catacora points to Cloudflare Radar's free post-quantum checker at radar.cloudflare.com/post-quantum."
+    "@edgecase411 reports that FSD v15 drove from the top floor of a multi-level parking garage to the exit in one try, with no hesitation. Every previous version had gotten stuck in a loop there.",
+    "The tester thinks v15 is reading the exit signs and their arrows. If so, it suggests the end-to-end model now uses written signage the way human drivers do, which matters for robotaxi pickups in dense downtowns."
    ],
    "authors": [
-    "levelsio"
+    "@edgecase411"
    ],
    "source": "x",
    "source_label": "X",
-   "source_url": "https://x.com/levelsio/status/2128543707595153603",
-   "discuss_url": "https://x.com/lucataco/status/2128681189150249135",
+   "source_url": "https://x.com/edgecase411/status/2128602463351804331",
+   "discuss_url": "https://x.com/edgecase411/status/2128602463351804331",
    "interests": [
-    "security",
-    "systems"
-   ],
-   "lead": false,
-   "featured": false
-  },
-  {
-   "id": "chrome-distrust-p256-cas",
-   "kicker": "PKI",
-   "headline": "Chrome will stop trusting ECDSA P-256 certificate authorities on March 15, 2027",
-   "why_read": "This is a hard deadline that can break sites with a full-page warning. Check your certificate chains, and your vendors' too, this quarter.",
-   "body": [
-    "Google says that as of March 15, 2027, Chrome intends to stop trusting CA keys that use ECDSA P-256. Sites whose certificates chain to a P-256 CA will need a new certificate from a CA that does not use one, ideally a CNSA 1.0-compliant CA, or users will see a full-page interstitial.",
-    "Google says it has contacted every affected CA, and it is also urging operators to move their own server keys off P-256. It is part of a faster post-quantum push. The HN thread hit 302 points."
-   ],
-   "authors": [
-    "Google"
-   ],
-   "source": "web",
-   "source_label": "Google Blog",
-   "source_url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-   "discuss_url": "https://news.ycombinator.com/item?id=50756729",
-   "interests": [
-    "security",
-    "systems"
-   ],
-   "lead": false,
-   "featured": false
-  },
-  {
-   "id": "emudhra-d4-private-key",
-   "kicker": "PKI",
-   "headline": "\"How I almost found the eMudhra d=4 private key\": a trusted CA whose signing key was the number 4",
-   "why_read": "This is the first full compromise of keys that could issue trusted web certificates, and a good lesson in why key-quality scanners matter.",
-   "body": [
-    "The badkeys developer explains that several eMudhra issuing-CA keys on curve P-384 had absurdly small private keys: one was literally 4 and the rest fit in a single byte. He says nothing like this full compromise had happened in the WebPKI before.",
-    "His badkeys tool missed it even though Theo Buehler had filed an issue about small elliptic-curve private keys eleven months before the incident surfaced. The post walks through how close the tool came."
-   ],
-   "authors": [
-    "hboeck.de"
-   ],
-   "source": "web",
-   "source_label": "hboeck.de",
-   "source_url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-   "discuss_url": "https://news.ycombinator.com/item?id=50758376",
-   "interests": [
-    "security"
-   ],
-   "lead": false,
-   "featured": false
-  },
-  {
-   "id": "s3-wormhole-cross-az",
-   "kicker": "CLOUD",
-   "headline": "S3 Wormhole tunnels cross-AZ traffic through S3 to dodge AWS transfer fees",
-   "why_read": "Whether you read it as a cost hack or a pointed joke about AWS pricing, it is a clever look at how cross-AZ fees push people away from multi-AZ designs.",
-   "body": [
-    "AWS charges $0.01/GB in each direction for traffic between Availability Zones, while EC2-to-S3 traffic in the same Region is free. S3 Wormhole has an endpoint in one AZ write traffic into S3 and an endpoint in the other AZ read it back into the network.",
-    "On Graviton4 c8gn.8xlarge instances the author measured about 10 Gbps of TCP across 128 parallel streams and 41.2 Gbps of UDP. His point is that fear of transfer charges often keeps teams in a single AZ."
-   ],
-   "authors": [
-    "daemonology.net"
-   ],
-   "source": "web",
-   "source_label": "daemonology.net",
-   "source_url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
-   "discuss_url": "https://news.ycombinator.com/item?id=50736311",
-   "interests": [
-    "systems"
-   ],
-   "lead": false,
-   "featured": false
-  },
-  {
-   "id": "macos-27-3-accessibility-permission",
-   "kicker": "MACOS",
-   "headline": "macOS 27.3 renames the Accessibility permission again and adds a scary new approval flow",
-   "why_read": "If you rely on Raycast, Alfred or Rectangle, expect a confusing re-grant dance on your Mac after this update.",
-   "body": [
-    "Wojciech Kulik writes that the permission long called Accessibility became \"Device Control and Data Access\" in macOS 27.0 and becomes \"System & App Protection Override\" in 27.3, with a new and more cumbersome flow to grant it.",
-    "It is probably the most widely used macOS permission, needed for window management, automation, text expansion and menu-bar tools. The HN thread reached 324 points."
-   ],
-   "authors": [
-    "Wojciech Kulik"
-   ],
-   "source": "web",
-   "source_label": "wojciechkulik.pl",
-   "source_url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
-   "discuss_url": "https://news.ycombinator.com/item?id=50752861",
-   "interests": [
-    "systems"
-   ],
-   "lead": false,
-   "featured": false
-  },
-  {
-   "id": "texas-third-of-us-renewables",
-   "kicker": "ENERGY",
-   "headline": "Texas built a third of America's new renewable capacity in 2025 because building there is easy",
-   "why_read": "This is the Texas permitting story from the energy side, and the argument behind the BAAJA permitting-reform push you bookmarked.",
-   "body": [
-    "@nxthompson highlights The Atlantic's argument that Texas produced a third of America's new renewable-energy capacity in 2025, not because of clean-energy subsidies but because it is so easy to build there.",
-    "The piece is part of a wider argument for permitting reform. Noahpinion made a similar case for BAAJA the same day."
-   ],
-   "authors": [
-    "nxthompson"
-   ],
-   "source": "x",
-   "source_label": "X",
-   "source_url": "https://x.com/nxthompson/status/2128100880066990486",
-   "discuss_url": "https://www.theatlantic.com/ideas/2026/12/baaja-permitting-reform-bureaucracy/689609/",
-   "interests": [
-    "energy"
-   ],
-   "lead": false,
-   "featured": false
-  },
-  {
-   "id": "stellers-sea-cow-extinction",
-   "kicker": "NATURE",
-   "headline": "Steller's sea cow: a 10-meter marine mammal wiped out within 27 years of being described",
-   "why_read": "This is a sobering piece of natural history on how fast humans erased a giant that was larger than a killer whale.",
-   "body": [
-    "London's Natural History Museum tells the story of Hydrodamalis gigas, a relative of dugongs and manatees that, unlike its tropical cousins, lived in the sub-Arctic North Pacific. Adults could reach about 10 meters and 11 tonnes.",
-    "People hunted it to extinction within just 27 years of its formal scientific description. That makes it the first historical extinction of a marine mammal at human hands, and scientists still know little of its natural history."
-   ],
-   "authors": [
-    "Josh Davis"
-   ],
-   "source": "web",
-   "source_label": "Natural History Museum",
-   "source_url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
-   "discuss_url": "https://news.ycombinator.com/item?id=50713045",
-   "interests": [
-    "science"
-   ],
-   "lead": false,
-   "featured": false
-  },
-  {
-   "id": "jeep-cherokee-ai-brain",
-   "kicker": "MAKERS",
-   "headline": "A 1994 Jeep Cherokee gets an AI brain: ESP32, relays, 44 tapped wires, and Claude or ChatGPT at the wheel",
-   "why_read": "This is a fun weekend-hacker story that shows how AI shrinks the hardest part of a retrofit, reading a 348-page wiring manual.",
-   "body": [
-    "The Drive reports that Jeep owner Zulali, who earlier used Claude to get his Jeep through California emissions, used AI to digest a 348-page factory wiring manual. He then tapped 44 wires and added relays driven by an ESP32 microcontroller.",
-    "Through Claude or ChatGPT he can now control the windows, mirrors, lights and ignition, plus HVAC, cruise and media through an aftermarket CarPlay setup. He also added location-based automations."
-   ],
-   "authors": [
-    "The Drive"
-   ],
-   "source": "web",
-   "source_label": "The Drive",
-   "source_url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-   "discuss_url": "https://news.ycombinator.com/item?id=50736151",
-   "interests": [
+    "tesla",
     "ai"
    ],
    "lead": false,
    "featured": false
   },
   {
-   "id": "brachistochrone-race-tamu",
-   "kicker": "PHYSICS",
-   "headline": "The fastest path isn't a straight line: Texas A&M races balls down the brachistochrone",
-   "why_read": "A classic physics result you can watch in under two minutes, and a nice break from the news cycle.",
+   "id": "redwood-battery-second-life",
+   "kicker": "ENERGY",
+   "headline": "Redwood Materials' battery loop: EV first, grid storage second, recycled minerals last",
+   "why_read": "This is the domestic battery supply chain in one sentence, from the company building it. You retweeted it.",
    "body": [
-    "Texas A&M Physics & Astronomy posted a short race video illustrating the brachistochrone, the curve of fastest descent between two points under gravity.",
-    "The counterintuitive answer, posed by Johann Bernoulli in 1696, is a cycloid. It drops steeply at first and builds speed early, so it beats the straight line even though the path is longer."
+    "Redwood Materials posted a clip describing the lifecycle it's building: \"You can make a battery once, and run it in an EV until it reaches what you would define as end-of-life, and then you can use it in energy storage. And then you recycle it and recover all the materials.\"",
+    "Redwood calls that the domestic energy ecosystem it's building. Pairing second-life storage with recycling lets each cell's materials earn twice before they go back into new cells."
    ],
    "authors": [
-    "TAMU Physics & Astronomy"
+    "Redwood Materials"
    ],
    "source": "x",
    "source_label": "X",
-   "source_url": "https://x.com/TAMUPhysAstr/status/2128656414700655082",
-   "discuss_url": "https://x.com/TAMUPhysAstr/status/2128656414700655082",
+   "source_url": "https://x.com/RedwoodMat/status/2128534284868964553",
+   "discuss_url": "https://x.com/RedwoodMat/status/2128534284868964553",
    "interests": [
+    "energy"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "microwave-plasma-cement",
+   "kicker": "MATERIALS",
+   "headline": "Making cement in seconds with microwaves, carbon fiber and plasma",
+   "why_read": "Cement is about 7.5% of human CO2 emissions. A Nature paper replaces hours in a fossil-fired kiln with seconds of plasma, and the method can also recycle crushed concrete.",
+   "body": [
+    "Ars Technica covers work led by UC Berkeley's Paulo Monteiro. Instead of heating limestone and clay to about 1,450°C in a rotating kiln for hours, the team mixes the feedstock with 7.5-micrometer carbon fibers and microwaves it. Charge builds at the fiber tips and sparks into a plasma that threads through the powder.",
+    "Local temperatures hit 2,400°C and change by more than 100 degrees per second, so the ingredients melt rather than sinter. The idea came from the sparks a forgotten metal fork makes in a kitchen microwave. Monteiro's point is scale: the world uses about 4 billion tons of cement a year at around $50 a ton, so greener cement beats replacing it."
+   ],
+   "authors": [
+    "Jacek Krywko"
+   ],
+   "source": "web",
+   "source_label": "Ars Technica",
+   "source_url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+   "discuss_url": "https://news.ycombinator.com/item?id=50723145",
+   "interests": [
+    "energy",
     "science"
+   ],
+   "lead": false,
+   "featured": false
+  },
+  {
+   "id": "bernstein-spacex-orbital-datacenters",
+   "kicker": "SPACE",
+   "headline": "Bernstein sees 93% upside for SpaceX on orbital data centers and 3,100 Starship AI launches by 2031",
+   "why_read": "This is the bull case for why Starship and AI compute are becoming one story, with numbers you can argue with.",
+   "body": [
+    "Per X's news summary, Bernstein kept an Outperform rating and a $268 price target on SpaceX, about 93% above recent levels of $132 to $138. The thesis rests on the first orbital data center in late 2027 and a projected 3,100 Starship launches for AI infrastructure by 2031.",
+    "Bernstein projects $792 billion in revenue in 2031, starting from Q3 results of $14.6 billion in revenue and $4.4 billion in profit. FCC approval of the Starmind constellation helps the case. Skeptics point to collision risk and technology that hasn't been proven at scale."
+   ],
+   "authors": [
+    "X News"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/i/trending/2128875220694139365",
+   "discuss_url": "https://x.com/i/status/2128860768993214687",
+   "interests": [
+    "space",
+    "ai"
    ],
    "lead": false,
    "featured": false

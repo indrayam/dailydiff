@@ -161,7 +161,7 @@
   }
 
   function renderStory(story, type) {
-    const classes = ["story", "is-" + type, "no-image"];
+    const classes = ["story", "is-" + type];
     const authors = bylineAuthors(story.authors);
     const sourceHref = safeUrl(story.source_url) || "#";
     const sourceLabel = story.source_label || String(story.source || "").toUpperCase();

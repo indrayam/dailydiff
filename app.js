@@ -14,9 +14,6 @@
     science: "Science",
   };
 
-  const MASTHEAD_TITLE = "The Daily Diff";
-  const MASTHEAD_TAGLINE = "True Signals in a sea of Noise";
-
   const state = {
     edition: null,
     source: "all",
@@ -84,7 +81,6 @@
       updated.dateTime = updatedAt.toISOString();
     }
 
-    document.title = MASTHEAD_TITLE + " | " + MASTHEAD_TAGLINE;
     const colophon = document.getElementById("edition-colophon-date");
     if (colophon) colophon.textContent = dateLabel;
   }

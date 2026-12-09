@@ -1,700 +1,687 @@
 {
-  "date": "2026-12-08",
-  "weekday": "Tuesday",
-  "title": "The Daily Diff",
-  "stories": [
-    {
-      "id": "alpoge-abc-vojta-with-claude",
-      "kicker": "MATH × AI",
-      "headline": "Levent Alpöge claims proofs of abc, Vojta and effective Mordell, found while leaning heavily on Claude",
-      "why_read": "If even part of this holds up, it is the biggest number-theory claim in decades and the clearest case yet of a frontier model inside real research. Treat it as a claim, not a result, until the papers land.",
-      "body": [
-        "In a long post on X, number theorist Levent Alpöge says that a couple of days after GRH, he and an anonymous-for-now colleague obtained, \"heavily heavily using Claude,\" a list that reads like a wish list for the field: abc over number fields, effective Roth, effective Mordell, Vojta's conjecture, effective Zilber-Pink for mixed Shimura varieties, a candidate notion of absolute shtuki, and a new proof of ERH, Artin and Dedekind, plus corollaries such as Skolem decidability.",
-        "His framing is that the hard part was finding the right definition, after which \"everything was ready,\" and he describes it as feeling like \"finally being able to meet the integers for the first time.\" The Hacker News thread (389 points, 332 comments) is a mix of awe and caution: nothing is written up or refereed yet, and claims of this size need years of checking."
-      ],
-      "authors": [
-        "Levent Alpöge"
-      ],
-      "source": "x",
-      "source_label": "@__alpoge__",
-      "source_url": "https://x.com/__alpoge__/status/2130080183470411888",
-      "discuss_url": "https://news.ycombinator.com/item?id=50802204",
-      "interests": [
-        "math",
-        "ai",
-        "science"
-      ],
-      "lead": true,
-      "featured": false
-    },
-    {
-      "id": "nyt-sues-spacexsi-over-grok",
-      "kicker": "AI × LAW",
-      "headline": "The New York Times sues SpaceXSI, seeking billions and the destruction of Grok models trained on its articles",
-      "why_read": "It is the first major US newsroom to take Grok's maker to court over training data, and the remedy it asks for, deleting models, goes straight at the product you use every day.",
-      "body": [
-        "Per X's news summary, the suit was filed Monday in San Francisco federal court and alleges systematic copyright infringement: Grok reciting Times content verbatim, summarizing it closely and mimicking its style while steering readers away from the paper's own sites. The Times wants billions in damages, an injunction, and the destruction of any Grok models built on its material.",
-        "The Times already has a long-running case against OpenAI and Microsoft; this widens the front to SpaceXSI. The interesting question for builders is the remedy: courts have rarely ordered model weights destroyed, and how this one is argued will shape what training-data hygiene looks like for every frontier lab."
-      ],
-      "authors": [
-        "X News"
-      ],
-      "source": "x",
-      "source_label": "X News",
-      "source_url": "https://x.com/i/trending/2130192133688807574",
-      "discuss_url": "https://x.com/i/trending/2130192133688807574",
-      "interests": [
-        "ai",
-        "grok"
-      ],
-      "lead": true,
-      "featured": false
-    },
-    {
-      "id": "microsoft-freehand-minimal-harness",
-      "kicker": "AI CODING",
-      "headline": "Microsoft Research's Freehand: a bash tool and a 200-word prompt beat the big labs' own coding harnesses",
-      "why_read": "The Bitter Lesson, applied to agent harnesses. If a minimal loop wins with frontier models, a lot of scaffolding you maintain may be dead weight.",
-      "body": [
-        "According to X's news summaries, Freehand gives a frontier model just a bash tool, a roughly 200-word runtime prompt, an editable transcript it uses as memory, and usage meters. Across 11 tests in five domains, including Terminal-Bench 4 and OSWorld 2.1, it topped first-party harnesses from OpenAI, Anthropic and Google by 5.1 points on average while cutting cost by 49% and time by up to 62%.",
-        "The caveat in the same coverage matters: structured harnesses still win with weaker models, so the lesson is less \"delete your tooling\" than \"stop over-constraining strong models.\" Freehand is open source on GitHub and meant to run sandboxed."
-      ],
-      "authors": [
-        "X News"
-      ],
-      "source": "x",
-      "source_label": "X News",
-      "source_url": "https://x.com/i/trending/2130253441360351431",
-      "discuss_url": "https://x.com/i/trending/2130253441360351431",
-      "interests": [
-        "ai",
-        "dev-tools",
-        "open-source"
-      ],
-      "lead": false,
-      "featured": true
-    },
-    {
-      "id": "linux-tcp-port-hijack-cve",
-      "kicker": "SECURITY",
-      "headline": "Any unprivileged Linux user could silently hijack another program's TCP port, on every kernel since 4.11",
-      "why_read": "A quiet, config-independent bug in a hot path: the victim service never sees an error, its clients just start talking to the attacker. Check your kernel versions today.",
-      "body": [
-        "The writeup for CVE-2026-143532 (CVSS 7.8) traces it to a performance shortcut in TCP bind. To avoid walking thousands of SO_REUSEPORT sockets, the kernel caches one socket that already passed the conflict check in the port's fast_* fields, and a later look-alike socket can skip the real check. Result: an unprivileged process can take over a port another program is listening on and receive all of its new connections.",
-        "Affected: kernels v4.11 (April 2017) through v7.4-rc3, whatever their configuration, for services listening on TCP 0.0.0.0 but not also on IPv6. Fixed in v7.4-rc4 and stable 6.1.194, 6.6.164, 6.12.121, 6.18.67 and 7.3.8, released December 6."
-      ],
-      "authors": [
-        "agus.red"
-      ],
-      "source": "hn",
-      "source_label": "agus.red",
-      "source_url": "https://agus.red/writeups/tcp-port-hijack/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50800677",
-      "interests": [
-        "systems",
-        "security"
-      ],
-      "lead": false,
-      "featured": true
-    },
-    {
-      "id": "interoperable-context-agents",
-      "kicker": "AGENTS",
-      "headline": "NVIDIA, OpenAI, Microsoft and Notion launch Interoperable Context so agents can carry skills and knowledge across apps",
-      "why_read": "Portable context is the next fight after MCP. Worth watching who controls the format, and whether your notes stay yours.",
-      "body": [
-        "Per X's news summary, the four companies' joint letter proposes a way for agents to share knowledge bases, skills, instructions and documents across platforms, building on the Model Context Protocol while keeping conversation histories private. Their argument: reliable context, meaning habits, trusted sources and team workflows, is what makes agents actually useful.",
-        "The sharpest pushback came from Obsidian's founder, who argued real interoperability is open formats users control directly, like plain text and Markdown, without permissions or committees. For anyone running skills and memory across several agents, that tension is the whole story."
-      ],
-      "authors": [
-        "X News"
-      ],
-      "source": "x",
-      "source_label": "X News",
-      "source_url": "https://x.com/i/trending/2129997583426679013",
-      "discuss_url": "https://x.com/i/trending/2129997583426679013",
-      "interests": [
-        "ai",
-        "dev-tools"
-      ],
-      "lead": false,
-      "featured": true
-    },
-    {
-      "id": "tesla-spacex-premium-gap",
-      "kicker": "TESLA × SPACEX",
-      "headline": "CNBC's Faber: Tesla-SpaceX talks stalled on a 10%-30% premium gap that the two sides couldn't bridge",
-      "why_read": "The first concrete account of why the merger paused, and it is about price, not strategy. Pairs with the bull case for staying separate that you retweeted.",
-      "body": [
-        "On Squawk on the Street, David Faber said what he'd heard was that talks centered on a premium of 10% to 30%, with SpaceX wanting to pay toward the low end and Tesla's special committee arguing for the high end, a disparity they couldn't close.",
-        "A long post you retweeted from @thecybersurg argues Tesla holders may be better off anyway: a premium would be like cashing out a lottery ticket early, and a combined stock would take a 10%-15% hit on any Starship anomaly. The companies can still collaborate closely without merging, the post argues, while each keeps its own upside."
-      ],
-      "authors": [
-        "Sawyer Merritt",
-        "David Faber"
-      ],
-      "source": "x",
-      "source_label": "@SawyerMerritt",
-      "source_url": "https://x.com/SawyerMerritt/status/2130034580640145687",
-      "discuss_url": "https://x.com/SawyerMerritt/status/2130034580640145687",
-      "interests": [
-        "tesla",
-        "space"
-      ],
-      "lead": false,
-      "featured": true
-    },
-    {
-      "id": "cohere-transcribe-2-open-weight",
-      "kicker": "OPEN MODELS",
-      "headline": "Cohere Transcribe 2 tops the Open ASR Leaderboard, Apache 2.0, with a 450M Nano model for the edge",
-      "why_read": "Open-weight speech recognition you can self-host, now with word timestamps and language detection built in. A real option for local dictation and meeting pipelines.",
-      "body": [
-        "Cohere says Transcribe 2 is the most accurate open-weight model on the Open ASR Leaderboard across diverse real-world conditions, and that both it and the new 450M-parameter Nano set a new Pareto frontier for offline processing and state-of-the-art serving throughput on vLLM.",
-        "New built-ins include word-level timestamps, automatic language detection, and verbatim or clean transcripts. Weights are on Hugging Face under Apache 2.0, with managed inference through Cohere's API and Model Vault. HN gave it 383 points."
-      ],
-      "authors": [
-        "Cohere Team"
-      ],
-      "source": "hn",
-      "source_label": "Cohere",
-      "source_url": "https://cohere.com/blog/transcribe-2",
-      "discuss_url": "https://news.ycombinator.com/item?id=50799662",
-      "interests": [
-        "ai",
-        "open-source"
-      ],
-      "lead": false,
-      "featured": true
-    },
-    {
-      "id": "grok-bot-pages-comment-edits",
-      "kicker": "GROK BOT",
-      "headline": "Grok Bot can now edit Pages from your comments, and Pages pull live data from connected apps",
-      "why_read": "You retweeted it last night. Comment-to-edit turns a generated report into something you can steer like a Google Doc, and live data keeps dashboards from going stale.",
-      "body": [
-        "The @bot account announced that you can comment on any part of a report, memo or dashboard and Bot makes the change. Pages can also pull live data from your connected apps, so they are current every time you open them.",
-        "X's news summary adds that each viewer sees numbers tailored to their own linked accounts, and that early users report faster work on things like sales pipelines and hiring plans, with some hitting usage caps."
-      ],
-      "authors": [
-        "Grok Bot"
-      ],
-      "source": "x",
-      "source_label": "@bot",
-      "source_url": "https://x.com/bot/status/2130059351486570836",
-      "discuss_url": "https://x.com/bot/status/2130059351486570836",
-      "interests": [
-        "ai",
-        "grok"
-      ],
-      "lead": false,
-      "featured": true
-    },
-    {
-      "id": "linux-ipv6-conntrack-firewall-bypass",
-      "kicker": "SECURITY",
-      "headline": "A 21-year-old IPv6 conntrack bug lets crafted packets slip past Linux stateful firewalls",
-      "why_read": "Second Linux kernel patch of the day. This one is critical (CVSS 9.1) and touches anything doing stateful filtering with IPv6.",
-      "body": [
-        "Orca Security describes CVE-2026-139281 in Netfilter's IPv6 fragment reassembly code (nf_conntrack_reasm.c): find_prev_fhdr() stores a Next Header byte offset in a u8, so a long enough chain of IPv6 extension headers overflows it and lets attackers bypass iptables or nftables stateful rules to reach services that should be blocked.",
-        "It affects kernels 2.6.15 through 7.3.x with IPv6 conntrack enabled. No public proof-of-concept or in-the-wild exploitation was reported at writing. Fixes are in 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6 and mainline 7.4-rc1."
-      ],
-      "authors": [
-        "Orca Security"
-      ],
-      "source": "hn",
-      "source_label": "Orca Security",
-      "source_url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50800830",
-      "interests": [
-        "systems",
-        "security"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "zoom-codec-zero-day-by-hand",
-      "kicker": "SECURITY",
-      "headline": "A human races AI: 60-70 hours to find a still-unpatched RCE in Zoom's custom video codec",
-      "why_read": "A fun counterpoint to the AI-finds-zero-days headlines, and a good lesson in working smarter: read the exported symbols, not a 300MB binary.",
-      "body": [
-        "Inspired by a writeup in which AI found a Zoom zero-day in under 24 hours, the author tried to do the same by hand and timed it: four days, 8am to 2am, roughly 60 to 70 hours. The Linux zoom binary was over 300MB and IDA Pro found 500,000 functions, so he switched to the Windows, macOS and Android builds, which are modular and export about 70,000 function names.",
-        "The post says the remote-code-execution bug it found in Zoom's custom codec was still unpatched at publication. He explicitly does not recommend anyone repeat the marathon."
-      ],
-      "authors": [
-        "MrBruh"
-      ],
-      "source": "hn",
-      "source_label": "mrbruh.com",
-      "source_url": "https://mrbruh.com/zoom/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50803168",
-      "interests": [
-        "security",
-        "ai"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "grok-bot-in-whatsapp",
-      "kicker": "GROK BOT",
-      "headline": "You can now chat with Grok Bot directly inside WhatsApp",
-      "why_read": "Another channel for your bots, set up in three steps. Handy for reaching an agent from a phone without opening another app.",
-      "body": [
-        "As @gambrill laid out in the post you retweeted: in WhatsApp, go to Settings, Agent, Add an Agent, which asks for a name and generates an API key. Then tell Grok Bot you want to chat with it via WhatsApp and point it at WhatsApp's setup FAQ so it configures itself.",
-        "It lands the same weekend as Grok University and comment-editable Pages, part of a steady push to put Bot wherever people already spend their day."
-      ],
-      "authors": [
-        "@gambrill"
-      ],
-      "source": "x",
-      "source_label": "@gambrill",
-      "source_url": "https://x.com/gambrill/status/2129915483168092255",
-      "discuss_url": "https://x.com/gambrill/status/2129915483168092255",
-      "interests": [
-        "ai",
-        "grok"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "grok-university-beta",
-      "kicker": "GROK",
-      "headline": "Grok University opens in beta at learn.grok.com with free courses on directing agents",
-      "why_read": "You both bookmarked and retweeted it. Free, self-paced material on going from prompting to orchestrating agents, with shareable badges.",
-      "body": [
-        "Agrim Singh says the SpaceXAI team put together free courses to bridge the gap from basic prompting to real daily leverage with Grok Build and Grok Bot: intro to Grok Bot, Grok Bot for marketing, getting started with Grok Build and directing agents, and the five levels of AI adoption, from assisting to orchestrating.",
-        "X's news summary counts six interactive courses, 12 webinars and three articles so far, with community meetups planned in dozens of cities. It is early beta and he is asking what people want next."
-      ],
-      "authors": [
-        "Agrim Singh"
-      ],
-      "source": "x",
-      "source_label": "@agrimsingh",
-      "source_url": "https://x.com/agrimsingh/status/2129827127319052424",
-      "discuss_url": "https://x.com/agrimsingh/status/2129827127319052424",
-      "interests": [
-        "ai",
-        "grok"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "andrew-ng-agent-harness-course",
-      "kicker": "LEARNING",
-      "headline": "Andrew Ng launches \"Agent Harness Engineering,\" with an AI guide that watches you build",
-      "why_read": "Harnesses are the hot topic of the week (see Freehand). This is a hands-on way to build one, with a practice environment instead of slides.",
-      "body": [
-        "DeepLearning.AI's new short course covers the basics of building an agent harness. The twist is a Practice Build environment: you prompt a coding agent to build a harness, while a separate AI guide watches over your shoulder, gives suggestions and cheers progress.",
-        "Ng calls it a new way to practice AI engineering skills. You retweeted the launch."
-      ],
-      "authors": [
-        "Andrew Ng"
-      ],
-      "source": "x",
-      "source_label": "@AndrewYNg",
-      "source_url": "https://x.com/AndrewYNg/status/2130005290460541181",
-      "discuss_url": "https://x.com/AndrewYNg/status/2130005290460541181",
-      "interests": [
-        "ai",
-        "dev-tools"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "willison-agentic-engineering-patterns",
-      "kicker": "AI CODING",
-      "headline": "Simon Willison's Agentic Engineering Patterns is a free field guide to working with coding agents",
-      "why_read": "You retweeted a post calling it brilliant. It is the most practical single reference on coding agents right now, from git habits to subagents.",
-      "body": [
-        "The guide collects patterns for getting the best results from tools like Claude Code and Codex. Its principles section opens with \"writing code is cheap now\" while noting good code still has a cost, then covers hoarding things you know how to do, using AI to produce better code rather than more debt, and anti-patterns like inflicting unreviewed code on collaborators.",
-        "The working section explains how agents actually run (system prompt, tools in a loop, token caching, reasoning), how to use git with agents, and when to reach for parallel subagents."
-      ],
-      "authors": [
-        "Simon Willison"
-      ],
-      "source": "web",
-      "source_label": "Simon Willison",
-      "source_url": "https://simonwillison.net/guides/agentic-engineering-patterns/",
-      "discuss_url": "https://x.com/lucifer_x007/status/2130011463855292919",
-      "interests": [
-        "ai",
-        "dev-tools"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "copyconstruct-ai-debugs-ai",
-      "kicker": "AI CODING",
-      "headline": "Cindy Sridharan: don't debug AI-written code yourself, have an AI debug it with you out of the loop",
-      "why_read": "A concrete method, worked through three real complex bugs, for the moment when you no longer understand the code your agents wrote.",
-      "body": [
-        "Sridharan's argument is blunt: humans debugging AI-generated code is not scalable, so the job is to set an AI up to debug the code an AI wrote without needing you in the loop.",
-        "Her Medium essay walks through how she does it using three complex real bugs. It pairs well with Lauren Tan's point today that most agent reliability should come from deterministic environment work, not more prompts."
-      ],
-      "authors": [
-        "Cindy Sridharan"
-      ],
-      "source": "web",
-      "source_label": "@copyconstruct",
-      "source_url": "https://copyconstruct.medium.com/how-to-effectively-debug-when-you-no-longer-understand-the-code-bd3dcb2c5f7b",
-      "discuss_url": "https://x.com/copyconstruct/status/2129240847439016122",
-      "interests": [
-        "ai",
-        "dev-tools"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "poteto-stop-saying-software-factory",
-      "kicker": "CRAFT",
-      "headline": "Lauren Tan: stop saying \"software factory\" and improve your agents' environment instead",
-      "why_read": "A useful antidote to buzzwords: the concrete, deterministic things that make agent output reliable for a whole team.",
-      "body": [
-        "In the post you retweeted, Tan says nobody knows what a software factory is and it is more useful to talk about concrete ways to upgrade your craft. You can and should improve your agents' environment yourself, she writes, and most of it should be deterministic rather than captured only in rules or skills that need constant evals and tokens.",
-        "X's news roundup lists the techniques her team relies on: strong types, static analysis, tests and tight CI loops. Skeptics in the thread see the factory label as hype from tool sellers; others note the idea dates to Hitachi's 1969 software factory."
-      ],
-      "authors": [
-        "Lauren Tan"
-      ],
-      "source": "x",
-      "source_label": "@poteto",
-      "source_url": "https://x.com/poteto/status/2130042446151045522",
-      "discuss_url": "https://x.com/poteto/status/2130042446151045522",
-      "interests": [
-        "ai",
-        "dev-tools"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "vercel-mcp-observability",
-      "kicker": "DEVOPS",
-      "headline": "Vercel adds MCP server monitoring to Observability on every plan",
-      "why_read": "If you run MCP servers on Vercel, you now get latency percentiles and failure reasons for free. Guillermo Rauch calls MCP the internet's final protocol.",
-      "body": [
-        "Per Vercel's changelog post, you can compare P50, P75 and P95 latency, track failure reasons, and see client usage for MCP servers, across web, CLI and MCP surfaces.",
-        "Rauch's retweeted framing, \"MCP is arguably the internet's final protocol,\" is a big claim, but the practical bit is simple: MCP traffic is now first-class in the same dashboards as the rest of your app."
-      ],
-      "authors": [
-        "Vercel"
-      ],
-      "source": "x",
-      "source_label": "@vercel_dev",
-      "source_url": "https://x.com/vercel_dev/status/2129924294930993393",
-      "discuss_url": "https://x.com/vercel_dev/status/2129924294930993393",
-      "interests": [
-        "dev-tools",
-        "systems"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "nadella-two-frontiers",
-      "kicker": "ESSAY",
-      "headline": "Satya Nadella: the second frontier is building with intelligence, at the lowest cost per outcome",
-      "why_read": "You bookmarked and retweeted it. A CEO essay that is actually about deployment economics, which is where most IT architects live.",
-      "body": [
-        "Nadella frames two frontiers: building intelligence, and building with it. He says the first deserves its safety debate, especially in dual-use areas like cyber, cryptography and biology, and welcomes the White House Super Intelligence Accord, but the essay is about the second: a frontier economy needs more than \"a datacenter full of geniuses.\"",
-        "X's summary highlights his claim that today's models suffice for many routine tasks, with Unilever's trade-claims processing as an example of switching to optimized, cheaper setups. The theme is cost-to-outcome, not raw capability."
-      ],
-      "authors": [
-        "Satya Nadella"
-      ],
-      "source": "x",
-      "source_label": "@satyanadella",
-      "source_url": "https://x.com/satyanadella/status/2129601701812592963",
-      "discuss_url": "https://x.com/satyanadella/status/2129601701812592963",
-      "interests": [
-        "ai"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "musk-altman-singularity-week",
-      "kicker": "AI",
-      "headline": "Musk says we're in the singularity; Altman says AI could compress 1,000 years of science into one",
-      "why_read": "Two of the loudest voices on the same weekend, both on video. Useful to know the claims, and the moving timelines, before they get quoted at you.",
-      "body": [
-        "In a long Tim Pool interview you bookmarked and retweeted, Elon Musk says we are in the singularity, billions of robots are coming, human labor may become obsolete, and \"universal epic income\" could arrive within 5 to 10 years. They also cover simulation theory, Neuralink, population collapse, Mars and DOGE.",
-        "On an a16z podcast, Sam Altman described AI swarms compressing a millennium of scientific progress into a year. X's news summary notes the skeptics' point: Altman said in June that we were in the singularity and now says we're on the eve of it."
-      ],
-      "authors": [
-        "Tim Pool",
-        "Elon Musk"
-      ],
-      "source": "x",
-      "source_label": "@Timcast",
-      "source_url": "https://x.com/Timcast/status/2129742690116149433",
-      "discuss_url": "https://x.com/Timcast/status/2129742690116149433",
-      "interests": [
-        "ai",
-        "tesla"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "openai-ad-run-rate-one-day",
-      "kicker": "AI BUSINESS",
-      "headline": "OpenAI's \"$3B ad run rate\" was annualized from a single day: Cyber Monday",
-      "why_read": "A clean lesson in reading AI revenue headlines. You bookmarked and retweeted the clip.",
-      "body": [
-        "Per a short video shared by @ns123abc, OpenAI's CFO acknowledged that the $3 billion ad run rate reported in the Wall Street Journal was annualized off one day's numbers, Cyber Monday, typically one of the biggest ad-spend days of the year.",
-        "Run rates are a normal metric, but annualizing a peak day overstates the steady state. Worth remembering the next time an AI company's revenue figure goes viral."
-      ],
-      "authors": [
-        "@ns123abc"
-      ],
-      "source": "x",
-      "source_label": "@ns123abc",
-      "source_url": "https://x.com/ns123abc/status/2128911006709457268",
-      "discuss_url": "https://x.com/ns123abc/status/2128911006709457268",
-      "interests": [
-        "ai"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "cybercab-starlink-wifi",
-      "kicker": "ROBOTAXI",
-      "headline": "Musk: Starlink will give Cybercab riders high-bandwidth WiFi everywhere",
-      "why_read": "A small reply with a big product implication: Tesla and SpaceX bundling in the cabin, merger or not.",
-      "body": [
-        "Replying to a fan, Elon Musk said Starlink will give Cybercab riders \"super high bandwidth WiFi for their devices everywhere.\" You retweeted it.",
-        "Coming the same day as reports that merger talks stalled on price, it is a reminder that the two companies can integrate products without a deal, which is exactly the argument for staying separate."
-      ],
-      "authors": [
-        "Elon Musk"
-      ],
-      "source": "x",
-      "source_label": "@elonmusk",
-      "source_url": "https://x.com/elonmusk/status/2130018906727419936",
-      "discuss_url": "https://x.com/elonmusk/status/2130018906727419936",
-      "interests": [
-        "tesla",
-        "robotaxi",
-        "space"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "fsd-v15-0-3-road-trip",
-      "kicker": "FSD",
-      "headline": "FSD V15.0.3 on a 400-mile trip: 290 miles in, the driver hasn't touched anything",
-      "why_read": "A first-person data point on the newest point release, from a post you retweeted.",
-      "body": [
-        "@mikepat711 reported going from FSD V15.0.2 to V15.0.3 and covering about 290 of 400 miles with the screen up the whole time and no interventions. \"I actually can't believe I'm on the last leg of this trip because it feels like I left an hour ago,\" he wrote.",
-        "Single-driver anecdotes aren't fleet statistics, but the pattern of long, uneventful drives on the V15 branch is what owners have been posting all week."
-      ],
-      "authors": [
-        "@mikepat711"
-      ],
-      "source": "x",
-      "source_label": "@mikepat711",
-      "source_url": "https://x.com/mikepat711/status/2130034442135568891",
-      "discuss_url": "https://x.com/mikepat711/status/2130034442135568891",
-      "interests": [
-        "tesla",
-        "robotaxi"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "vibecoding-in-the-field",
-      "kicker": "AI × OCEANS",
-      "headline": "Reef conservationists with barely any electricity are building their own software with AI agents",
-      "why_read": "The best kind of AI story: people with zero support staff using agents to do work that matters. A good one to share.",
-      "body": [
-        "Writing from the Reef Futures conference, an engineer who builds tools for ocean scientists says many field workers, most of whom have never written code and some of whom are self-funded volunteers, are now using AI agents to build software: custom tagging and annotation systems for tracking coral health, fundraising sites, and integrations that used to need git and package-management skills.",
-        "The striking example: when a university publishes a disease-classification model on GitHub, an ecologist on a beach with cell service and a laptop can just ask Claude to run it on their GoPro footage. HN gave it 594 points."
-      ],
-      "authors": [
-        "fig.blue"
-      ],
-      "source": "hn",
-      "source_label": "fig.blue",
-      "source_url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50797510",
-      "interests": [
-        "ai",
-        "science",
-        "kindness"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "allstate-outage-intentional",
-      "kicker": "OPS",
-      "headline": "Allstate's CEO says the week-plus systems outage was a deliberate, rapid shutdown, but won't say why",
-      "why_read": "A case study in incident communication: \"we did it intentionally\" without saying what triggered it leaves everyone guessing about a breach.",
-      "body": [
-        "TechCrunch obtained and verified video of CEO Tom Wilson telling agency owners the outage that began November 23 was \"necessary,\" done \"really quickly\" and \"intentionally,\" not a fat-finger mistake.",
-        "What he didn't explain was the trigger or whether Allstate had suffered a cyberattack, which left agents frustrated. For IT leaders, it is a live example of how a pull-the-plug containment decision plays out when the messaging lags."
-      ],
-      "authors": [
-        "Sarah Perez"
-      ],
-      "source": "hn",
-      "source_label": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50803268",
-      "interests": [
-        "security",
-        "systems"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "nedo-neural-cloth-solver",
-      "kicker": "SIMULATION",
-      "headline": "NVIDIA's NeDO: a 110K-parameter learned solver runs a 17-minute Blender cloth sim in 9 seconds",
-      "why_read": "Physics meets tiny neural nets: a model small enough to train in 98 minutes on one GPU that generalizes across materials.",
-      "body": [
-        "Per X's news summary, researchers from NVIDIA and Dalian University of Technology built NeDO as a fast iterative solver for deformable simulation: multi-layer garments, soft bodies and fractures. It trains in 98 minutes on a single GPU and generalizes across materials; one Blender test finished in 9 seconds versus 17 minutes.",
-        "The community has already ported it to Apple Metal, WebGPU at 60 FPS and Blender add-ons, with fair notes about springy-looking cloth and collision bottlenecks."
-      ],
-      "authors": [
-        "Jingyu Zhou"
-      ],
-      "source": "hn",
-      "source_label": "zhoujingyu.com",
-      "source_url": "https://zhoujingyu.com/nedo/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50803387",
-      "interests": [
-        "ai",
-        "science",
-        "chips"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "amd-acquires-robotec-ai",
-      "kicker": "CHIPS × ROBOTS",
-      "headline": "AMD buys Robotec.ai to push into robotics simulation and physical AI",
-      "why_read": "Nvidia owns the robot-sim mindshare with Isaac. This is AMD buying its way into the same loop.",
-      "body": [
-        "Per X's news summary, the acquisition pairs Robotec.ai's simulation tools with AMD processors so engineers can explore hardware options virtually, including hardware-in-the-loop testing, before building real robots.",
-        "It fits a busy week for robot learning, with Stanford's Live Imitation reportedly training robots in about 20 minutes of real-time teaching."
-      ],
-      "authors": [
-        "X News"
-      ],
-      "source": "x",
-      "source_label": "X News",
-      "source_url": "https://x.com/i/trending/2130085401507553492",
-      "discuss_url": "https://x.com/i/trending/2130085401507553492",
-      "interests": [
-        "chips",
-        "ai"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "six-years-of-mathematics",
-      "kicker": "HUMAN STORY",
-      "headline": "Inspired by one HN comment, a working engineer spent six years earning a math master's with Distinction",
-      "why_read": "The top story on HN today and a lovely reminder that it is never too late to go deep on math.",
-      "body": [
-        "Susam Pal was in his late thirties, 15 years out of an engineering degree and working full time, when an HN comment nudged him to take one Open University mathematics module as a hobby. One module led to another, and this year he finished his MSc with an overall Distinction and a Distinction on a dissertation in algebraic graph theory.",
-        "His post walks through the six modules, including analytic number theory, calculus of variations, coding theory and Galois theory. The thank-you thread reached 1,106 points."
-      ],
-      "authors": [
-        "Susam Pal"
-      ],
-      "source": "hn",
-      "source_label": "susam.net",
-      "source_url": "https://susam.net/msc-maths.html",
-      "discuss_url": "https://news.ycombinator.com/item?id=50798828",
-      "interests": [
-        "math",
-        "kindness"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "ten-years-ago-asked-hn-for-help",
-      "kicker": "KINDNESS",
-      "headline": "Ten years after asking HN for help as a jobless new grad, he's a staff engineer who mentors juniors",
-      "why_read": "Strangers' kindness, a decade later. It's easy to be nice to someone whose story has already worked out; this is about the people who were kind before it had.",
-      "body": [
-        "In 2016, three months out of school and living with his parents, the poster asked HN what to do. Most replies said roughly the same thing: take any job, and see a doctor. It took more than 250 applications, but by 2018 he had a job, his own place and an exercise habit. Last year he followed the second piece of advice and was diagnosed with ADHD and mild depression, now treated.",
-        "Today he's a staff engineer who spends much of his time hiring and mentoring junior developers, and he notes that the junior hiring problem people warned about in 2016 has only sharpened with AI."
-      ],
-      "authors": [
-        "throwAwayXYZ69"
-      ],
-      "source": "hn",
-      "source_label": "Hacker News",
-      "source_url": "https://news.ycombinator.com/item?id=50805617",
-      "discuss_url": "https://news.ycombinator.com/item?id=50805617",
-      "interests": [
-        "kindness"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "ucsd-remedial-remedial-math",
-      "kicker": "EDUCATION",
-      "headline": "UCSD had to build a remedial course for its remedial math course, covering grades 1-8",
-      "why_read": "You bookmarked and retweeted it. A stark number for anyone who cares about math education.",
-      "body": [
-        "Justin Skycak highlights that UCSD's remedial math course was too advanced for nearly 10% of incoming freshmen, who couldn't do anything above arithmetic with fractions, so the university created a course focused \"entirely on elementary and middle school Common Core math subjects (grades 1-8).\"",
-        "The quoted backstory from UCSD's own report: about 1 in 12 incoming freshmen in 2025 lacked middle-school math, and a quarter of the students placing into the new course had a perfect 4.0 GPA in high school math."
-      ],
-      "authors": [
-        "Justin Skycak"
-      ],
-      "source": "x",
-      "source_label": "@justinskycak",
-      "source_url": "https://x.com/justinskycak/status/2129868014161936699",
-      "discuss_url": "https://x.com/justinskycak/status/2129868014161936699",
-      "interests": [
-        "math"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "sanders-scrap-the-cap",
-      "kicker": "POLICY",
-      "headline": "Sanders: scrap the Social Security payroll cap and tax all income above $250,000",
-      "why_read": "You bookmarked and retweeted it, alongside a post on universal healthcare costs. A short, concrete policy proposal.",
-      "body": [
-        "Bernie Sanders says his bill would apply the Social Security payroll tax to all income above $250,000, arguing that it is radical that Elon Musk, whom he puts at $859 billion, pays the same into Social Security as a nurse.",
-        "It sits next to another post you retweeted, from @YourDailyCentss, saying they'd rather pay $10,000 a year more in taxes for universal coverage than $24,000 a year in premiums that cover only half after a $12,000 out-of-pocket."
-      ],
-      "authors": [
-        "Bernie Sanders"
-      ],
-      "source": "x",
-      "source_label": "@BernieSanders",
-      "source_url": "https://x.com/BernieSanders/status/2129712492201021760",
-      "discuss_url": "https://x.com/BernieSanders/status/2129712492201021760",
-      "interests": [
-        "politics",
-        "health"
-      ],
-      "lead": false,
-      "featured": false
-    }
-  ]
+ "date": "2026-12-09",
+ "weekday": "Wednesday",
+ "title": "The Daily Diff",
+ "stories": [
+  {
+   "lead": true,
+   "featured": false,
+   "id": "nano-banana-3-precise-edits",
+   "kicker": "AI × IMAGES",
+   "headline": "Google ships Nano Banana 3: tap an object, edit only that object, keep the rest of the scene",
+   "why_read": "The biggest complaint about image models has been that every edit reshuffles the whole picture. Google says this release fixes exactly that, and Hacker News pushed it past 1,100 points overnight.",
+   "body": [
+    "Google DeepMind calls Nano Banana 3 its best and most precise image model yet. It can pick out the pixel boundaries of an object from a tap, a doodle or a prompt and edit just that piece, split a flat image into background, object and text layers (filling in what was hidden behind each), recolor with exact hex codes, restyle text by naming a font, and produce clean transparent backgrounds for stickers, icons and logos.",
+    "The quietly big feature is SVG output in the API and Google Flow: instead of a flat bitmap you get a layered file with live, editable text and scene-aware effects such as shadows that shift and labels that conform to curved surfaces. Character consistency and multi-turn edits that hold up over many steps round out a release aimed squarely at people who make real assets, not one-off pictures."
+   ],
+   "authors": [
+    "Bea Alessio",
+    "Nicole Segaran"
+   ],
+   "source": "hn",
+   "source_label": "blog.google",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "discuss_url": "https://news.ycombinator.com/item?id=50810966",
+   "interests": [
+    "ai"
+   ]
+  },
+  {
+   "lead": true,
+   "featured": false,
+   "id": "spacex-cfo-merger-talks-end",
+   "kicker": "SPACEX × TESLA",
+   "headline": "SpaceX CFO Bret Johnsen on why the Tesla merger talks ended, plus the Starship catch and five towers",
+   "why_read": "The first long on-the-record answer from SpaceX's finance chief after the talks collapsed, from a source you can watch yourself rather than a rumor thread.",
+   "body": [
+    "Filings on December 7 showed Tesla and SpaceX could not agree on terms, and Tesla shares dropped about 10% in the aftermath. At the Wells Fargo TMT Summit, SpaceX CFO Bret Johnsen walked through life as a public company, the end of the merger talks, the Starship catch he calls rocketry's holy grail, Starship re-flight with five towers, and Starbase Louisiana with a 10,000-launch ambition.",
+    "According to X's news summary, Johnsen expressed respect for Tesla and pointed to commercial ties that do not need a merger, such as Starlink in Cybercabs, while prediction markets still put better-than-even odds on a deal by late 2027. One widely shared reaction: if talks ever resume, keep the whole process secret until disclosure is legally required."
+   ],
+   "authors": [],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/i/status/2130472336487031143",
+   "discuss_url": "https://x.com/i/trending/2130003375345254773",
+   "interests": [
+    "space",
+    "tesla"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": true,
+   "id": "google-anneal-rust-lean",
+   "kicker": "FORMAL METHODS",
+   "headline": "Anneal: Google's open-source alpha for formally verifying Rust programs in Lean 4",
+   "why_read": "Formal verification is the natural guardrail for AI coding agents: a tiny trusted base checks the proof, so an agent cannot reward-hack its way past the spec.",
+   "body": [
+    "Google has published Anneal, an early open-source project that lets you state and prove properties of Rust code in the Lean 4 theorem prover. It hit the top of Hacker News with more than 400 points.",
+    "Paige Bailey's pitch for it is the interesting part: pair formal verification with coding agents and you can let untrusted automation write code while a small, fenced trusted computing base checks that it actually meets the specification. It is an alpha, so expect rough edges, but it is the clearest sign yet of verification moving from research labs into agent workflows."
+   ],
+   "authors": [
+    "Paige Bailey"
+   ],
+   "source": "github",
+   "source_label": "google/anneal",
+   "source_url": "https://github.com/google/anneal",
+   "discuss_url": "https://news.ycombinator.com/item?id=50818064",
+   "interests": [
+    "ai",
+    "dev-tools",
+    "open-source"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": true,
+   "id": "anthropic-cryptanalysis-ban-pushback",
+   "kicker": "AI × CRYPTO",
+   "headline": "Anthropic bars Claude from breaking cryptography; a cryptographer argues the restriction is a mistake",
+   "why_read": "Two primary documents on the same day frame the fight: a lab locking down cryptanalysis after AI-assisted breaks, and a researcher warning it will stall the defenders.",
+   "body": [
+    "As of December 8, Anthropic's usage policy prohibits using Claude to develop novel or improved methods to break widely used cryptography, including post-quantum replacements and secure protocol design, or to solve the math problems that security rests on. The safeguards are live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2, and Anthropic expects them to touch fewer than 0.006% of Opus sessions.",
+    "Paul Grubbs of Michigan answered with an essay, 'Un cri de cœur chiffré', arguing that LLMs are already powerful cryptanalytic tools, that AI-assisted discoveries prompted urgent US calls to migrate away from deployed cryptography, and that colleagues doing ordinary academic work are now being rebuffed. Hacker News is split on whether this is prudent or a gift to attackers who do not ask permission."
+   ],
+   "authors": [
+    "Anthropic",
+    "Paul Grubbs"
+   ],
+   "source": "web",
+   "source_label": "claude.com",
+   "source_url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "discuss_url": "https://news.ycombinator.com/item?id=50813672",
+   "interests": [
+    "ai",
+    "security"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": true,
+   "id": "knuth-claude-christmas-lecture",
+   "kicker": "KNUTH × CLAUDE",
+   "headline": "Donald Knuth's Christmas lecture, 'Claude and The Art of Computer Programming', and the flood of bug reports",
+   "why_read": "A warm, funny account of the field's most careful craftsman going from AI scold to reluctant convert, told through his famous $2.56 checks.",
+   "body": [
+    "A LessWrong cross-post from Oblomovka recounts Knuth's annual Christmas lecture: the bit where he teases which Claude he means (Shannon? Monet?), a printout of the 2022 dressing-down he gave Stephen Wolfram over a GPT-generated MMIX program, and his collection of chatbot hallucinations.",
+    "Then the turn. Knuth showed handwritten accounting of error reports for his books: from about May, the usual trickle of $2.56 bug claims became a flood, with single emails listing many errors at once. With over 900 points on Hacker News, it is the most-read piece of the week about what AI is doing to deep, slow scholarship."
+   ],
+   "authors": [
+    "hiblick"
+   ],
+   "source": "hn",
+   "source_label": "lesswrong.com",
+   "source_url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "discuss_url": "https://news.ycombinator.com/item?id=50809071",
+   "interests": [
+    "ai",
+    "math"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": true,
+   "id": "openrouter-state-of-ai-2026",
+   "kicker": "AI × DATA",
+   "headline": "OpenRouter's State of AI 2026: 3.1 quadrillion tokens, and agents now send 79% of them",
+   "why_read": "Hard usage data rather than benchmark claims, and it shows the economics of the agent era: cached input is cheap, output is about 28 times dearer.",
+   "body": [
+    "OpenRouter went from 5.4 trillion tokens in the first week of December 2025 to 250 trillion in the last full week of November 2026. Agentic API keys sent 79% of tokens in November, up from 19% a year earlier, and the average agentic request in October carried 86,200 tokens versus about 3,500 for human-classified keys.",
+    "The market-share picture is striking for open models: by October, DeepSeek led authors at 30.6%, followed by Z.ai, OpenAI, Anthropic, Tencent and Xiaomi, with NVIDIA at 4.4%. The report argues the whole industry reorganized around caching, since an uncached input token costs nearly 8 times a cached one."
+   ],
+   "authors": [
+    "OpenRouter"
+   ],
+   "source": "hn",
+   "source_label": "openrouter.ai",
+   "source_url": "https://openrouter.ai/state-of-ai/2026",
+   "discuss_url": "https://news.ycombinator.com/item?id=50810899",
+   "interests": [
+    "ai",
+    "open-source"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": true,
+   "id": "tesla-seaholm-ai-lab",
+   "kicker": "TESLA × AUSTIN",
+   "headline": "Tesla plans a new AI lab inside Austin's historic Seaholm Power Plant",
+   "why_read": "A home-town story: Tesla putting AI work into one of downtown Austin's landmark buildings, with $1.9 million in renovations planned.",
+   "body": [
+    "A report shared on X says Tesla plans a new AI lab and about $1.9 million in renovations at the Seaholm Power Plant, the historic former power station in downtown Austin.",
+    "Details on headcount and timing were not in the post, so treat it as an early, planning-stage story."
+   ],
+   "authors": [],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/i/status/2130364379040264638",
+   "discuss_url": "https://x.com/i/status/2130364379040264638",
+   "interests": [
+    "tesla",
+    "austin",
+    "ai"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": true,
+   "id": "roman-telescope-first-images",
+   "kicker": "SPACE × SCIENCE",
+   "headline": "The Nancy Grace Roman Space Telescope's first images are here, starting with the Carina Nebula",
+   "why_read": "Seven first-light images from NASA's next great survey telescope. Open the thread and just look.",
+   "body": [
+    "NASA's Roman mission posted a thread of seven first images, opening with the Carina Nebula Complex. Roman is built for wide-field surveys, mapping huge swaths of sky at Hubble-like sharpness, which is why its first pictures feel so expansive.",
+    "Its science targets include dark energy, exoplanets found by microlensing and the structure of the galaxy. For today, the images are reason enough."
+   ],
+   "authors": [
+    "@NASARoman"
+   ],
+   "source": "x",
+   "source_label": "@NASARoman",
+   "source_url": "https://x.com/NASARoman/status/2130037276860113030",
+   "discuss_url": "https://x.com/NASARoman/status/2130037276860113030",
+   "interests": [
+    "space",
+    "science"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "qwen4-35b-a3b-local",
+   "kicker": "OPEN WEIGHTS",
+   "headline": "Qwen4-35B-A3B hits 18 million downloads in four days, and a developer asks if local LLM coding is finally here",
+   "why_read": "A small MoE with about 3B active parameters, a 1M context and an Apache 2.0 license is what makes local agentic coding plausible on a gaming GPU.",
+   "body": [
+    "Alibaba's Qwen team released Qwen4-35B-A3B around December 4. Per X's news summary it activates roughly 3 to 3.8B parameters per token, handles text, image and video with a 1M-token context, and one user reported 125 tokens per second on a single RTX 3060.",
+    "Mikael at Klabbet ran it as a drop-in for his VS Code and Copilot workflow and wrote up whether local development is real yet, citing privacy, subsidized token prices that will not last, and independence from big labs. Over 400 Hacker News points say plenty of developers are asking the same question."
+   ],
+   "authors": [
+    "Mikael (Klabbet)"
+   ],
+   "source": "hn",
+   "source_label": "blog.klabbet.com",
+   "source_url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "discuss_url": "https://news.ycombinator.com/item?id=50806994",
+   "interests": [
+    "ai",
+    "open-source"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "amazon-ergo-open-weights",
+   "kicker": "OPEN WEIGHTS",
+   "headline": "Amazon releases Ergo, its first major in-house open-weights model",
+   "why_read": "A US hyperscaler shipping open weights that lead US open models on coding benchmarks changes the open-model map, which has been dominated by Chinese labs.",
+   "body": [
+    "According to X's news summary, Ergo has 55B active parameters and a 1M-token context, leads US open-weight models on seven coding benchmarks, and does well on agentic tests such as DeepSWE. On Bedrock it runs at over 400 output tokens per second on Trainium3, priced at $1 per million input and $3 per million output tokens.",
+    "NVIDIA says it gets up to 10x throughput per GPU on Vera Rubin NVL72. The license is free to use but restricts large service providers, so it is open weights, not open source in the OSI sense."
+   ],
+   "authors": [
+    "Amazon"
+   ],
+   "source": "x",
+   "source_label": "X News",
+   "source_url": "https://x.com/i/trending/2130031385926631754",
+   "discuss_url": "https://x.com/i/trending/2130031385926631754",
+   "interests": [
+    "ai",
+    "open-source",
+    "chips"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "datadog-deleted-agents-md",
+   "kicker": "AI CODING",
+   "headline": "Datadog deleted every CLAUDE.md and AGENTS.md in its front-end monorepo, and agents got better and cheaper",
+   "why_read": "A counterintuitive, measured result from a big codebase: more instructions to the agent can mean worse results.",
+   "body": [
+    "A Datadog staff engineer shares what the team learned about evaluating coding agents: after removing every CLAUDE.md and AGENTS.md file in their front-end monorepo, agent performance went up and costs went down.",
+    "They are now adding the files back one at a time and measuring the impact of each, which is the real lesson: treat agent context like code, with tests, instead of piling on guidance and hoping."
+   ],
+   "authors": [
+    "Datadog"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/i/status/2130392871463207287",
+   "discuss_url": "https://x.com/i/status/2130392871463207287",
+   "interests": [
+    "ai",
+    "dev-tools"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "simpler-harnesses-cost-study",
+   "kicker": "AI CODING",
+   "headline": "Berkeley and Arena study: harness choice changes coding-agent cost by up to 5x with little change in accuracy",
+   "why_read": "Pairs with the Datadog result. The scaffolding you wrap around a frontier model may be the most expensive thing in your stack.",
+   "body": [
+    "A UC Berkeley and Arena study ran more than 11,000 tests of eight models across different harnesses on SWE-bench Lite and found cost gaps up to 5.1x with little accuracy difference. Per X's summary, Anthropic trimmed 80% of Claude Code's prompt without losing accuracy, and Microsoft's minimal 200-word harness beat official ones by 5.1 points at 49% lower cost.",
+    "Anthropic's own advice this week runs the same way: instructions that weaker models needed, constant verification steps and oversized prompts now just add overhead. Give clear goals, then audit and delete."
+   ],
+   "authors": [
+    "UC Berkeley",
+    "Arena"
+   ],
+   "source": "x",
+   "source_label": "X News",
+   "source_url": "https://x.com/i/trending/2130586800267936250",
+   "discuss_url": "https://x.com/i/trending/2130403501700518338",
+   "interests": [
+    "ai",
+    "dev-tools"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "copyconstruct-agentic-perf-testing",
+   "kicker": "SYSTEMS × AI",
+   "headline": "Cindy Sridharan shares her agentic workflow for performance analysis",
+   "why_read": "A practitioner's real workflow, offered with the honest caveat that you should check it fits your case before copying it.",
+   "body": [
+    "Asked over DM how she uses agents for performance analysis, Cindy Sridharan (@copyconstruct) published the process she follows, linked from her post.",
+    "She is explicit that she is not a performance engineer or an authority, and that the process should not be used without making sure it suits your situation. That framing makes it more useful: it is a worked example of pointing agents at measurement and analysis, not a recipe to cargo-cult."
+   ],
+   "authors": [
+    "Cindy Sridharan"
+   ],
+   "source": "x",
+   "source_label": "@copyconstruct",
+   "source_url": "https://x.com/copyconstruct/status/2130169787884122557",
+   "discuss_url": "https://x.com/copyconstruct/status/2130169787884122557",
+   "interests": [
+    "systems",
+    "ai"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "strands-rust-sdk-20k-spec",
+   "kicker": "SOFTWARE FACTORIES",
+   "headline": "The Strands team built its Rust harness SDK entirely through a software factory and a 20,000-word spec",
+   "why_read": "A concrete data point on spec-driven development: the factory can write the code, but someone still has to define 'right' in exhaustive detail.",
+   "body": [
+    "A widely shared post highlights that the Strands team built its Rust harness SDK entirely through their software factory, driven by a 20,000-word specification.",
+    "The commentary lands on the real bottleneck: factory-driven development takes an enormous amount of definition of what correct looks like. Code generation is getting cheap; precise specs, and the judgment behind them, are not."
+   ],
+   "authors": [],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/i/status/2130353057175351468",
+   "discuss_url": "https://x.com/i/status/2130353057175351468",
+   "interests": [
+    "ai",
+    "dev-tools"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "persistent-agents-white-paper",
+   "kicker": "GROK BOT",
+   "headline": "A white paper on persistent agents uses Grok Bot, Dots and Muse as early examples",
+   "why_read": "A framework for the kind of always-on assistant that keeps memory, runs schedules and works in the background.",
+   "body": [
+    "The paper lays out four key characteristics of persistent agents, how to build them (harness and runtime), and how to operate them (evals and governance), citing Grok Bot, Dots and Muse as early examples.",
+    "It is a useful vocabulary for anyone running agents on schedules rather than one-off chats, especially the governance section."
+   ],
+   "authors": [],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/i/status/2130360468778999901",
+   "discuss_url": "https://x.com/i/status/2130360468778999901",
+   "interests": [
+    "ai",
+    "grok"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "poteto-grok-bot-mental-model",
+   "kicker": "GROK BOT",
+   "headline": "Lauren (poteto) shares a guide to the right mental model for using Grok Bot at work",
+   "why_read": "If Grok Bot has felt confusing, this is the shortest path to using it well, from someone who works with it daily.",
+   "body": [
+    "Lauren (@poteto) posted a guide for people who are new to Grok Bot or coming back after a while, built around a mental model for using it for work.",
+    "She asks anyone still finding it hard to say why in the replies, which makes the thread a good read for both tips and common sticking points."
+   ],
+   "authors": [
+    "@poteto"
+   ],
+   "source": "x",
+   "source_label": "@poteto",
+   "source_url": "https://x.com/poteto/status/2130372149483393160",
+   "discuss_url": "https://x.com/poteto/status/2130372149483393160",
+   "interests": [
+    "ai",
+    "grok"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "cloudflare-cf-cli-1-0",
+   "kicker": "DEVOPS",
+   "headline": "Cloudflare's cf CLI hits 1.0: 2,900+ commands generated from the API schema, built for humans and agents",
+   "why_read": "Structured JSON on stdout, prompts on stderr and --dry-run everywhere is a template for how CLIs should look in the agent era.",
+   "body": [
+    "Cloudflare made cf 1.0 generally available and now recommends it as the default CLI for all projects. Every one of its 2,900-plus commands is generated directly from the Cloudflare API schema, so the whole platform is reachable through one consistent interface.",
+    "Every API command writes structured JSON to standard output and sends prompts, progress and pagination metadata to standard error, so the same command works interactively, in pipelines and for coding agents. Every API command also supports --dry-run to preview requests before sending them. Install with npm install --global cf@latest, or cf self-update from a release candidate."
+   ],
+   "authors": [
+    "Cloudflare"
+   ],
+   "source": "hn",
+   "source_label": "developers.cloudflare.com",
+   "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+   "discuss_url": "https://news.ycombinator.com/item?id=50814250",
+   "interests": [
+    "systems",
+    "dev-tools"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "broadcom-earnings-fed-nvidia-10q",
+   "kicker": "CHIPS × MARKETS",
+   "headline": "Big chip day: Broadcom guides to 93% growth, Nvidia's overdue 10-Q is due, and the Fed is expected to hike",
+   "why_read": "Today's market calendar is unusually chip-heavy. Broadcom's AI number is the best read on custom-silicon demand outside Nvidia.",
+   "body": [
+    "Broadcom reports fiscal Q4 after the close on December 9, guiding to $34.8 billion in revenue, up 93%, with $21.7 billion from AI semiconductors, up 236%. Consensus sits at about $34.9 billion and $3.83 adjusted EPS.",
+    "Per X's market summary, Nvidia must file its overdue 10-Q today after internal-control issues, with the stock down over 31% this year, and the Federal Reserve is expected to raise rates 25 basis points to 4.00% to 4.25%, with Chair Kevin Warsh's press conference watched for 2027 signals."
+   ],
+   "authors": [],
+   "source": "x",
+   "source_label": "X News",
+   "source_url": "https://x.com/i/trending/2129820793551085884",
+   "discuss_url": "https://x.com/i/trending/2130562185172832766",
+   "interests": [
+    "chips"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "nvidia-chip-smuggling-europe-megaspeed",
+   "kicker": "CHIPS × POLICY",
+   "headline": "Nvidia chip smuggling shifts to Europe as US intelligence ties Megaspeed executives to China's spy agency",
+   "why_read": "Two threads of the same story about how controlled AI chips keep reaching China, and why enforcement keeps moving the route rather than stopping it.",
+   "body": [
+    "Tighter enforcement in Singapore and Malaysia has pushed smugglers toward Europe, where chips arrive as individual units for reassembly in China. Per X's news summary, some Nvidia models have doubled in price in six months, and the RTX 5090 black-market price is up 150% to 50,000 yuan.",
+    "Separately, intelligence reports say current and former executives at Singapore-based Megaspeed, a key Nvidia customer, engaged with Chinese intelligence. The Justice Department has charged executive Shuwei Shao with conspiring to divert $2.5 billion in Nvidia server shipments through front companies; Megaspeed says it is cooperating and was put on the export restriction list in November."
+   ],
+   "authors": [],
+   "source": "x",
+   "source_label": "X News",
+   "source_url": "https://x.com/i/trending/2130207519478071773",
+   "discuss_url": "https://x.com/i/trending/2130353225006018959",
+   "interests": [
+    "chips",
+    "politics"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "nscale-drops-anyscale-deal",
+   "kicker": "AI INFRA",
+   "headline": "Nscale walks away from its $1.65 billion Anyscale acquisition amid a cash crunch",
+   "why_read": "An early crack in neocloud financing: a $1.69 billion nine-month loss, a delayed IPO and a big deal turned into a partnership.",
+   "body": [
+    "The Nvidia-backed GPU cloud terminated the all-stock deal announced in July. Instead, the two companies will launch a joint service this week pairing Nscale's data centers and GPUs with Anyscale's AI workload software, the Ray-based platform many teams use for distributed training and serving.",
+    "Per X's summary, Nscale reported $307.5 million in nine-month revenue against a $1.69 billion net loss, has paused hiring and cut spending, and pushed its IPO to 2027. A key Anthropic contract is under scrutiny over timeline and financing."
+   ],
+   "authors": [],
+   "source": "x",
+   "source_label": "X News",
+   "source_url": "https://x.com/i/trending/2130632770531537401",
+   "discuss_url": "https://x.com/i/trending/2130632770531537401",
+   "interests": [
+    "ai",
+    "systems"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "niantic-spatial-vega",
+   "kicker": "PHYSICAL AI",
+   "headline": "Niantic Spatial launches Vega, a foundation model that maps real sites at metric scale and locates machines in them",
+   "why_read": "While generative models imagine worlds, this one is built to measure the real one, which is what robots and inspections actually need.",
+   "body": [
+    "The team that grew out of Pokémon Go's mapping work describes Vega as a foundation model for physical AI: it reconstructs customer sites at metric scale and precisely locates machines within them. Niantic says it rebuilds spaces 15 times faster than its previous approach for standard inputs.",
+    "Per X's summary, early pilots raised success rates from 94% to 98%, and it runs from camera, drone and sensor data on a single GPU, including where GPS fails. It is available now for custom work, with wider access in January 2027."
+   ],
+   "authors": [
+    "Niantic Spatial"
+   ],
+   "source": "hn",
+   "source_label": "nianticspatial.com",
+   "source_url": "https://www.nianticspatial.com/blog/vega",
+   "discuss_url": "https://news.ycombinator.com/item?id=50813095",
+   "interests": [
+    "ai",
+    "robotics"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "musk-obama-2015-ai-safety",
+   "kicker": "AI POLICY",
+   "headline": "Musk: in 2015 I asked Obama for an AI safety regulator, as for anything else that affects public safety",
+   "why_read": "A rare moment of agreement in the AI policy fight, prompted by Obama recalling the same meeting in a new podcast.",
+   "body": [
+    "A podcast clip has Barack Obama recalling his 2015 meeting with Elon Musk about AI. Musk responded that he went to that meeting to request a safety regulatory agency for AI, just as there is for every other matter that affects public safety.",
+    "It lands in the same week Senator Elissa Slotkin proposed pausing frontier AI development, new data centers and advanced chip exports to China. The question is shifting from whether to oversee AI to who does it and how."
+   ],
+   "authors": [
+    "Elon Musk"
+   ],
+   "source": "x",
+   "source_label": "@elonmusk",
+   "source_url": "https://x.com/elonmusk/status/2130332001689292905",
+   "discuss_url": "https://x.com/i/status/2130317957096149020",
+   "interests": [
+    "ai",
+    "politics"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "claude-dwarf-planet-candidate",
+   "kicker": "AI × ASTRONOMY",
+   "headline": "A PhD student and Claude found a dwarf planet candidate in old TESS telescope data",
+   "why_read": "An AI-assisted discovery you can picture: a 700 to 900 km world beyond Neptune, hiding in public archives, independently confirmed by an MIT team.",
+   "body": [
+    "Per X's news summary, Nolan Koblischke, who normally studies galaxies, asked Claude in early November to search public NASA TESS data for Planet 9 or a new dwarf planet. The model wrote its own software, worked through crowded patches of sky and flagged TESS TNO-2, an object of about 700 to 900 km far beyond Neptune.",
+    "The candidate shows up in images from 2010 to 2023 and in a recent Subaru telescope shot. An MIT team independently found the same object, and the groups have joined up to refine its orbit. It still awaits formal confirmation."
+   ],
+   "authors": [
+    "Nolan Koblischke"
+   ],
+   "source": "x",
+   "source_label": "X News",
+   "source_url": "https://x.com/i/trending/2130386847570546797",
+   "discuss_url": "https://x.com/i/trending/2130386847570546797",
+   "interests": [
+    "ai",
+    "space",
+    "science"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "fusion-lawson-criteria-explainer",
+   "kicker": "ENERGY × PHYSICS",
+   "headline": "An interactive, math-free walkthrough of how close fusion experiments are to the Lawson criteria",
+   "why_read": "The best way to judge any fusion headline: build intuition for where an experiment sits on the path to useful energy.",
+   "body": [
+    "Sam Wurzel at Fusion Energy Base takes you inside a plasma to explain power flows and the Lawson criteria, the conditions a plasma must hit to be a useful energy source, so you can place most fusion experiments on one chart.",
+    "The prose was written without AI; the interactive graphics were made with AI help, and the data come from a 2025 Physics of Plasmas paper. It is part two of a series and stands well on its own."
+   ],
+   "authors": [
+    "Sam Wurzel"
+   ],
+   "source": "hn",
+   "source_label": "fusionenergybase.com",
+   "source_url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+   "discuss_url": "https://news.ycombinator.com/item?id=50810109",
+   "interests": [
+    "energy",
+    "science"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "intel-8087-logarithm-microcode",
+   "kicker": "CHIPS × MATH",
+   "headline": "Inside the Intel 8087: how a 1980 coprocessor computed logarithms in microcode",
+   "why_read": "Ken Shirriff at his best, reverse-engineering silicon to show how engineers made a transcendental function fast and accurate with almost no transistors.",
+   "body": [
+    "The 8087 floating-point coprocessor sped up numerical work such as CAD and spreadsheets by about 100 times. Its two logarithm instructions were the slowest and most complicated it had, because a logarithm cannot be computed exactly with elementary operations and must be approximated.",
+    "Shirriff traces the algorithm the designers chose to be both highly accurate and as fast as possible, straight from the chip's microcode."
+   ],
+   "authors": [
+    "Ken Shirriff"
+   ],
+   "source": "hn",
+   "source_label": "righto.com",
+   "source_url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+   "discuss_url": "https://news.ycombinator.com/item?id=50819142",
+   "interests": [
+    "chips",
+    "math"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "expresso-switch-asic",
+   "kicker": "OPEN HARDWARE",
+   "headline": "One engineer's journey to tape out a networking switch ASIC on the way to an open-source router",
+   "why_read": "A 6,700-word build log from Ethernet packets to a full chip, by someone building open networking hardware from scratch.",
+   "body": [
+    "Julia Desmazes is working toward open-source networking gear with a full router as the final boss. After taping out a simple three-port switch through Tiny Tapeout, she got an unexpected chance to tape out a full chip of her own, free of charge.",
+    "The post covers the switch design and the physical design flow, including global placement of the whole chip. It is a rare, honest look at what it takes for one person to get custom silicon made."
+   ],
+   "authors": [
+    "Julia Desmazes"
+   ],
+   "source": "hn",
+   "source_label": "essenceia.github.io",
+   "source_url": "https://essenceia.github.io/projects/expresso/",
+   "discuss_url": "https://news.ycombinator.com/item?id=50818230",
+   "interests": [
+    "chips",
+    "systems",
+    "open-source"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "kodak-revives-microfilm",
+   "kicker": "ARCHIVES",
+   "headline": "Kodak returns to microfilm manufacturing as an offline, attack-proof archive",
+   "why_read": "A very old answer to a very modern threat: ransomware cannot encrypt film in a vault.",
+   "body": [
+    "Kodak announced it is going back into microfilm, citing organizations adopting hybrid analog and digital strategies to protect archives against cyberattacks and data loss. The new range covers camera negative, duplicating (including direct duplicating) and document archiving film.",
+    "It will ship worldwide from 2027 through Genus, a UK microfilm company, aimed at government agencies, universities and libraries that need records to last centuries."
+   ],
+   "authors": [
+    "Eastman Kodak"
+   ],
+   "source": "hn",
+   "source_label": "kodak.com",
+   "source_url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+   "discuss_url": "https://news.ycombinator.com/item?id=50818663",
+   "interests": [
+    "systems",
+    "security"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "why-pharma-abandoned-antibiotics",
+   "kicker": "HEALTH × ECONOMICS",
+   "headline": "Why did big pharmaceutical companies abandon antibiotics?",
+   "why_read": "Brian Potter on a market failure with lives at stake: the drugs that work best are the ones you want people to use least.",
+   "body": [
+    "Construction Physics starts from how much antibiotics changed medicine: between 1938 and 1952, US infectious disease mortality fell 8.2% a year on average, up from 2.8% a year before. Then it asks why most big drug companies have walked away from developing new ones.",
+    "It is a clear, data-heavy explanation of how pricing, stewardship and development economics combine to starve the pipeline as resistance grows."
+   ],
+   "authors": [
+    "Brian Potter"
+   ],
+   "source": "hn",
+   "source_label": "construction-physics.com",
+   "source_url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+   "discuss_url": "https://news.ycombinator.com/item?id=50773150",
+   "interests": [
+    "health",
+    "science"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "mark-cuban-pbms-cost-plus",
+   "kicker": "HEALTH",
+   "headline": "Mark Cuban: PBMs fear his 70-person drug company because specialty generic prices dropped like a rock",
+   "why_read": "A sharp case for how transparent pricing can move a market dominated by middlemen, plus sobering numbers on claim denials.",
+   "body": [
+    "In a widely shared clip, Cuban says he wants to sell every drug his company is legally allowed to sell, and asks why the pharmacy benefit managers would care about 'a little pissant company like ours with 70 employees.' His answer: specialty generic prices fell sharply once his pricing was public.",
+    "A separate thread adds the patient side: in 2023, insurers on HealthCare.gov denied about 1 in 5 in-network claims, only about 1% of denials were appealed, and about 44% of appeals won. 'Denial is a strategy.'"
+   ],
+   "authors": [
+    "Mark Cuban"
+   ],
+   "source": "x",
+   "source_label": "X",
+   "source_url": "https://x.com/i/status/2130277192261054914",
+   "discuss_url": "https://x.com/i/status/2130306143172137374",
+   "interests": [
+    "health"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "eggshells-strong-yet-breakable",
+   "kicker": "MATERIALS SCIENCE",
+   "headline": "How bird eggshells are strong enough for a brooding hen yet easy for a chick to break",
+   "why_read": "A delightful bit of nature-inspired engineering that might lead to lighter protective materials.",
+   "body": [
+    "Penn materials scientist Ling Li studies how mollusks, insects and birds use complex structures for protection. His group's new work shows bird eggshells strike a remarkable balance: sturdy enough to bear a hen's weight for weeks, yet ready to give way when a chick pecks from the inside.",
+    "Li's riddle is better than chicken-or-egg: how does one vessel do both jobs? The answer in the shell's structure could inform lightweight materials that need to resist force in one direction and yield in another."
+   ],
+   "authors": [
+    "Penn Today"
+   ],
+   "source": "hn",
+   "source_label": "penntoday.upenn.edu",
+   "source_url": "https://penntoday.upenn.edu/news/how-eggshells-are-strong-but-breakable",
+   "discuss_url": "https://news.ycombinator.com/item?id=50753473",
+   "interests": [
+    "science"
+   ]
+  }
+ ]
 }

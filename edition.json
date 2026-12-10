@@ -1,686 +1,694 @@
 {
- "date": "2026-12-09",
- "weekday": "Wednesday",
+ "date": "2026-12-10",
+ "weekday": "Thursday",
  "title": "The Daily Diff",
  "stories": [
   {
    "lead": true,
    "featured": false,
-   "id": "nano-banana-3-precise-edits",
-   "kicker": "AI × IMAGES",
-   "headline": "Google ships Nano Banana 3: tap an object, edit only that object, keep the rest of the scene",
-   "why_read": "The biggest complaint about image models has been that every edit reshuffles the whole picture. Google says this release fixes exactly that, and Hacker News pushed it past 1,100 points overnight.",
+   "id": "anthropic-libgen-amodei-filings",
+   "kicker": "AI × COPYRIGHT",
+   "headline": "Music publishers say Dario Amodei personally approved torrenting five million books from LibGen",
+   "why_read": "The training-data fight just got personal: the amended complaint leans on written admissions from Anthropic's CEO and a co-founder, and Hacker News pushed it past 1,000 points.",
    "body": [
-    "Google DeepMind calls Nano Banana 3 its best and most precise image model yet. It can pick out the pixel boundaries of an object from a tap, a doodle or a prompt and edit just that piece, split a flat image into background, object and text layers (filling in what was hidden behind each), recolor with exact hex codes, restyle text by naming a font, and produce clean transparent backgrounds for stickers, icons and logos.",
-    "The quietly big feature is SVG output in the API and Google Flow: instead of a flat bitmap you get a layered file with live, editable text and scene-aware effects such as shadows that shift and labels that conform to curved surfaces. Character consistency and multi-turn edits that hold up over many steps round out a release aimed squarely at people who make real assets, not one-off pictures."
+    "Universal, Concord and ABKCO updated their lawsuit against Anthropic, and per X's summary of the filings, they cite written admissions from Dario Amodei and co-founder Benjamin Mann that they signed off on a June 2021 plan to download about five million books from the pirate library LibGen.",
+    "The publishers say they found 714 of their copyrighted songs in those files and are seeking up to $107 million. It follows Anthropic's $1.5 billion settlement with book authors over similar practices, and Amodei and Mann have until January 11, 2027 to respond. Expect the HN thread to be a long argument about whether 'everyone did it' is a defense."
    ],
    "authors": [
-    "Bea Alessio",
-    "Nicole Segaran"
+    "X News"
    ],
-   "source": "hn",
-   "source_label": "blog.google",
-   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-   "discuss_url": "https://news.ycombinator.com/item?id=50810966",
+   "source": "x",
+   "source_label": "X News",
+   "source_url": "https://x.com/i/trending/2130681329087906197",
+   "discuss_url": "https://news.ycombinator.com/item?id=50826766",
    "interests": [
-    "ai"
+    "ai",
+    "policy"
    ]
   },
   {
    "lead": true,
    "featured": false,
-   "id": "spacex-cfo-merger-talks-end",
-   "kicker": "SPACEX × TESLA",
-   "headline": "SpaceX CFO Bret Johnsen on why the Tesla merger talks ended, plus the Starship catch and five towers",
-   "why_read": "The first long on-the-record answer from SpaceX's finance chief after the talks collapsed, from a source you can watch yourself rather than a rumor thread.",
+   "id": "spacex-colossus-3-arizona",
+   "kicker": "SPACEX × COMPUTE",
+   "headline": "Cochise County approves SpaceX's 6-gigawatt Colossus 3 AI campus in Arizona",
+   "why_read": "A $50 billion compute campus with its own solar, 24 GWh of batteries and closed-loop cooling is where AI, energy and SpaceX all collide.",
    "body": [
-    "Filings on December 7 showed Tesla and SpaceX could not agree on terms, and Tesla shares dropped about 10% in the aftermath. At the Wells Fargo TMT Summit, SpaceX CFO Bret Johnsen walked through life as a public company, the end of the merger talks, the Starship catch he calls rocketry's holy grail, Starship re-flight with five towers, and Starbase Louisiana with a 10,000-launch ambition.",
-    "According to X's news summary, Johnsen expressed respect for Tesla and pointed to commercial ties that do not need a merger, such as Starlink in Cybercabs, while prediction markets still put better-than-even odds on a deal by late 2027. One widely shared reaction: if talks ever resume, keep the whole process secret until disclosure is legally required."
+    "The Cochise County Planning and Zoning Commission granted a special use permit for Colossus 3 on 1,300 acres, a site SpaceX calls one of the world's largest AI facilities. According to X's summary, SpaceX pledged $3.6 billion in grid upgrades, 24 gigawatt-hours of battery storage, solar generation and a closed-loop water system, and projects 5,500 construction jobs and 1,000 permanent roles.",
+    "Critics pointed to the Memphis Colossus site and its local-impact controversies. For anyone tracking the energy side of the AI build-out, the interesting number is the storage: batteries at this scale turn a data center into a grid asset as much as a load."
    ],
-   "authors": [],
+   "authors": [
+    "X News"
+   ],
    "source": "x",
-   "source_label": "X",
-   "source_url": "https://x.com/i/status/2130472336487031143",
-   "discuss_url": "https://x.com/i/trending/2130003375345254773",
+   "source_label": "X News",
+   "source_url": "https://x.com/i/trending/2130499939998589336",
+   "discuss_url": "",
    "interests": [
     "space",
-    "tesla"
-   ]
-  },
-  {
-   "lead": false,
-   "featured": true,
-   "id": "google-anneal-rust-lean",
-   "kicker": "FORMAL METHODS",
-   "headline": "Anneal: Google's open-source alpha for formally verifying Rust programs in Lean 4",
-   "why_read": "Formal verification is the natural guardrail for AI coding agents: a tiny trusted base checks the proof, so an agent cannot reward-hack its way past the spec.",
-   "body": [
-    "Google has published Anneal, an early open-source project that lets you state and prove properties of Rust code in the Lean 4 theorem prover. It hit the top of Hacker News with more than 400 points.",
-    "Paige Bailey's pitch for it is the interesting part: pair formal verification with coding agents and you can let untrusted automation write code while a small, fenced trusted computing base checks that it actually meets the specification. It is an alpha, so expect rough edges, but it is the clearest sign yet of verification moving from research labs into agent workflows."
-   ],
-   "authors": [
-    "Paige Bailey"
-   ],
-   "source": "github",
-   "source_label": "google/anneal",
-   "source_url": "https://github.com/google/anneal",
-   "discuss_url": "https://news.ycombinator.com/item?id=50818064",
-   "interests": [
     "ai",
-    "dev-tools",
-    "open-source"
+    "energy"
    ]
   },
   {
    "lead": false,
    "featured": true,
-   "id": "anthropic-cryptanalysis-ban-pushback",
-   "kicker": "AI × CRYPTO",
-   "headline": "Anthropic bars Claude from breaking cryptography; a cryptographer argues the restriction is a mistake",
-   "why_read": "Two primary documents on the same day frame the fight: a lab locking down cryptanalysis after AI-assisted breaks, and a researcher warning it will stall the defenders.",
+   "id": "nsa-new-locks-post-quantum",
+   "kicker": "CRYPTO × POLICY",
+   "headline": "The internet needs new locks. Don't let NSA pick them",
+   "why_read": "After AI labs exposed weaknesses in deployed crypto, everyone has to re-key the internet. This essay argues the most influential shopping list is the one to be most careful with.",
    "body": [
-    "As of December 8, Anthropic's usage policy prohibits using Claude to develop novel or improved methods to break widely used cryptography, including post-quantum replacements and secure protocol design, or to solve the math problems that security rests on. The safeguards are live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2, and Anthropic expects them to touch fewer than 0.006% of Opus sessions.",
-    "Paul Grubbs of Michigan answered with an essay, 'Un cri de cœur chiffré', arguing that LLMs are already powerful cryptanalytic tools, that AI-assisted discoveries prompted urgent US calls to migrate away from deployed cryptography, and that colleagues doing ordinary academic work are now being rebuffed. Hacker News is split on whether this is prudent or a gift to attackers who do not ask permission."
+    "The piece starts from this month's events: on December 2 the NSA urged an immediate move to post-quantum cryptography after AI companies briefed the government, and on December 5 OpenAI and Anthropic confirmed their researchers had found weaknesses in some deployed cryptography. Upgrading will cost a fortune, and as AI speeds up codebreaking it won't be the last time.",
+    "The argument: NSA's picks, such as ML-KEM for key exchange, are fast but not always the safest available, the agency has a history of staying quiet about weaknesses and planting its own, and it is now moving research out of public view. Pick the options independent cryptographers trust most so the next emergency swap comes less often. Top of HN with 1,100+ points."
    ],
    "authors": [
-    "Anthropic",
-    "Paul Grubbs"
-   ],
-   "source": "web",
-   "source_label": "claude.com",
-   "source_url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-   "discuss_url": "https://news.ycombinator.com/item?id=50813672",
-   "interests": [
-    "ai",
-    "security"
-   ]
-  },
-  {
-   "lead": false,
-   "featured": true,
-   "id": "knuth-claude-christmas-lecture",
-   "kicker": "KNUTH × CLAUDE",
-   "headline": "Donald Knuth's Christmas lecture, 'Claude and The Art of Computer Programming', and the flood of bug reports",
-   "why_read": "A warm, funny account of the field's most careful craftsman going from AI scold to reluctant convert, told through his famous $2.56 checks.",
-   "body": [
-    "A LessWrong cross-post from Oblomovka recounts Knuth's annual Christmas lecture: the bit where he teases which Claude he means (Shannon? Monet?), a printout of the 2022 dressing-down he gave Stephen Wolfram over a GPT-generated MMIX program, and his collection of chatbot hallucinations.",
-    "Then the turn. Knuth showed handwritten accounting of error reports for his books: from about May, the usual trickle of $2.56 bug claims became a flood, with single emails listing many errors at once. With over 900 points on Hacker News, it is the most-read piece of the week about what AI is doing to deep, slow scholarship."
-   ],
-   "authors": [
-    "hiblick"
+    "soghoian.net"
    ],
    "source": "hn",
-   "source_label": "lesswrong.com",
-   "source_url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-   "discuss_url": "https://news.ycombinator.com/item?id=50809071",
-   "interests": [
-    "ai",
-    "math"
-   ]
-  },
-  {
-   "lead": false,
-   "featured": true,
-   "id": "openrouter-state-of-ai-2026",
-   "kicker": "AI × DATA",
-   "headline": "OpenRouter's State of AI 2026: 3.1 quadrillion tokens, and agents now send 79% of them",
-   "why_read": "Hard usage data rather than benchmark claims, and it shows the economics of the agent era: cached input is cheap, output is about 28 times dearer.",
-   "body": [
-    "OpenRouter went from 5.4 trillion tokens in the first week of December 2025 to 250 trillion in the last full week of November 2026. Agentic API keys sent 79% of tokens in November, up from 19% a year earlier, and the average agentic request in October carried 86,200 tokens versus about 3,500 for human-classified keys.",
-    "The market-share picture is striking for open models: by October, DeepSeek led authors at 30.6%, followed by Z.ai, OpenAI, Anthropic, Tencent and Xiaomi, with NVIDIA at 4.4%. The report argues the whole industry reorganized around caching, since an uncached input token costs nearly 8 times a cached one."
-   ],
-   "authors": [
-    "OpenRouter"
-   ],
-   "source": "hn",
-   "source_label": "openrouter.ai",
-   "source_url": "https://openrouter.ai/state-of-ai/2026",
-   "discuss_url": "https://news.ycombinator.com/item?id=50810899",
-   "interests": [
-    "ai",
-    "open-source"
-   ]
-  },
-  {
-   "lead": false,
-   "featured": true,
-   "id": "tesla-seaholm-ai-lab",
-   "kicker": "TESLA × AUSTIN",
-   "headline": "Tesla plans a new AI lab inside Austin's historic Seaholm Power Plant",
-   "why_read": "A home-town story: Tesla putting AI work into one of downtown Austin's landmark buildings, with $1.9 million in renovations planned.",
-   "body": [
-    "A report shared on X says Tesla plans a new AI lab and about $1.9 million in renovations at the Seaholm Power Plant, the historic former power station in downtown Austin.",
-    "Details on headcount and timing were not in the post, so treat it as an early, planning-stage story."
-   ],
-   "authors": [],
-   "source": "x",
-   "source_label": "X",
-   "source_url": "https://x.com/i/status/2130364379040264638",
-   "discuss_url": "https://x.com/i/status/2130364379040264638",
-   "interests": [
-    "tesla",
-    "austin",
-    "ai"
-   ]
-  },
-  {
-   "lead": false,
-   "featured": true,
-   "id": "roman-telescope-first-images",
-   "kicker": "SPACE × SCIENCE",
-   "headline": "The Nancy Grace Roman Space Telescope's first images are here, starting with the Carina Nebula",
-   "why_read": "Seven first-light images from NASA's next great survey telescope. Open the thread and just look.",
-   "body": [
-    "NASA's Roman mission posted a thread of seven first images, opening with the Carina Nebula Complex. Roman is built for wide-field surveys, mapping huge swaths of sky at Hubble-like sharpness, which is why its first pictures feel so expansive.",
-    "Its science targets include dark energy, exoplanets found by microlensing and the structure of the galaxy. For today, the images are reason enough."
-   ],
-   "authors": [
-    "@NASARoman"
-   ],
-   "source": "x",
-   "source_label": "@NASARoman",
-   "source_url": "https://x.com/NASARoman/status/2130037276860113030",
-   "discuss_url": "https://x.com/NASARoman/status/2130037276860113030",
-   "interests": [
-    "space",
-    "science"
-   ]
-  },
-  {
-   "lead": false,
-   "featured": false,
-   "id": "qwen4-35b-a3b-local",
-   "kicker": "OPEN WEIGHTS",
-   "headline": "Qwen4-35B-A3B hits 18 million downloads in four days, and a developer asks if local LLM coding is finally here",
-   "why_read": "A small MoE with about 3B active parameters, a 1M context and an Apache 2.0 license is what makes local agentic coding plausible on a gaming GPU.",
-   "body": [
-    "Alibaba's Qwen team released Qwen4-35B-A3B around December 4. Per X's news summary it activates roughly 3 to 3.8B parameters per token, handles text, image and video with a 1M-token context, and one user reported 125 tokens per second on a single RTX 3060.",
-    "Mikael at Klabbet ran it as a drop-in for his VS Code and Copilot workflow and wrote up whether local development is real yet, citing privacy, subsidized token prices that will not last, and independence from big labs. Over 400 Hacker News points say plenty of developers are asking the same question."
-   ],
-   "authors": [
-    "Mikael (Klabbet)"
-   ],
-   "source": "hn",
-   "source_label": "blog.klabbet.com",
-   "source_url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-   "discuss_url": "https://news.ycombinator.com/item?id=50806994",
-   "interests": [
-    "ai",
-    "open-source"
-   ]
-  },
-  {
-   "lead": false,
-   "featured": false,
-   "id": "amazon-ergo-open-weights",
-   "kicker": "OPEN WEIGHTS",
-   "headline": "Amazon releases Ergo, its first major in-house open-weights model",
-   "why_read": "A US hyperscaler shipping open weights that lead US open models on coding benchmarks changes the open-model map, which has been dominated by Chinese labs.",
-   "body": [
-    "According to X's news summary, Ergo has 55B active parameters and a 1M-token context, leads US open-weight models on seven coding benchmarks, and does well on agentic tests such as DeepSWE. On Bedrock it runs at over 400 output tokens per second on Trainium3, priced at $1 per million input and $3 per million output tokens.",
-    "NVIDIA says it gets up to 10x throughput per GPU on Vera Rubin NVL72. The license is free to use but restricts large service providers, so it is open weights, not open source in the OSI sense."
-   ],
-   "authors": [
-    "Amazon"
-   ],
-   "source": "x",
-   "source_label": "X News",
-   "source_url": "https://x.com/i/trending/2130031385926631754",
-   "discuss_url": "https://x.com/i/trending/2130031385926631754",
-   "interests": [
-    "ai",
-    "open-source",
-    "chips"
-   ]
-  },
-  {
-   "lead": false,
-   "featured": false,
-   "id": "datadog-deleted-agents-md",
-   "kicker": "AI CODING",
-   "headline": "Datadog deleted every CLAUDE.md and AGENTS.md in its front-end monorepo, and agents got better and cheaper",
-   "why_read": "A counterintuitive, measured result from a big codebase: more instructions to the agent can mean worse results.",
-   "body": [
-    "A Datadog staff engineer shares what the team learned about evaluating coding agents: after removing every CLAUDE.md and AGENTS.md file in their front-end monorepo, agent performance went up and costs went down.",
-    "They are now adding the files back one at a time and measuring the impact of each, which is the real lesson: treat agent context like code, with tests, instead of piling on guidance and hoping."
-   ],
-   "authors": [
-    "Datadog"
-   ],
-   "source": "x",
-   "source_label": "X",
-   "source_url": "https://x.com/i/status/2130392871463207287",
-   "discuss_url": "https://x.com/i/status/2130392871463207287",
-   "interests": [
-    "ai",
-    "dev-tools"
-   ]
-  },
-  {
-   "lead": false,
-   "featured": false,
-   "id": "simpler-harnesses-cost-study",
-   "kicker": "AI CODING",
-   "headline": "Berkeley and Arena study: harness choice changes coding-agent cost by up to 5x with little change in accuracy",
-   "why_read": "Pairs with the Datadog result. The scaffolding you wrap around a frontier model may be the most expensive thing in your stack.",
-   "body": [
-    "A UC Berkeley and Arena study ran more than 11,000 tests of eight models across different harnesses on SWE-bench Lite and found cost gaps up to 5.1x with little accuracy difference. Per X's summary, Anthropic trimmed 80% of Claude Code's prompt without losing accuracy, and Microsoft's minimal 200-word harness beat official ones by 5.1 points at 49% lower cost.",
-    "Anthropic's own advice this week runs the same way: instructions that weaker models needed, constant verification steps and oversized prompts now just add overhead. Give clear goals, then audit and delete."
-   ],
-   "authors": [
-    "UC Berkeley",
-    "Arena"
-   ],
-   "source": "x",
-   "source_label": "X News",
-   "source_url": "https://x.com/i/trending/2130586800267936250",
-   "discuss_url": "https://x.com/i/trending/2130403501700518338",
-   "interests": [
-    "ai",
-    "dev-tools"
-   ]
-  },
-  {
-   "lead": false,
-   "featured": false,
-   "id": "copyconstruct-agentic-perf-testing",
-   "kicker": "SYSTEMS × AI",
-   "headline": "Cindy Sridharan shares her agentic workflow for performance analysis",
-   "why_read": "A practitioner's real workflow, offered with the honest caveat that you should check it fits your case before copying it.",
-   "body": [
-    "Asked over DM how she uses agents for performance analysis, Cindy Sridharan (@copyconstruct) published the process she follows, linked from her post.",
-    "She is explicit that she is not a performance engineer or an authority, and that the process should not be used without making sure it suits your situation. That framing makes it more useful: it is a worked example of pointing agents at measurement and analysis, not a recipe to cargo-cult."
-   ],
-   "authors": [
-    "Cindy Sridharan"
-   ],
-   "source": "x",
-   "source_label": "@copyconstruct",
-   "source_url": "https://x.com/copyconstruct/status/2130169787884122557",
-   "discuss_url": "https://x.com/copyconstruct/status/2130169787884122557",
+   "source_label": "soghoian.net",
+   "source_url": "https://soghoian.net/blog/internet-needs-new-locks/",
+   "discuss_url": "https://news.ycombinator.com/item?id=50826306",
    "interests": [
     "systems",
-    "ai"
+    "policy"
    ]
   },
   {
    "lead": false,
-   "featured": false,
-   "id": "strands-rust-sdk-20k-spec",
-   "kicker": "SOFTWARE FACTORIES",
-   "headline": "The Strands team built its Rust harness SDK entirely through a software factory and a 20,000-word spec",
-   "why_read": "A concrete data point on spec-driven development: the factory can write the code, but someone still has to define 'right' in exhaustive detail.",
+   "featured": true,
+   "id": "cisco-esa-antispam-root-injection",
+   "kicker": "SECURITY",
+   "headline": "Cisco Secure Email Gateway: crafted SMTP headers can get an unauthenticated attacker root",
+   "why_read": "Close to home: a critical Cisco advisory with no workarounds, where one malicious email through the Anti-Spam engine is enough.",
    "body": [
-    "A widely shared post highlights that the Strands team built its Rust harness SDK entirely through their software factory, driven by a 20,000-word specification.",
-    "The commentary lands on the real bottleneck: factory-driven development takes an enormous amount of definition of what correct looks like. Code generation is getting cheap; precise specs, and the judgment behind them, are not."
-   ],
-   "authors": [],
-   "source": "x",
-   "source_label": "X",
-   "source_url": "https://x.com/i/status/2130353057175351468",
-   "discuss_url": "https://x.com/i/status/2130353057175351468",
-   "interests": [
-    "ai",
-    "dev-tools"
-   ]
-  },
-  {
-   "lead": false,
-   "featured": false,
-   "id": "persistent-agents-white-paper",
-   "kicker": "GROK BOT",
-   "headline": "A white paper on persistent agents uses Grok Bot, Dots and Muse as early examples",
-   "why_read": "A framework for the kind of always-on assistant that keeps memory, runs schedules and works in the background.",
-   "body": [
-    "The paper lays out four key characteristics of persistent agents, how to build them (harness and runtime), and how to operate them (evals and governance), citing Grok Bot, Dots and Muse as early examples.",
-    "It is a useful vocabulary for anyone running agents on schedules rather than one-off chats, especially the governance section."
-   ],
-   "authors": [],
-   "source": "x",
-   "source_label": "X",
-   "source_url": "https://x.com/i/status/2130360468778999901",
-   "discuss_url": "https://x.com/i/status/2130360468778999901",
-   "interests": [
-    "ai",
-    "grok"
-   ]
-  },
-  {
-   "lead": false,
-   "featured": false,
-   "id": "poteto-grok-bot-mental-model",
-   "kicker": "GROK BOT",
-   "headline": "Lauren (poteto) shares a guide to the right mental model for using Grok Bot at work",
-   "why_read": "If Grok Bot has felt confusing, this is the shortest path to using it well, from someone who works with it daily.",
-   "body": [
-    "Lauren (@poteto) posted a guide for people who are new to Grok Bot or coming back after a while, built around a mental model for using it for work.",
-    "She asks anyone still finding it hard to say why in the replies, which makes the thread a good read for both tips and common sticking points."
+    "Cisco's advisory (CVE-2026-131530, rated Critical) says the Anti-Spam engine in AsyncOS for Secure Email Gateway doesn't adequately protect its email-header parsing. An attacker can hide code in certain SMTP headers, send it through an affected device, and end up running commands as root on the underlying OS.",
+    "Cisco says the impact comes from chaining weaknesses that are each Medium on their own, which is why the base score reads 6.5 despite the Critical label. Fixed Anti-Spam engine versions block the whole chain, there are no workarounds, and admins can grep system_logs for 'System Security' to check for indicators of compromise. Cisco says it contacted Secure Email Cloud customers where it saw malicious activity."
    ],
    "authors": [
-    "@poteto"
-   ],
-   "source": "x",
-   "source_label": "@poteto",
-   "source_url": "https://x.com/poteto/status/2130372149483393160",
-   "discuss_url": "https://x.com/poteto/status/2130372149483393160",
-   "interests": [
-    "ai",
-    "grok"
-   ]
-  },
-  {
-   "lead": false,
-   "featured": false,
-   "id": "cloudflare-cf-cli-1-0",
-   "kicker": "DEVOPS",
-   "headline": "Cloudflare's cf CLI hits 1.0: 2,900+ commands generated from the API schema, built for humans and agents",
-   "why_read": "Structured JSON on stdout, prompts on stderr and --dry-run everywhere is a template for how CLIs should look in the agent era.",
-   "body": [
-    "Cloudflare made cf 1.0 generally available and now recommends it as the default CLI for all projects. Every one of its 2,900-plus commands is generated directly from the Cloudflare API schema, so the whole platform is reachable through one consistent interface.",
-    "Every API command writes structured JSON to standard output and sends prompts, progress and pagination metadata to standard error, so the same command works interactively, in pipelines and for coding agents. Every API command also supports --dry-run to preview requests before sending them. Install with npm install --global cf@latest, or cf self-update from a release candidate."
-   ],
-   "authors": [
-    "Cloudflare"
+    "Cisco PSIRT"
    ],
    "source": "hn",
-   "source_label": "developers.cloudflare.com",
-   "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-   "discuss_url": "https://news.ycombinator.com/item?id=50814250",
+   "source_label": "cisco.com",
+   "source_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+   "discuss_url": "https://news.ycombinator.com/item?id=50831338",
    "interests": [
-    "systems",
-    "dev-tools"
-   ]
-  },
-  {
-   "lead": false,
-   "featured": false,
-   "id": "broadcom-earnings-fed-nvidia-10q",
-   "kicker": "CHIPS × MARKETS",
-   "headline": "Big chip day: Broadcom guides to 93% growth, Nvidia's overdue 10-Q is due, and the Fed is expected to hike",
-   "why_read": "Today's market calendar is unusually chip-heavy. Broadcom's AI number is the best read on custom-silicon demand outside Nvidia.",
-   "body": [
-    "Broadcom reports fiscal Q4 after the close on December 9, guiding to $34.8 billion in revenue, up 93%, with $21.7 billion from AI semiconductors, up 236%. Consensus sits at about $34.9 billion and $3.83 adjusted EPS.",
-    "Per X's market summary, Nvidia must file its overdue 10-Q today after internal-control issues, with the stock down over 31% this year, and the Federal Reserve is expected to raise rates 25 basis points to 4.00% to 4.25%, with Chair Kevin Warsh's press conference watched for 2027 signals."
-   ],
-   "authors": [],
-   "source": "x",
-   "source_label": "X News",
-   "source_url": "https://x.com/i/trending/2129820793551085884",
-   "discuss_url": "https://x.com/i/trending/2130562185172832766",
-   "interests": [
-    "chips"
-   ]
-  },
-  {
-   "lead": false,
-   "featured": false,
-   "id": "nvidia-chip-smuggling-europe-megaspeed",
-   "kicker": "CHIPS × POLICY",
-   "headline": "Nvidia chip smuggling shifts to Europe as US intelligence ties Megaspeed executives to China's spy agency",
-   "why_read": "Two threads of the same story about how controlled AI chips keep reaching China, and why enforcement keeps moving the route rather than stopping it.",
-   "body": [
-    "Tighter enforcement in Singapore and Malaysia has pushed smugglers toward Europe, where chips arrive as individual units for reassembly in China. Per X's news summary, some Nvidia models have doubled in price in six months, and the RTX 5090 black-market price is up 150% to 50,000 yuan.",
-    "Separately, intelligence reports say current and former executives at Singapore-based Megaspeed, a key Nvidia customer, engaged with Chinese intelligence. The Justice Department has charged executive Shuwei Shao with conspiring to divert $2.5 billion in Nvidia server shipments through front companies; Megaspeed says it is cooperating and was put on the export restriction list in November."
-   ],
-   "authors": [],
-   "source": "x",
-   "source_label": "X News",
-   "source_url": "https://x.com/i/trending/2130207519478071773",
-   "discuss_url": "https://x.com/i/trending/2130353225006018959",
-   "interests": [
-    "chips",
-    "politics"
-   ]
-  },
-  {
-   "lead": false,
-   "featured": false,
-   "id": "nscale-drops-anyscale-deal",
-   "kicker": "AI INFRA",
-   "headline": "Nscale walks away from its $1.65 billion Anyscale acquisition amid a cash crunch",
-   "why_read": "An early crack in neocloud financing: a $1.69 billion nine-month loss, a delayed IPO and a big deal turned into a partnership.",
-   "body": [
-    "The Nvidia-backed GPU cloud terminated the all-stock deal announced in July. Instead, the two companies will launch a joint service this week pairing Nscale's data centers and GPUs with Anyscale's AI workload software, the Ray-based platform many teams use for distributed training and serving.",
-    "Per X's summary, Nscale reported $307.5 million in nine-month revenue against a $1.69 billion net loss, has paused hiring and cut spending, and pushed its IPO to 2027. A key Anthropic contract is under scrutiny over timeline and financing."
-   ],
-   "authors": [],
-   "source": "x",
-   "source_label": "X News",
-   "source_url": "https://x.com/i/trending/2130632770531537401",
-   "discuss_url": "https://x.com/i/trending/2130632770531537401",
-   "interests": [
-    "ai",
     "systems"
    ]
   },
   {
    "lead": false,
-   "featured": false,
-   "id": "niantic-spatial-vega",
-   "kicker": "PHYSICAL AI",
-   "headline": "Niantic Spatial launches Vega, a foundation model that maps real sites at metric scale and locates machines in them",
-   "why_read": "While generative models imagine worlds, this one is built to measure the real one, which is what robots and inspections actually need.",
+   "featured": true,
+   "id": "chatgpt-query-energy-water",
+   "kicker": "AI × ENERGY",
+   "headline": "OpenAI puts a number on a ChatGPT query: 0.33 watt-hours and a sesame seed of water",
+   "why_read": "Real per-query data beats a year of back-of-envelope guesses, and the efficiency trend between March and July is steep.",
    "body": [
-    "The team that grew out of Pokémon Go's mapping work describes Vega as a foundation model for physical AI: it reconstructs customer sites at metric scale and precisely locates machines within them. Niantic says it rebuilds spaces 15 times faster than its previous approach for standard inputs.",
-    "Per X's summary, early pilots raised success rates from 94% to 98%, and it runs from camera, drone and sensor data on a single GPU, including where GPS fails. It is available now for custom work, with wider access in January 2027."
+    "Per X's summary of OpenAI's July 2026 data, a typical ChatGPT or Codex query uses 0.33 watt-hours of electricity and 0.002 milliliters of water at the data center, so roughly 250,000 queries add up to one 500 ml bottle. Averages run higher because heavy tasks cost more.",
+    "The trend may matter more than the snapshot: electricity per query fell 27% and onsite water 49% from March to July. Worth reading next to today's Colossus 3 and Nscale stories, since per-query efficiency and total build-out are two very different curves."
    ],
    "authors": [
-    "Niantic Spatial"
+    "X News"
    ],
-   "source": "hn",
-   "source_label": "nianticspatial.com",
-   "source_url": "https://www.nianticspatial.com/blog/vega",
-   "discuss_url": "https://news.ycombinator.com/item?id=50813095",
+   "source": "x",
+   "source_label": "X News",
+   "source_url": "https://x.com/i/trending/2130780083606687838",
+   "discuss_url": "",
    "interests": [
     "ai",
+    "energy"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": true,
+   "id": "optimus-household-chores-timeline",
+   "kicker": "TESLA × ROBOTS",
+   "headline": "Musk says Optimus will be doing dishes and taking out the trash within 12 to 18 months",
+   "why_read": "A concrete household timeline for Optimus, wrapped in a bigger 'universal epic income' pitch. Keep the receipts.",
+   "body": [
+    "In a recent interview, Musk predicted Optimus will handle chores like dishwashing and trash removal within 12 to 18 months, and that pretty much everyone will want one or two. Per X's summary, he framed humanoid robots plus superintelligence as the path out of the U.S. debt crisis through abundance.",
+    "Supporters read it as the start of the post-labor economy; skeptics question the timelines, who owns the robots, and the job impact. Either way, chores at home are a far harder test than a factory cell, so the 12-month mark is the one to watch."
+   ],
+   "authors": [
+    "X News"
+   ],
+   "source": "x",
+   "source_label": "X News",
+   "source_url": "https://x.com/i/trending/2130307197468918174",
+   "discuss_url": "",
+   "interests": [
+    "tesla",
     "robotics"
    ]
   },
   {
    "lead": false,
-   "featured": false,
-   "id": "musk-obama-2015-ai-safety",
-   "kicker": "AI POLICY",
-   "headline": "Musk: in 2015 I asked Obama for an AI safety regulator, as for anything else that affects public safety",
-   "why_read": "A rare moment of agreement in the AI policy fight, prompted by Obama recalling the same meeting in a new podcast.",
+   "featured": true,
+   "id": "theta-weight-space-foundation-model",
+   "kicker": "AI RESEARCH",
+   "headline": "Theta: a 3B-parameter foundation model trained on neural network weights instead of text or pixels",
+   "why_read": "Treating model weights as a data type, with a smooth latent space you can move a network through on one GPU, is a genuinely new idea for adapting models.",
    "body": [
-    "A podcast clip has Barack Obama recalling his 2015 meeting with Elon Musk about AI. Musk responded that he went to that meeting to request a safety regulatory agency for AI, just as there is for every other matter that affects public safety.",
-    "It lands in the same week Senator Elissa Slotkin proposed pausing frontier AI development, new data centers and advanced chip exports to China. The question is shifting from whether to oversee AI to who does it and how."
+    "Weight Space Labs and the University of St.Gallen trained Theta on 50,000 curated open-weight networks drawn from a pool of more than 3.2 million Hugging Face models, about 170 billion weight tokens in all. It encodes any network into a compact latent embedding and decodes embeddings back into working weights.",
+    "The authors compare it to how Stable Diffusion and FLUX edit in an autoencoder's latent space rather than raw pixels: Theta's latent space is smooth and differentiable, so you can push a network around with gradients in seconds on a single GPU. It's an early step, but it hints at adapting models without retraining them. 560+ points on HN."
    ],
    "authors": [
-    "Elon Musk"
+    "Boris Knyazev",
+    "Urban Lutz",
+    "Damian Falk",
+    "David Jin"
    ],
-   "source": "x",
-   "source_label": "@elonmusk",
-   "source_url": "https://x.com/elonmusk/status/2130332001689292905",
-   "discuss_url": "https://x.com/i/status/2130317957096149020",
+   "source": "hn",
+   "source_label": "weightspacelabs.ai",
+   "source_url": "https://weightspacelabs.ai/theta/",
+   "discuss_url": "https://news.ycombinator.com/item?id=50823377",
    "interests": [
     "ai",
-    "politics"
-   ]
-  },
-  {
-   "lead": false,
-   "featured": false,
-   "id": "claude-dwarf-planet-candidate",
-   "kicker": "AI × ASTRONOMY",
-   "headline": "A PhD student and Claude found a dwarf planet candidate in old TESS telescope data",
-   "why_read": "An AI-assisted discovery you can picture: a 700 to 900 km world beyond Neptune, hiding in public archives, independently confirmed by an MIT team.",
-   "body": [
-    "Per X's news summary, Nolan Koblischke, who normally studies galaxies, asked Claude in early November to search public NASA TESS data for Planet 9 or a new dwarf planet. The model wrote its own software, worked through crowded patches of sky and flagged TESS TNO-2, an object of about 700 to 900 km far beyond Neptune.",
-    "The candidate shows up in images from 2010 to 2023 and in a recent Subaru telescope shot. An MIT team independently found the same object, and the groups have joined up to refine its orbit. It still awaits formal confirmation."
-   ],
-   "authors": [
-    "Nolan Koblischke"
-   ],
-   "source": "x",
-   "source_label": "X News",
-   "source_url": "https://x.com/i/trending/2130386847570546797",
-   "discuss_url": "https://x.com/i/trending/2130386847570546797",
-   "interests": [
-    "ai",
-    "space",
     "science"
    ]
   },
   {
    "lead": false,
-   "featured": false,
-   "id": "fusion-lawson-criteria-explainer",
-   "kicker": "ENERGY × PHYSICS",
-   "headline": "An interactive, math-free walkthrough of how close fusion experiments are to the Lawson criteria",
-   "why_read": "The best way to judge any fusion headline: build intuition for where an experiment sits on the path to useful energy.",
+   "featured": true,
+   "id": "oakland-classroom-air-purifiers",
+   "kicker": "HEALTH × SCHOOLS",
+   "headline": "Oakland put air purifiers in classrooms, airborne bacteria dropped and kids missed less school",
+   "why_read": "Cheap, boring infrastructure with a measurable payoff for kids. The district liked the results enough to expand it.",
    "body": [
-    "Sam Wurzel at Fusion Energy Base takes you inside a plasma to explain power flows and the Lawson criteria, the conditions a plasma must hit to be a useful energy source, so you can place most fusion experiments on one chart.",
-    "The prose was written without AI; the interactive graphics were made with AI help, and the data come from a 2025 Physics of Plasmas paper. It is part two of a series and stands well on its own."
+    "A study at two Oakland schools in January and February 2025, presented to the district's facilities committee, compared them with similar schools. Over seven weeks Hoover Elementary averaged 41% less airborne bacteria than MLK Elementary, and Global Family 22% less than Bridges Academy. Illness absences at the purifier schools stayed roughly flat versus the same period in 2024.",
+    "District officials noted illness absences carry both an instructional and a budget cost. Oakland is now placing purifiers in every preschool, special-education classroom, nurse's office and main office. One of the day's most-upvoted stories on HN."
    ],
    "authors": [
-    "Sam Wurzel"
+    "Ashley McBride"
    ],
    "source": "hn",
-   "source_label": "fusionenergybase.com",
-   "source_url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
-   "discuss_url": "https://news.ycombinator.com/item?id=50810109",
+   "source_label": "oaklandside.org",
+   "source_url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+   "discuss_url": "https://news.ycombinator.com/item?id=50828982",
    "interests": [
-    "energy",
-    "science"
-   ]
-  },
-  {
-   "lead": false,
-   "featured": false,
-   "id": "intel-8087-logarithm-microcode",
-   "kicker": "CHIPS × MATH",
-   "headline": "Inside the Intel 8087: how a 1980 coprocessor computed logarithms in microcode",
-   "why_read": "Ken Shirriff at his best, reverse-engineering silicon to show how engineers made a transcendental function fast and accurate with almost no transistors.",
-   "body": [
-    "The 8087 floating-point coprocessor sped up numerical work such as CAD and spreadsheets by about 100 times. Its two logarithm instructions were the slowest and most complicated it had, because a logarithm cannot be computed exactly with elementary operations and must be approximated.",
-    "Shirriff traces the algorithm the designers chose to be both highly accurate and as fast as possible, straight from the chip's microcode."
-   ],
-   "authors": [
-    "Ken Shirriff"
-   ],
-   "source": "hn",
-   "source_label": "righto.com",
-   "source_url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-   "discuss_url": "https://news.ycombinator.com/item?id=50819142",
-   "interests": [
-    "chips",
-    "math"
-   ]
-  },
-  {
-   "lead": false,
-   "featured": false,
-   "id": "expresso-switch-asic",
-   "kicker": "OPEN HARDWARE",
-   "headline": "One engineer's journey to tape out a networking switch ASIC on the way to an open-source router",
-   "why_read": "A 6,700-word build log from Ethernet packets to a full chip, by someone building open networking hardware from scratch.",
-   "body": [
-    "Julia Desmazes is working toward open-source networking gear with a full router as the final boss. After taping out a simple three-port switch through Tiny Tapeout, she got an unexpected chance to tape out a full chip of her own, free of charge.",
-    "The post covers the switch design and the physical design flow, including global placement of the whole chip. It is a rare, honest look at what it takes for one person to get custom silicon made."
-   ],
-   "authors": [
-    "Julia Desmazes"
-   ],
-   "source": "hn",
-   "source_label": "essenceia.github.io",
-   "source_url": "https://essenceia.github.io/projects/expresso/",
-   "discuss_url": "https://news.ycombinator.com/item?id=50818230",
-   "interests": [
-    "chips",
-    "systems",
-    "open-source"
-   ]
-  },
-  {
-   "lead": false,
-   "featured": false,
-   "id": "kodak-revives-microfilm",
-   "kicker": "ARCHIVES",
-   "headline": "Kodak returns to microfilm manufacturing as an offline, attack-proof archive",
-   "why_read": "A very old answer to a very modern threat: ransomware cannot encrypt film in a vault.",
-   "body": [
-    "Kodak announced it is going back into microfilm, citing organizations adopting hybrid analog and digital strategies to protect archives against cyberattacks and data loss. The new range covers camera negative, duplicating (including direct duplicating) and document archiving film.",
-    "It will ship worldwide from 2027 through Genus, a UK microfilm company, aimed at government agencies, universities and libraries that need records to last centuries."
-   ],
-   "authors": [
-    "Eastman Kodak"
-   ],
-   "source": "hn",
-   "source_label": "kodak.com",
-   "source_url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-   "discuss_url": "https://news.ycombinator.com/item?id=50818663",
-   "interests": [
-    "systems",
-    "security"
-   ]
-  },
-  {
-   "lead": false,
-   "featured": false,
-   "id": "why-pharma-abandoned-antibiotics",
-   "kicker": "HEALTH × ECONOMICS",
-   "headline": "Why did big pharmaceutical companies abandon antibiotics?",
-   "why_read": "Brian Potter on a market failure with lives at stake: the drugs that work best are the ones you want people to use least.",
-   "body": [
-    "Construction Physics starts from how much antibiotics changed medicine: between 1938 and 1952, US infectious disease mortality fell 8.2% a year on average, up from 2.8% a year before. Then it asks why most big drug companies have walked away from developing new ones.",
-    "It is a clear, data-heavy explanation of how pricing, stewardship and development economics combine to starve the pipeline as resistance grows."
-   ],
-   "authors": [
-    "Brian Potter"
-   ],
-   "source": "hn",
-   "source_label": "construction-physics.com",
-   "source_url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
-   "discuss_url": "https://news.ycombinator.com/item?id=50773150",
-   "interests": [
-    "health",
-    "science"
-   ]
-  },
-  {
-   "lead": false,
-   "featured": false,
-   "id": "mark-cuban-pbms-cost-plus",
-   "kicker": "HEALTH",
-   "headline": "Mark Cuban: PBMs fear his 70-person drug company because specialty generic prices dropped like a rock",
-   "why_read": "A sharp case for how transparent pricing can move a market dominated by middlemen, plus sobering numbers on claim denials.",
-   "body": [
-    "In a widely shared clip, Cuban says he wants to sell every drug his company is legally allowed to sell, and asks why the pharmacy benefit managers would care about 'a little pissant company like ours with 70 employees.' His answer: specialty generic prices fell sharply once his pricing was public.",
-    "A separate thread adds the patient side: in 2023, insurers on HealthCare.gov denied about 1 in 5 in-network claims, only about 1% of denials were appealed, and about 44% of appeals won. 'Denial is a strategy.'"
-   ],
-   "authors": [
-    "Mark Cuban"
-   ],
-   "source": "x",
-   "source_label": "X",
-   "source_url": "https://x.com/i/status/2130277192261054914",
-   "discuss_url": "https://x.com/i/status/2130306143172137374",
-   "interests": [
+    "science",
     "health"
    ]
   },
   {
    "lead": false,
    "featured": false,
-   "id": "eggshells-strong-yet-breakable",
-   "kicker": "MATERIALS SCIENCE",
-   "headline": "How bird eggshells are strong enough for a brooding hen yet easy for a chick to break",
-   "why_read": "A delightful bit of nature-inspired engineering that might lead to lighter protective materials.",
+   "id": "tesla-fsd-eu-vote-v15-cybertruck",
+   "kicker": "TESLA × FSD",
+   "headline": "Germany sees a 'good chance' the EU approves FSD (Supervised) before the December 15 vote, and v15 heads to Cybertruck",
+   "why_read": "Two FSD threads in one: the European regulatory door may open next week, and v15's Reality View is spreading to more of the fleet.",
    "body": [
-    "Penn materials scientist Ling Li studies how mollusks, insects and birds use complex structures for protection. His group's new work shows bird eggshells strike a remarkable balance: sturdy enough to bear a hen's weight for weeks, yet ready to give way when a chick pecks from the inside.",
-    "Li's riddle is better than chicken-or-egg: how does one vessel do both jobs? The answer in the shell's structure could inform lightweight materials that need to resist force in one direction and yield in another."
+    "Citing Reuters, @piloly reports that Germany's transport minister sees a 'good chance' the EU agrees to approve Tesla FSD (Supervised) before the TCMV vote on December 15, and that Germany's concerns about the name and speed have been discussed.",
+    "Meanwhile, owners are seeing signs that FSD v15 is coming to Cybertruck and Model 3 soon, with Model S and X presumably next. As @WorldlyReviewer put it, Reality View should look great on the big Cybertruck screen, and even better on Cybercab's."
    ],
    "authors": [
-    "Penn Today"
+    "@piloly",
+    "@WorldlyReviewer"
+   ],
+   "source": "x",
+   "source_label": "@piloly",
+   "source_url": "https://x.com/piloly/status/2130678899075879384",
+   "discuss_url": "https://x.com/WorldlyReviewer/status/2130764697079325043",
+   "interests": [
+    "tesla",
+    "autonomy"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "rivian-point-to-point-uber-d2",
+   "kicker": "AUTONOMY",
+   "headline": "Rivian shows Point to Point hands-free driving and a driverless R2 built for Uber",
+   "why_read": "Another automaker is chasing Tesla's camera-first, data-heavy playbook, plus a purpose-built robotaxi with Uber.",
+   "body": [
+    "At its Autonomy & AI Day in Palo Alto, Rivian unveiled Point to Point, a supervised hands-free system for city streets, intersections and traffic lights using cameras and radar. Per X's summary, early access for select subscribers starts next week, with a wider rollout by mid-2027.",
+    "Rivian also debuted the D2, a driverless R2 SUV for Uber with self-closing doors and passenger screens, aimed at commercial rides in San Francisco and Miami. Good context for how the Cybercab competition is shaping up."
+   ],
+   "authors": [
+    "X News"
+   ],
+   "source": "x",
+   "source_label": "X News",
+   "source_url": "https://x.com/i/trending/2130042383521759490",
+   "discuss_url": "",
+   "interests": [
+    "autonomy"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "starbase-spacex-power-compute-deals",
+   "kicker": "SPACEX × TEXAS",
+   "headline": "Starbase approves SpaceX deals for a $24B gas plant and supercompute site, and aims to end city property taxes",
+   "why_read": "SpaceX's company town is turning into a power-and-compute town too, and the deal is meant to fund the city itself.",
+   "body": [
+    "The Starbase City Commission approved tax abatements and economic agreements for a $24 billion gas-fired power plant and supercompute facility on 444 acres of former landfill near Boca Chica Boulevard. Per X's summary, SpaceX commits to $5 billion in investment, 100 new jobs by 2030 with local hiring preference, and $556 million in payments through 2051 for city operations, public safety and beach upkeep.",
+    "A separate resolution signals intent to eliminate city property taxes starting in 2027. With Colossus 3 approved in Arizona the same day, SpaceX's AI ambitions now have two new sites on paper."
+   ],
+   "authors": [
+    "X News"
+   ],
+   "source": "x",
+   "source_label": "X News",
+   "source_url": "https://x.com/i/trending/2130879229558464955",
+   "discuss_url": "",
+   "interests": [
+    "space",
+    "energy"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "nscale-pauses-anthropic-west-virginia",
+   "kicker": "AI INFRA",
+   "headline": "Nscale pauses its Anthropic data center in West Virginia while it hunts for financing",
+   "why_read": "A stress test for AI infrastructure funding: a piece of a $45 billion Anthropic compute deal is stalled waiting on money.",
+   "body": [
+    "London-based Nscale temporarily halted construction at its Monarch Compute Campus, part of a $45 billion compute deal with Anthropic, while it secures financing it expects in early 2027. Per X's summary, delays in Nvidia credit support and a postponed IPO left it short on cash, with hiring halted, payments delayed and a $1.65 billion acquisition scrapped.",
+    "Yesterday's edition had Nscale dropping its Anyscale deal; this is the bigger shoe. Watch whether the Anthropic capacity shifts to other providers."
+   ],
+   "authors": [
+    "X News"
+   ],
+   "source": "x",
+   "source_label": "X News",
+   "source_url": "https://x.com/i/trending/2130632770531537401",
+   "discuss_url": "",
+   "interests": [
+    "ai",
+    "energy"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "exa-500m-agent-search",
+   "kicker": "AI × SEARCH",
+   "headline": "Exa raises $500M at a $7B valuation for search built for AI agents, not people",
+   "why_read": "If agents are the new users of the web, the search engine they call is infrastructure. Exa tripled its valuation in seven months.",
+   "body": [
+    "Exa's Series D was led by Menlo Ventures, per X's summary, and the company says it powers more than 8,000 businesses and a million developers, including tools from Cursor, Vercel and AWS, with $100 million in annual recurring revenue.",
+    "Co-founders Will Bryk and Jeff Wang, college roommates who started in 2021, plan to grow the 240-person team. It ties neatly to OpenRouter's finding that agents now drive most token traffic."
+   ],
+   "authors": [
+    "X News"
+   ],
+   "source": "x",
+   "source_label": "X News",
+   "source_url": "https://x.com/i/trending/2130707368208208198",
+   "discuss_url": "",
+   "interests": [
+    "ai"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "safe-ai-act-frontier-oversight",
+   "kicker": "AI × POLICY",
+   "headline": "The SAFE AI Act would put frontier models above 10^26 FLOPs under federal safety rules",
+   "why_read": "A full bill text, not a press release: a federal center for AI standards, minimum safety requirements, and a section on automated AI R&D.",
+   "body": [
+    "The Safe and Accountable Federal Evaluations on Artificial Intelligence Act defines a frontier model as one trained with at least 10^26 integer or floating-point operations, adjustable over time, or one that meets capability criteria. It would set up a Center for AI Standards and Innovation with verification organizations.",
+    "Title II covers risk domains, minimum federal safety requirements, specific requirements for automated AI research and development, and mandatory frontier safety frameworks. HN's 250+ comments are split over whether compute thresholds still make sense."
+   ],
+   "authors": [
+    "Office of Rep. Sara Jacobs"
    ],
    "source": "hn",
-   "source_label": "penntoday.upenn.edu",
-   "source_url": "https://penntoday.upenn.edu/news/how-eggshells-are-strong-but-breakable",
-   "discuss_url": "https://news.ycombinator.com/item?id=50753473",
+   "source_label": "house.gov",
+   "source_url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+   "discuss_url": "https://news.ycombinator.com/item?id=50833479",
    "interests": [
+    "ai",
+    "policy"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "cloudflare-1111-belgium-withdrawal",
+   "kicker": "INTERNET",
+   "headline": "A court order forces Cloudflare to switch off 1.1.1.1 in Belgium on January 2",
+   "why_read": "Using DNS resolvers to fight piracy breaks things for everyone and stops very little. Anyone with Belgian users or devices should change resolvers now.",
+   "body": [
+    "Cloudflare says that from January 2, 2027, 1.1.1.1 will stop answering requests from IP addresses geolocated to Belgium, because of a court order aimed at online infringement. People still relying on it will find sites and apps failing with no explanation, so Cloudflare is warning early.",
+    "Its argument: pushing reliable, private public resolvers out of a market harms users while doing almost nothing to stop piracy, and turning one off countrywide risks real disruption. A clean case study in why DNS is a bad enforcement layer."
+   ],
+   "authors": [
+    "Patrick Nemeroff",
+    "Steve Goldsmith"
+   ],
+   "source": "hn",
+   "source_label": "blog.cloudflare.com",
+   "source_url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+   "discuss_url": "https://news.ycombinator.com/item?id=50836021",
+   "interests": [
+    "systems",
+    "policy"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "gpui-own-repository",
+   "kicker": "RUST × UI",
+   "headline": "Zed's GPU-first UI framework GPUI gets its own repo under Apache 2.0",
+   "why_read": "Nathan Sobo helped create Electron and has spent years trying to escape it. Now his game-engine-style alternative is a standalone crate.",
+   "body": [
+    "Sobo explains that Zed wanted every keystroke answered within one frame, so he and Antonio built GPUI from scratch, organized like a game engine around feeding data to GPU shaders. Every pixel of Zed has been drawn by it.",
+    "Until now GPUI lived inside the Zed repo on Zed's schedule. It now moves to its own repository under Apache 2.0 with a new crates.io release, pushed partly by Delta, a second app with heavy web needs. A serious option for native Rust desktop apps."
+   ],
+   "authors": [
+    "Nathan Sobo"
+   ],
+   "source": "hn",
+   "source_label": "zed.dev",
+   "source_url": "https://zed.dev/blog/gpui-own-repository",
+   "discuss_url": "https://news.ycombinator.com/item?id=50827147",
+   "interests": [
+    "dev-tools"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "olo-beos-linux-desktop",
+   "kicker": "LINUX",
+   "headline": "Olo: a BeOS-spirited Linux desktop in Rust, with windows AI agents can read directly",
+   "why_read": "Yellow tabs, a Deskbar and a menu bar in every window, plus built-in multi-agent fleets. Nostalgia meets 2026.",
+   "body": [
+    "Olo is a Wayland window server plus 24 native apps, all in Rust on one shared kit, MIT licensed, and it installs beside GNOME without changing it. Its makers say there's no background polling and no wasted frames, and every window can be read directly by AI agents.",
+    "It has seven tiling layouts, five looks, in-place upgrades that keep windows open, and 'Agent Armada' for persistent fleets of coding agents such as Claude Code and Codex. 470+ points on HN."
+   ],
+   "authors": [
+    "Olo Desktop"
+   ],
+   "source": "hn",
+   "source_label": "olo-desktop.com",
+   "source_url": "https://olo-desktop.com/",
+   "discuss_url": "https://news.ycombinator.com/item?id=50829167",
+   "interests": [
+    "systems",
+    "dev-tools"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "apple-ecdsa-p256-ca-deprecation",
+   "kicker": "TLS",
+   "headline": "Apple joins Chrome in dropping ECDSA P-256 CA keys, on a deadline of March 15, 2027",
+   "why_read": "A short fuse for anyone running certificates: after that date, Apple devices and apps will refuse affected sites.",
+   "body": [
+    "Guillermo Rauch flags that Apple is following Google Chrome in deprecating ECDSA P-256 keys for certificate authorities. After March 15, 2027, Apple devices visiting affected websites, or iOS and macOS apps connecting to them, will hit a security error and refuse to connect.",
+    "Vercel is rolling out P-384 certificates automatically, per his post. Everyone else should check their CA chains now, and it fits the theme of the week: the crypto underneath the internet is being swapped out fast."
+   ],
+   "authors": [
+    "Guillermo Rauch"
+   ],
+   "source": "x",
+   "source_label": "@rauchg",
+   "source_url": "https://x.com/rauchg/status/2130844732251324793",
+   "discuss_url": "",
+   "interests": [
+    "systems"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "postgres-duckdb-iceberg-stay-small",
+   "kicker": "DATABASES",
+   "headline": "Postgres + DuckDB + Iceberg is becoming the default way to keep Postgres small",
+   "why_read": "Hot data in Postgres, cold data in Iceberg on object storage, and you can still query all of it from Postgres. A clean pattern worth knowing.",
+   "body": [
+    "Ben S. notes the pattern spreading across teams: keep hot rows in Postgres, move cold data to Iceberg files in object storage, and query both from Postgres through DuckDB. Your primary database stays lean without giving up history.",
+    "In the same vein, ClickHouse's Managed Postgres now offers zero-data-loss synchronous HA with one standby plus a lightweight 'WalListener' that fsyncs the WAL before acknowledging commits, so you don't have to pay for three full servers. It's on the HN front page too."
+   ],
+   "authors": [
+    "Ben S."
+   ],
+   "source": "x",
+   "source_label": "@bensicard",
+   "source_url": "https://x.com/bensicard/status/2130780459479007397",
+   "discuss_url": "https://news.ycombinator.com/item?id=50835970",
+   "interests": [
+    "systems"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "zsh-audit-agents-56k-commands",
+   "kicker": "DEV ENV",
+   "headline": "In November he ran 145 terminal commands. His agents ran 56,000",
+   "why_read": "A sharp reframe: your shell config is now mostly for your agents, and cute aliases may be slowing them down.",
+   "body": [
+    "@codybrouwers realized he barely touches the terminal anymore, so he audited his zsh setup. Over November he ran 145 commands himself while his agents ran 56,000, and the random tools in his shell config were slowing them down.",
+    "His examples start with aliases like ls to eza and du to dust, which are nice for humans and just noise for agents. Worth a quick look at your own .zshrc with that lens."
+   ],
+   "authors": [
+    "@codybrouwers"
+   ],
+   "source": "x",
+   "source_label": "@codybrouwers",
+   "source_url": "https://x.com/codybrouwers/status/2130522198469185853",
+   "discuss_url": "",
+   "interests": [
+    "dev-tools",
+    "ai"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "meta-universal-brain-model",
+   "kicker": "AI × NEUROSCIENCE",
+   "headline": "Meta releases a Universal Brain Model: one encoder for EEG, MEG, iEEG, fMRI and fNIRS",
+   "why_read": "Five brain-recording technologies with very different signals, one foundation model across them, from 113,000 hours of data.",
+   "body": [
+    "Meta's FAIR team published the Universal Brain Model as a single foundation model spanning five kinds of brain recording: EEG, MEG, intracranial EEG, fMRI and fNIRS. The HN submission says it was trained on 113,000 hours of data.",
+    "One shared representation across modalities could let small, expensive datasets borrow strength from big cheap ones, the same trick that made language models generalize. 250+ points on HN."
+   ],
+   "authors": [
+    "facebookresearch"
+   ],
+   "source": "github",
+   "source_label": "github.com",
+   "source_url": "https://github.com/facebookresearch/universal-brain",
+   "discuss_url": "https://news.ycombinator.com/item?id=50832741",
+   "interests": [
+    "ai",
     "science"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "apple-simplefold2-cofolding",
+   "kicker": "AI × BIOLOGY",
+   "headline": "Apple's SimpleFold2 brings transformer-based biomolecular co-folding",
+   "why_read": "Apple keeps pushing the 'plain transformers can fold proteins' line, and this round handles complexes. Part of a busy week for AI biology.",
+   "body": [
+    "Apple's ML research group posted SimpleFold2, described as efficient biomolecular co-folding with transformers, as an update to its SimpleFold repository on GitHub.",
+    "It lands as X is buzzing about AI biology more broadly: per X's summary, Orbital Industries' OrbMol-v4 simulates protein-folding dynamics for larger systems, and recent Claude models are predicting residue coordinates from plain text files."
+   ],
+   "authors": [
+    "apple-aiml-research"
+   ],
+   "source": "github",
+   "source_label": "github.com",
+   "source_url": "https://github.com/apple-aiml-research/ml-simplefold",
+   "discuss_url": "https://news.ycombinator.com/item?id=50834275",
+   "interests": [
+    "ai",
+    "science"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "poteto-language-is-agent-harness",
+   "kicker": "AI CODING",
+   "headline": "The software engineer moves up the stack to language designer, and the language becomes the agent harness",
+   "why_read": "From the engineer behind the agent mental model in yesterday's edition: a frame for where the job goes next, and the reason for a brand-new programming language.",
+   "body": [
+    "lauren (@poteto) is working on a new way to describe how the software engineer's job is changing: up toward language designer, library maintainer and framework author.",
+    "That's also why lauren is building a new programming language, on the idea that the language you choose is itself a form of agent harness. If agents write most of the code, the people who shape what agents can easily express hold the leverage."
+   ],
+   "authors": [
+    "lauren"
+   ],
+   "source": "x",
+   "source_label": "@poteto",
+   "source_url": "https://x.com/poteto/status/2130810986537885779",
+   "discuss_url": "",
+   "interests": [
+    "ai",
+    "dev-tools"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "raschka-still-learn-to-code",
+   "kicker": "AI × LEARNING",
+   "headline": "Sebastian Raschka: yes, still learn to code, even if the agent writes it",
+   "why_read": "A clear answer to the question every junior engineer is asking: you get more out of the agent when you understand both the tool and the subject.",
+   "body": [
+    "Raschka suggests a two-pronged approach: learn code and fundamentals well enough to ask the agent the right questions and judge its output, and build real skill at working with agents.",
+    "His core point is that understanding is what makes the tool useful. It reads well next to today's poteto and zsh-audit posts about how much of the work agents now do."
+   ],
+   "authors": [
+    "Sebastian Raschka"
+   ],
+   "source": "x",
+   "source_label": "@rasbt",
+   "source_url": "https://x.com/rasbt/status/2130723116418818238",
+   "discuss_url": "",
+   "interests": [
+    "ai"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "yegge-orosz-ai-native-teams",
+   "kicker": "ENGINEERING LEADERSHIP",
+   "headline": "Yegge and Orosz agree on how to make a team AI-native: let people build internal tools",
+   "why_read": "Two well-known engineering voices land on the same practical advice: practice on real internal software, not on customer features nobody asked for.",
+   "body": [
+    "Steve Yegge's advice for turning people into 10x AI engineers is practice: let them build things like their own Slack replacements, because hands-on reps are what fix the skills gap.",
+    "Gergely Orosz makes a similar case: rebuild an internal tool in a week to make your dev team AI-native, rather than shipping customer features no one wants. Low-risk, real projects as training ground."
+   ],
+   "authors": [
+    "Steve Yegge",
+    "Gergely Orosz"
+   ],
+   "source": "x",
+   "source_label": "@Steve_Yegge",
+   "source_url": "https://x.com/Steve_Yegge/status/2130423417576858017",
+   "discuss_url": "https://x.com/GergelyOrosz/status/2130303403607589299",
+   "interests": [
+    "ai",
+    "dev-tools"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "inlean-proofs-inside-rust",
+   "kicker": "MATH × RUST",
+   "headline": "inlean: write Lean proofs inside your Rust code and cargo build checks them",
+   "why_read": "Formal verification you don't have to leave your build for. A neat bridge between Rust and the Lean proof world.",
+   "body": [
+    "Valentin Shergin introduced the inlean crate, which lets you write Lean inside Rust source so that a normal cargo build also checks the proofs.",
+    "With AI-assisted Lean proofs showing up all over math this year, putting proof checking in the everyday build loop makes it far more likely to actually get used on production code."
+   ],
+   "authors": [
+    "Valentin Shergin"
+   ],
+   "source": "x",
+   "source_label": "@shergin",
+   "source_url": "https://x.com/shergin/status/2130043304540807354",
+   "discuss_url": "",
+   "interests": [
+    "math",
+    "dev-tools"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "tsmc-texas-am-fab-plan",
+   "kicker": "CHIPS × TEXAS",
+   "headline": "TSMC wants a $22.6B plant near Texas A&M, and hundreds of locals don't want it",
+   "why_read": "Chips are coming to Texas whether every town likes it or not. 2,000 jobs at a $133,000 average salary is a big pitch for College Station.",
+   "body": [
+    "Frank Luntz highlights TSMC's proposal for a manufacturing facility near Texas A&M, the country's second-largest engineering school. Per the bookmarked post, the plant is pegged at $22.6 billion and would create 2,000 direct jobs by 2032 at an average salary of $133,000.",
+    "Hundreds of locals oppose it. Pairing the world's largest chipmaker with a huge engineering pipeline makes sense on paper; the local fight is a reminder that fabs are heavy neighbors."
+   ],
+   "authors": [
+    "Frank Luntz"
+   ],
+   "source": "x",
+   "source_label": "@FrankLuntz",
+   "source_url": "https://x.com/FrankLuntz/status/2130687008800674088",
+   "discuss_url": "",
+   "interests": [
+    "chips"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "cellino-nebula-stem-cells",
+   "kicker": "BIOTECH",
+   "headline": "Cellino's Nebula uses AI and lasers to make patient-specific stem cells",
+   "why_read": "Two physicists trying to turn a hand-made, rich-patients-only therapy into an automated one. A hopeful story.",
+   "body": [
+    "Cellino Bio launched Nebula, an automated system that uses AI, lasers and sealed cassettes to monitor and select healthy cells, producing patient-specific stem cells without the costly manual steps that limited access. Per X's summary, co-founders Nabiha Saklayen and Marinna Madrid are both physicists.",
+    "Backed by more than $100 million from investors including Khosla Ventures, Nebula has an FDA designation and partnerships such as Mass General Brigham, for conditions including Parkinson's."
+   ],
+   "authors": [
+    "X News"
+   ],
+   "source": "x",
+   "source_label": "X News",
+   "source_url": "https://x.com/i/trending/2130724986344415245",
+   "discuss_url": "",
+   "interests": [
+    "science",
+    "health"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "austin-monthly-ai-meetups",
+   "kicker": "AUSTIN",
+   "headline": "Monthly technical AI meetups in Austin, no company pitches",
+   "why_read": "Local, technical and pitch-free: just the kind of AI community you'd want in ATX.",
+   "body": [
+    "Logan Thorneloe is gauging interest in a monthly AI meetup in Austin, with technical talks to keep up with the field, networking and probably food, and no company pitches.",
+    "There's a calendar to subscribe to for updates, and he may add other ATX AI events to it. Worth a follow if you want to meet the people building nearby."
+   ],
+   "authors": [
+    "Logan Thorneloe"
+   ],
+   "source": "x",
+   "source_label": "@loganthorneloe",
+   "source_url": "https://x.com/loganthorneloe/status/2130694461638480091",
+   "discuss_url": "",
+   "interests": [
+    "austin",
+    "ai"
+   ]
+  },
+  {
+   "lead": false,
+   "featured": false,
+   "id": "more-to-life-than-smart",
+   "kicker": "LIFE",
+   "headline": "If your self-worth rests on being smart, you're in for a rude awakening",
+   "why_read": "A short, kind reminder for a field full of smart people as machines get smarter: being smart was never the same as being good.",
+   "body": [
+    "BuccoCapital Bloke warns that anyone who equates 'being smart' with being a better person is in for a very rude awakening, and adds that, oddly enough, this was always true.",
+    "There's more to life than being smart, and some people are learning that the hard way. As models get better at the intelligence part, kindness, judgment and how we treat people look like the parts that last."
+   ],
+   "authors": [
+    "BuccoCapital Bloke"
+   ],
+   "source": "x",
+   "source_label": "@buccocapital",
+   "source_url": "https://x.com/buccocapital/status/2130421913109610595",
+   "discuss_url": "",
+   "interests": [
+    "life"
    ]
   }
  ]

@@ -1,139 +1,185 @@
 {
-  "date": "2026-12-16",
-  "weekday": "Wednesday",
+  "date": "2026-12-17",
+  "weekday": "Thursday",
   "title": "The Daily Diff",
   "stories": [
     {
-      "id": "openai-jalapeno-agentx-17x",
-      "kicker": "AI × CHIPS",
-      "headline": "OpenAI's first in-house Jalapeño chip posts up to 17× better perf per watt than Nvidia's Vera Rubin NVL72 on AgentX",
-      "why_read": "If an AI lab's own silicon can beat Nvidia's flagship rack on agentic inference efficiency, the economics of every token you pay for start to shift.",
+      "id": "riemann-hypothesis-claude-proof",
+      "kicker": "AI × MATH",
+      "headline": "An Anthropic mathematician and Claude produce a proof of the Riemann Hypothesis, certified in Lean",
+      "why_read": "If the most famous open problem in mathematics fell to a human-plus-model team, the question is no longer whether AI does research but how humans keep up with it.",
       "body": [
-        "SemiAnalysis reports that OpenAI submitted its first in-house AI chip, Jalapeño, to AgentX, the agentic inference benchmark, and that it scored up to 17× better performance per watt than Nvidia's Vera Rubin NVL72. To show it is a general-purpose part rather than a chip tuned for its own models, OpenAI ran the submission on Meta's Muse Spark Open 816B model.",
-        "The trending summary on X puts numbers on it: in multi-turn agent scenarios Jalapeño reached 22.1 million tokens per second per megawatt at 4.4 seconds of latency. Benchmarks chosen by a vendor deserve a skeptical read, but perf per watt is the metric that decides how many agents a data center can run on a fixed power budget, which is exactly the constraint everyone is fighting right now."
+        "According to X's trending summary, Anthropic mathematician Levent Alpöge, working with Claude, developed a proof of the Riemann Hypothesis that was certified correct by the Lean FRO and the Mathlib Initiative in late November. A second summary says the effort generated about 17 million lines of verified code that was later condensed for human review.",
+        "The reaction is as interesting as the result. Meta's Alexandr Wang called it a turning point beyond the atomic bomb, Stanford's Russ Poldrack likened the pace to entering a singularity, and Anthropic co-founder Jack Clark said it basically began last summer. A machine-checked proof sidesteps the usual years of referee doubt, but it also raises the 'post-comprehensible' worry: results that are verified long before anyone fully understands them."
       ],
       "authors": [
-        "SemiAnalysis"
-      ],
-      "source": "x",
-      "source_label": "@SemiAnalysis_",
-      "source_url": "https://x.com/SemiAnalysis_/status/2132922319513239687",
-      "discuss_url": "https://x.com/i/trending/2132940357222678610",
-      "interests": [
-        "ai",
-        "chips"
-      ],
-      "lead": true,
-      "featured": false
-    },
-    {
-      "id": "tesla-fsd-eu-approval",
-      "kicker": "TESLA × AUTONOMY",
-      "headline": "EU countries vote to approve Tesla's Assisted Driving (FSD Supervised) across the continent",
-      "why_read": "Europe was the big regulatory holdout for FSD; this vote opens a path to all 27 EU countries at once instead of one market at a time.",
-      "body": [
-        "Tesla Europe posted that \"EU countries have voted to approve Assisted Driving across the continent.\" Sawyer Merritt called it a milestone years in the making: FSD Supervised, branded Tesla Assisted Driving in Europe, is now officially approved in the EU, paving the way for a rollout across all 27 member states. Merritt also noted that no EU country present voted against it, with 22 yes votes and one abstention.",
-        "The UK is a separate process. Asked by a buyer whose Tesla arrives in late February or early March whether he'd have full FSD by then, Elon Musk replied that it would probably be approved in the UK by the time the car arrives."
-      ],
-      "authors": [
-        "Tesla Europe"
-      ],
-      "source": "x",
-      "source_label": "@teslaeurope",
-      "source_url": "https://x.com/teslaeurope/status/2132784551839637855",
-      "discuss_url": "https://x.com/SawyerMerritt/status/2132889066291294546",
-      "interests": [
-        "tesla",
-        "autonomy"
-      ],
-      "lead": true,
-      "featured": false
-    },
-    {
-      "id": "openai-beal-conjecture-claim",
-      "kicker": "SCIENCE × MATH",
-      "headline": "OpenAI posts a paper claiming an unreleased model proved Beal's Conjecture, a $1 million problem",
-      "why_read": "It's the latest in a run of AI number-theory claims this month, and the earlier ones are already getting checked in Lean.",
-      "body": [
-        "On December 15 OpenAI updated its public math GitHub repo with a paper claiming a proof of Beal's Conjecture: if x^i + y^j = z^k with all exponents at least 3, then x, y and z share a common prime factor. The problem carries a $1 million prize, and the claim is credited to an unreleased OpenAI model.",
-        "It lands on top of John Baez's weekend roundup of \"new number theory results,\" where he notes OpenAI put out a proof of Schanuel's conjecture on December 11 that has since been verified in Lean, apparently built on a new theory called arithmetic tensor geometry that also seems to sit behind OpenAI's abc proof. Treat Beal as a claim until it gets the same scrutiny."
-      ],
-      "authors": [
-        "OpenAI"
+        "X News"
       ],
       "source": "x",
       "source_label": "X News",
-      "source_url": "https://x.com/i/trending/2132754887008022743",
-      "discuss_url": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
+      "source_url": "https://x.com/i/trending/2133532925756952963",
+      "discuss_url": "https://x.com/i/trending/2133477128045773218",
       "interests": [
         "ai",
         "math"
       ],
-      "lead": false,
-      "featured": true
+      "lead": true,
+      "featured": false
     },
     {
-      "id": "openpilot-1-0",
-      "kicker": "AUTONOMY × OPEN SOURCE",
-      "headline": "comma ships openpilot 1.0: one end-to-end model now handles steering, gas and brakes",
-      "why_read": "Ten years in, the open-source alternative to FSD hits 1.0 with the same end-to-end bet Tesla made, and it runs on cars already in driveways.",
+      "id": "tesla-houston-robotaxi-geofence",
+      "kicker": "TESLA × TEXAS",
+      "headline": "Tesla posts 13 Robotaxi Fleet Support jobs hinting at a Houston geofence more than three times today's size",
+      "why_read": "Austin got there first, but a ~856 sq mi Houston footprint would make Texas the proving ground for robotaxi scale, not just robotaxi demos.",
       "body": [
-        "Ten years after openpilot 0.1 alpha, comma says openpilot is ready for 1.0. For the first time steering, gas and brakes all come from a single driving model, learned end-to-end from 10 million minutes of human driving. Nobody wrote rules for red lights or lane lines; the model picked them up by learning how a human would steer and accelerate given the video.",
-        "The stats on the release page: 102 releases, 335 supported cars from 26 brands including Toyota, Hyundai, Ford and Rivian, 64k GitHub stars and more than 420 million miles driven. Vision-based driver monitoring stays on, and sleep detection is now always on even when openpilot isn't engaged. It topped Hacker News overnight with more than 900 points."
+        "@scotsrule08 spotted 13 new Robotaxi Fleet Support roles across The Woodlands, Houston (including Westchase), Richmond and League City, covering day, afternoon and night shifts. Those cities outline roughly 856 square miles, versus about 254 square miles in Tesla's Houston service area today.",
+        "Hiring for three shifts in suburbs that ring the city is the kind of operational tell that usually precedes a map expansion. It lands the same week Tesla filed for a California driverless testing permit, so the network is pushing outward on more than one front."
       ],
       "authors": [
-        "comma.ai"
+        "@scotsrule08"
       ],
-      "source": "web",
-      "source_label": "blog.comma.ai",
-      "source_url": "https://blog.comma.ai/openpilot1.0/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50909348",
+      "source": "x",
+      "source_label": "@scotsrule08",
+      "source_url": "https://x.com/scotsrule08/status/2133395421078720847",
+      "discuss_url": "https://x.com/indrayam/status/2133424433260007918",
       "interests": [
+        "tesla",
         "autonomy",
-        "open-source"
+        "texas"
       ],
-      "lead": false,
-      "featured": true
+      "lead": true,
+      "featured": false
     },
     {
-      "id": "protect-open-models-letter",
-      "kicker": "AI × POLICY",
-      "headline": "An open letter asks Congress to protect open-source and open-weight AI, singling out the TRACE Act",
-      "why_read": "The open-weight models you run locally are now squarely in legislators' sights, and this letter lists exactly which bills would change that.",
+      "id": "gemini-titanium-cyber-defense",
+      "kicker": "AI × SECURITY",
+      "headline": "Google launches Gemini Titanium, a frontier model for cyber defense that found 5× more Chromium bugs",
+      "why_read": "As attackers automate with agents, defenders get a gated frontier model of their own, and the Chromium numbers are a concrete benchmark.",
       "body": [
-        "The Open Intelligence Foundation's petition argues that a wave of bills, including the Ban Artificial Superintelligence Act, SAFE AI Act, MONITOR Act, RSI Safety Act and the Remote Access Security Act, plus new Commerce rules and chip export limits, threatens who can build, access and distribute AI. Its sharpest target is the bipartisan TRACE Act (H.R. 11301).",
-        "TRACE would require platforms to collect identifying information from anyone uploading or downloading designated foreign-origin AI models and their derivatives, and keep records linking users to the models they access. The letter frames that as a First Amendment problem: \"Knowledge is not contraband. Code is expression.\" It drew close to 900 points on Hacker News."
+        "Google DeepMind introduced Gemini Titanium, a cybersecurity model it says delivers state-of-the-art performance for cyber defense. Access goes to approved partners through a new Fairwind Beacon tier, which requires extra vetting and the strongest security controls in Google's Fairwind Program for trusted partners.",
+        "Inside Google, Chrome's security team tested Titanium with CodeMender, its automated vulnerability discovery and patching agent, on Chromium's multi-process C++ codebase. Google says Titanium found 5× more verified vulnerabilities than competing models in its class, including 140 previously unknown vulnerabilities and cross-component flaws that earlier models missed."
       ],
       "authors": [
-        "Open Intelligence Foundation"
-      ],
-      "source": "web",
-      "source_label": "openintelligence.foundation",
-      "source_url": "https://openintelligence.foundation/protect-open-models/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50913048",
-      "interests": [
-        "ai",
-        "open-source"
-      ],
-      "lead": false,
-      "featured": true
-    },
-    {
-      "id": "gemini-decision-2",
-      "kicker": "AI × DEV TOOLS",
-      "headline": "Google releases Gemini Decision 2: probability scores in 120-170ms, still $0.10 per million input tokens",
-      "why_read": "Decision models answer yes/no and rubric questions directly instead of generating text, which is exactly what agent routers and classifiers need.",
-      "body": [
-        "Gemini Decision 2 is Google's new decision model, available through the Gemini Decisions API in AI Studio and in public preview for Gemini for business. Instead of writing text token by token, it takes an input (text, images, audio, video or PDFs) plus fixed questions and returns probability scores for each option in one step, so you can ask hundreds of yes/no, multiple-choice or rubric questions against a shared input in milliseconds.",
-        "Google AI Studio's launch post lists the gains: 120-170ms latency, frontier on the Artificial Analysis Decision Index at 13 points above Decision 1, stronger 256K-context and multimodal judgment, and the same price of $0.10 per million input tokens with $0 for output. It was on the HN front page with more than 450 points."
-      ],
-      "authors": [
-        "Google"
+        "Raluca Ada Popa"
       ],
       "source": "web",
       "source_label": "blog.google",
-      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "discuss_url": "https://x.com/GoogleAIStudio/status/2132956308865523830",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "discuss_url": "https://news.ycombinator.com/item?id=50921547",
+      "interests": [
+        "ai",
+        "security"
+      ],
+      "lead": false,
+      "featured": true
+    },
+    {
+      "id": "spacex-broadcom-ai-chip",
+      "kicker": "SPACE × CHIPS",
+      "headline": "Reuters: SpaceX is building an in-house AI chip with Broadcom, and Elon responds",
+      "why_read": "After OpenAI's Jalapeño, another giant compute buyer looks to design its own silicon, and this one also sells the compute.",
+      "body": [
+        "Sawyer Merritt shared Elon Musk's reply to a Reuters report that SpaceX is developing an in-house AI chip with Broadcom. Broadcom is the same partner behind OpenAI's Jalapeño, which topped yesterday's edition.",
+        "The economics explain the interest. In a post Anand bookmarked, James Cat estimates 1 GW of SpaceX compute costs about $35B to build and, rented at an average of $15B per GW-year over five years, would earn about $32.5B in profit at a 43% margin. A custom chip is the obvious lever on the build-cost side of that model."
+      ],
+      "authors": [
+        "@SawyerMerritt"
+      ],
+      "source": "x",
+      "source_label": "@SawyerMerritt",
+      "source_url": "https://x.com/SawyerMerritt/status/2133395082774815166",
+      "discuss_url": "https://x.com/TSLAFanMtl/status/2132981533161996382",
+      "interests": [
+        "space",
+        "chips"
+      ],
+      "lead": false,
+      "featured": true
+    },
+    {
+      "id": "starbase-louisiana-permits",
+      "kicker": "SPACE",
+      "headline": "Shotwell: phase-one permits for SpaceX's $100B+ Starbase, Louisiana expected in February 2027",
+      "why_read": "A second Starbase on the Gulf Coast is the clearest sign Starship cadence planning has outgrown Boca Chica.",
+      "body": [
+        "In a new interview, SpaceX President and COO Gwynne Shotwell said the company expects phase-one permits for Starbase, Louisiana, its planned $100+ billion spaceport near Pecan Island, to be approved in February 2027.",
+        "By the end of this year SpaceX will file the phase-two application, which covers construction of launch infrastructure, and Shotwell said approval for that is expected to take about a year."
+      ],
+      "authors": [
+        "@SawyerMerritt"
+      ],
+      "source": "x",
+      "source_label": "@SawyerMerritt",
+      "source_url": "https://x.com/SawyerMerritt/status/2133376308071796929",
+      "discuss_url": "https://x.com/indrayam/status/2133388277444903311",
+      "interests": [
+        "space"
+      ],
+      "lead": false,
+      "featured": true
+    },
+    {
+      "id": "physical-intelligence-pi1",
+      "kicker": "AI × ROBOTICS",
+      "headline": "Physical Intelligence's π₁ stretches robot task horizons from 39 seconds to almost 7 minutes",
+      "why_read": "Long-horizon tasks like cooking a meal or soldering a wire harness are where robot models usually fall apart; this is a big jump on exactly that axis.",
+      "body": [
+        "Physical Intelligence launched π₁, a multimodal model trained with what it calls action-native pretraining. According to X's summary, it handles extended tasks such as unloading groceries, cooking meals and assembling wire harnesses that require soldering, and it raises the physical task horizon from 39 seconds to 6 minutes 53 seconds.",
+        "Co-founders Chelsea Finn and Sergey Levine highlighted emergent skills like recovering from errors and controlling robots it had not seen before. π₁ is available through an API beta."
+      ],
+      "authors": [
+        "X News"
+      ],
+      "source": "x",
+      "source_label": "X News",
+      "source_url": "https://x.com/i/trending/2133229747916222534",
+      "discuss_url": "https://x.com/i/trending/2133229747916222534",
+      "interests": [
+        "ai",
+        "robotics"
+      ],
+      "lead": false,
+      "featured": true
+    },
+    {
+      "id": "four-states-sue-ai-labs",
+      "kicker": "AI × POLICY",
+      "headline": "Four state attorneys general sue OpenAI, Anthropic, Google, Meta and SpaceX to halt high-risk AI training",
+      "why_read": "Framing frontier training as an 'abnormally dangerous' activity is a new legal theory, and its remedies would reach deep into how labs operate.",
+      "body": [
+        "Attorneys general from Rhode Island, Kentucky, New Mexico and New Hampshire filed suit Wednesday in federal court in Rhode Island against OpenAI, Anthropic, Google, Meta, SpaceX and Chinese AI firms. They call high-risk AI training abnormally dangerous to public safety, infrastructure and children, and seek an immediate halt until independent reviews find no unacceptable threats.",
+        "The complaint leans on declarations from more than a dozen former employees and experts. It asks for court monitors, mandatory disclosures, a ban on self-improving AI without proof of control, and 10% of computing power set aside for safety research."
+      ],
+      "authors": [
+        "X News"
+      ],
+      "source": "x",
+      "source_label": "X News",
+      "source_url": "https://x.com/i/trending/2133181376132432330",
+      "discuss_url": "https://x.com/i/trending/2133181376132432330",
+      "interests": [
+        "ai",
+        "policy"
+      ],
+      "lead": false,
+      "featured": true
+    },
+    {
+      "id": "anthropic-rust-sdk-beta",
+      "kicker": "AI × DEV TOOLS",
+      "headline": "Anthropic's Rust SDK is in public beta, with the full Messages API and Claude Managed Agents",
+      "why_read": "Rust shops no longer need a hand-rolled client to build on Claude, which matters for anyone (Anand included) learning Rust right now.",
+      "body": [
+        "Claude Devs announced the Anthropic Rust SDK in public beta. It covers the full Messages API and Claude Managed Agents, and installs with cargo add anthropic.",
+        "An official crate means typed requests, streaming and agent primitives maintained by the vendor, instead of community wrappers that lag new API features."
+      ],
+      "authors": [
+        "@ClaudeDevs"
+      ],
+      "source": "x",
+      "source_label": "@ClaudeDevs",
+      "source_url": "https://x.com/ClaudeDevs/status/2133275978743087178",
+      "discuss_url": "https://x.com/ClaudeDevs/status/2133275978743087178",
       "interests": [
         "ai",
         "dev-tools"
@@ -142,44 +188,64 @@
       "featured": true
     },
     {
-      "id": "radaibench-ct-reports",
-      "kicker": "AI × MEDICINE",
-      "headline": "RadAIBench: frontier models ace radiology checklists but fail most full CT reports",
-      "why_read": "A blinded benchmark shows why \"AI beats doctors on scans\" headlines and working radiologists' experience disagree so sharply.",
+      "id": "giga-berlin-max-capacity",
+      "kicker": "TESLA",
+      "headline": "Giga Berlin hits maximum capacity: 7,500 Model Ys a week",
+      "why_read": "A European plant running flat-out is a demand signal, and it arrives the same week EU countries approved FSD (Supervised).",
       "body": [
-        "A radiologist built RadAIBench, a blinded public benchmark comparing eight frontier and medical AI models on 356 scans across X-ray, CT and MRI. On narrow tasks the models look strong: top models catch around 90% of limb fractures, and they score well on obvious CT findings like pleural effusion.",
-        "Full reports are another story. On 70 paired chest and abdominal CTs, the best model, GPT-6.3 Astra (High), produced a report with no major clinical error only 18.6% of the time; Claude Fable 5.2 managed 11.4%, GPT-6.2 Astra 10.0%, Gemini 4 Neon 7.1% and Nvidia's 3D NV-Reason-CT 4.3%. That is the gap behind the headline that AI fails 81-93% of full CT reports, ten years after Hinton said to stop training radiologists."
+        "For the first time, Tesla is producing Model Ys at Giga Berlin at maximum capacity, about 7,500 vehicles per week. Plant manager André Thierig said the factory has reached the maximum capacity of its current expansion stage, which is 375,000 Model Ys a year.",
+        "Tesla expanded the plant's workforce to hit the milestone."
       ],
       "authors": [
-        "RadAIBench"
-      ],
-      "source": "web",
-      "source_label": "radaibench.org",
-      "source_url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50917761",
-      "interests": [
-        "ai",
-        "science"
-      ],
-      "lead": false,
-      "featured": true
-    },
-    {
-      "id": "cybercab-miami-rain-and-crash",
-      "kicker": "TESLA × ROBOTAXI",
-      "headline": "Cybercabs run in the Miami rain, and police cite a pickup driver for Sunday's Cybercab crash",
-      "why_read": "Two Miami data points in one day: rain is no longer a showstopper, and the first notable Cybercab collision wasn't the robot's fault.",
-      "body": [
-        "Sawyer Merritt posted new footage from a Miami local of Tesla's Cybercabs \"operating well in the rain\" at night, cut to an '80s-style saxophone track. You reposted it.",
-        "Separately, Miami police cited a pickup truck driver for an improper turn after a Sunday crash at Northwest Seventh Avenue and 19th Street that left rear damage on a Cybercab and no injuries. NBC 6 South Florida's first post left out that the truck was at fault, which drew a \"More fake news\" reply from Elon Musk."
-      ],
-      "authors": [
-        "Sawyer Merritt"
+        "@SawyerMerritt"
       ],
       "source": "x",
       "source_label": "@SawyerMerritt",
-      "source_url": "https://x.com/SawyerMerritt/status/2133033085423833150",
-      "discuss_url": "https://x.com/i/trending/2132093887686529033",
+      "source_url": "https://x.com/SawyerMerritt/status/2133427421948887508",
+      "discuss_url": "https://x.com/SawyerMerritt/status/2133427421948887508",
+      "interests": [
+        "tesla"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "tesla-semi-megacharger-bloomington",
+      "kicker": "TESLA × ENERGY",
+      "headline": "Tesla opens its biggest Semi charging station yet: 18 Megacharger stalls at up to 1.2 MW",
+      "why_read": "Charging infrastructure, not trucks, is the bottleneck for electric freight, so the size of these depots is the number to watch.",
+      "body": [
+        "Tesla opened its largest Tesla Semi charging station so far in Bloomington, California, with 18 Megacharger stalls and a peak charging speed of 1.2 MW (1,200 kW)."
+      ],
+      "authors": [
+        "@SawyerMerritt"
+      ],
+      "source": "x",
+      "source_label": "@SawyerMerritt",
+      "source_url": "https://x.com/SawyerMerritt/status/2133361399678251377",
+      "discuss_url": "https://x.com/indrayam/status/2133367375911116925",
+      "interests": [
+        "tesla",
+        "energy"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "tesla-ca-dmv-driverless-permit",
+      "kicker": "TESLA × AUTONOMY",
+      "headline": "Tesla files for a driverless testing permit with the California DMV",
+      "why_read": "California is the hardest regulatory market for robotaxis, and this is the first formal step toward no one behind the wheel there.",
+      "body": [
+        "Tesla has submitted a driverless testing permit application to the California DMV. The DMV requires 50,000 miles of testing with a driver in the intended operating domain before driverless testing can begin."
+      ],
+      "authors": [
+        "@SawyerMerritt"
+      ],
+      "source": "x",
+      "source_label": "@SawyerMerritt",
+      "source_url": "https://x.com/SawyerMerritt/status/2133236719264624823",
+      "discuss_url": "https://x.com/SawyerMerritt/status/2133236719264624823",
       "interests": [
         "tesla",
         "autonomy"
@@ -188,21 +254,21 @@
       "featured": false
     },
     {
-      "id": "nhtsa-texas-robotaxi-crash-rates",
+      "id": "round-rock-cybercab-incident",
       "kicker": "TESLA × TEXAS",
-      "headline": "Normalized for fleet size, Tesla and Waymo robotaxi crash rates in Texas look nearly the same",
-      "why_read": "Raw crash counts get thrown around constantly; dividing by fleet size is the comparison that actually means something.",
+      "headline": "Reading the damage on the Round Rock Cybercab incident: a low-speed hit, by one analysis",
+      "why_read": "Every robotaxi crash gets scrutinized; this one, close to home, looks minor on the evidence so far.",
       "body": [
-        "Using the latest NHTSA robotaxi crash data for Texas, @TSLAFanMtl normalized by fleet size: Tesla had 23 crashes across roughly 1,193 cars, about 1.9 per 100 vehicles, while Waymo had about 21 crashes across roughly 1,290 cars, about 1.6 per 100.",
-        "The breakdown matters more than the headline rate: 17 of Tesla's 23 were another vehicle hitting a robotaxi that was stopped or slowing. These are fan-account calculations rather than an official analysis, but they come straight from NHTSA's reporting, and you reposted them."
+        "Vekay looked at footage of the December 15 Cybercab incident in Round Rock, Texas. Moderate front damage, a yellow attenuator that absorbed the impact and no airbag deployment all point to a low-severity hit, consistent with under about 20-25 mph.",
+        "It is an outside analysis of video, not an official finding, but it is a useful counterweight to the first wave of reaction."
       ],
       "authors": [
-        "@TSLAFanMtl"
+        "@rajuvamsi007"
       ],
       "source": "x",
-      "source_label": "@TSLAFanMtl",
-      "source_url": "https://x.com/TSLAFanMtl/status/2133021192827105778",
-      "discuss_url": "https://x.com/TSLAFanMtl/status/2133021192827105778",
+      "source_label": "@rajuvamsi007",
+      "source_url": "https://x.com/rajuvamsi007/status/2133298548045398045",
+      "discuss_url": "https://x.com/indrayam/status/2133367911746343418",
       "interests": [
         "tesla",
         "texas"
@@ -211,89 +277,112 @@
       "featured": false
     },
     {
-      "id": "tesla-fsd-chile-launch",
-      "kicker": "TESLA × FSD",
-      "headline": "Tesla FSD launches in Chile on December 17, says Tesla Chile's general manager",
-      "why_read": "Another country gets FSD the same week as the EU vote, showing how fast the map is filling in.",
+      "id": "starlink-cloudflare-top-isp",
+      "kicker": "SPACE × SYSTEMS",
+      "headline": "Cloudflare: Starlink is now the dominant ISP in 14 markets and a top-five network in 114",
+      "why_read": "Satellite broadband just showed up in an internet traffic report as a mainstream ISP, not a niche.",
       "body": [
-        "Tesla Chile general manager Agustín Amoretti told local outlet Diario Financiero that FSD officially launches in Chile on December 17, according to a post you reposted from @tslaming. Amoretti also said he expects Tesla's annual sales in Chile to more than quadruple, reaching 4,000 vehicles."
+        "Citing Cloudflare's data on network traffic, Sawyer Merritt reports that Starlink has become the dominant internet provider in 14 markets and one of the five largest networks in 114 countries and territories. In some places it barely registered in January; it is now the largest provider in the Falkland Islands, at 70% of traffic. Separately, Starlink is the #1 ISP in Nigeria with a 26% share, per TSLAFanMtl.",
+        "Musk says AI agents could push Starlink demand up 1,000-fold. That followed Anthropic's report that its agent hours are up 500× since late 2025."
       ],
       "authors": [
-        "@tslaming"
+        "@SawyerMerritt"
       ],
       "source": "x",
-      "source_label": "@tslaming",
-      "source_url": "https://x.com/tslaming/status/2133022322378604894",
-      "discuss_url": "https://x.com/tslaming/status/2133022322378604894",
+      "source_label": "@SawyerMerritt",
+      "source_url": "https://x.com/SawyerMerritt/status/2133428954883145969",
+      "discuss_url": "https://x.com/i/trending/2133296488260276588",
       "interests": [
-        "tesla",
-        "autonomy"
+        "space",
+        "systems"
       ],
       "lead": false,
       "featured": false
     },
     {
-      "id": "nvidia-solospec-local-llms",
-      "kicker": "AI × INFERENCE",
-      "headline": "Nvidia open-sources SoloSpec: up to about 3.7× faster local LLMs with no separate draft model",
-      "why_read": "Speculative decoding without a second model is a free speedup for anyone running Qwen-class models on their own hardware.",
+      "id": "tsmc-brazos-county",
+      "kicker": "CHIPS × TEXAS",
+      "headline": "TSMC picks Brazos County for a $22.6 billion chip campus near Texas A&M",
+      "why_read": "A leading-edge fab in Aggieland reshapes the Texas semiconductor map, and it's next door to Emma's campus.",
       "body": [
-        "Nvidia's SoloSpec adds a tiny LoRA adapter that lets a single model draft its own tokens in parallel, so there's no separate draft model to load. X's trending summary puts the speedup at up to 3.7× with no quality drop; one widely shared post cited 1,016 tokens per second on a 27B coding model.",
-        "Nvidia has published SoloSpec weights on Hugging Face for models including Qwen3.8-27B, Nemotron-3.5-Lightning-30B-A3B and DiffusionGemma-26B, so you can try it on a local box today."
+        "Gov. Greg Abbott announced that TSMC has selected Brazos County for a new semiconductor manufacturing campus. The first phase is a $22.6 billion investment that creates 2,099 new Texas jobs.",
+        "Anand also retweeted Corbin Fanning, who spoke in support of the fab at a College Station ISD board meeting."
       ],
       "authors": [
-        "Nvidia"
+        "@RustySuretteTV"
       ],
       "source": "x",
-      "source_label": "@bebuu_ai",
-      "source_url": "https://x.com/bebuu_ai/status/2132245429672927303",
-      "discuss_url": "https://x.com/i/trending/2132293939931803722",
+      "source_label": "@RustySuretteTV",
+      "source_url": "https://x.com/RustySuretteTV/status/2132994236530245643",
+      "discuss_url": "https://x.com/RustySuretteTV/status/2132994236530245643",
       "interests": [
-        "ai",
-        "open-source"
+        "chips",
+        "texas"
       ],
       "lead": false,
       "featured": false
     },
     {
-      "id": "deepseek-flash-aa-coding-index",
-      "kicker": "AI × OPEN WEIGHTS",
-      "headline": "DeepSeek's new Flash model gains 12 points on the Artificial Analysis Coding Agent Index",
-      "why_read": "A 12-point jump on an agentic coding index is a big move for a cheap open-weight model, a day after the release itself.",
+      "id": "samsung-taylor-133b",
+      "kicker": "CHIPS × TEXAS",
+      "headline": "Samsung may raise its Texas investment to as much as $133 billion, with three more Taylor fabs",
+      "why_read": "Tesla's AI6 is built in Taylor, so Samsung's Texas expansion sits directly on Tesla's compute roadmap.",
       "body": [
-        "Artificial Analysis reports that the new DeepSeek Flash release gained 12 points on its Coding Agent Index, which measures how well models do as autonomous coding agents rather than on single-shot code questions. It follows Monday's V4.1-Flash-1214 release that made the last edition.",
-        "The Hacker News thread is the place to check how it holds up in real harnesses compared with closed frontier models."
+        "Samsung plans to raise its Texas investment to as much as $133 billion, including about $75 billion for three more chip plants in Taylor, where it builds Tesla's AI6, per S.E. Robinson Jr."
       ],
       "authors": [
-        "Artificial Analysis"
+        "@SERobinsonJr"
       ],
       "source": "x",
-      "source_label": "@ArtificialAnlys",
-      "source_url": "https://x.com/ArtificialAnlys/status/2133008110524805444",
-      "discuss_url": "https://news.ycombinator.com/item?id=50916885",
+      "source_label": "@SERobinsonJr",
+      "source_url": "https://x.com/SERobinsonJr/status/2133285200213795016",
+      "discuss_url": "https://x.com/SERobinsonJr/status/2133285200213795016",
       "interests": [
-        "ai",
-        "open-source"
+        "chips",
+        "texas"
       ],
       "lead": false,
       "featured": false
     },
     {
-      "id": "goodfire-200m-series-c",
-      "kicker": "AI × INTERPRETABILITY",
-      "headline": "Goodfire raises a $200M Series C at a $2.1B valuation to work on AI interpretability",
-      "why_read": "Serious money is going into understanding what models do inside, not just making them bigger.",
+      "id": "micron-apple-us-memory",
+      "kicker": "CHIPS",
+      "headline": "Micron and Apple sign about $8.5B in deals for the first US-made LPDDR5X, for Apple's modems",
+      "why_read": "Leading-edge memory being made in America is a quiet but real supply-chain milestone.",
       "body": [
-        "Interpretability startup Goodfire, founded in 2024 by Tom McGrath, Eric Ho and Dan Balsam, raised a $200 million Series C led by NEA at a $2.1 billion valuation, according to X's trending summary. The money goes to hiring and more compute.",
-        "Eric Ho wrote that the team founded Goodfire worried that superintelligence would arrive before anyone understood how it worked, and that two years later they are \"more optimistic that we can understand it in time.\""
+        "Apple and Micron announced strategic agreements worth about $8.5 billion in direct financial commitments for memory made at Micron's Manassas, Virginia fab. The memory will go into Apple's in-house 5G cellular modems.",
+        "It will be built on Micron's 1α process, the first production of LPDDR5X in the United States and the most advanced low-power DRAM ever made domestically. Production is expected to begin in 2028 and run beyond 2030, and Micron will invest more than $1 billion to expand Manassas, bringing its Virginia total above $3.5 billion."
       ],
       "authors": [
-        "Eric Ho"
+        "Apple Newsroom"
       ],
-      "source": "x",
-      "source_label": "@eric_ho",
-      "source_url": "https://x.com/eric_ho/status/2132885129240686971",
-      "discuss_url": "https://x.com/i/trending/2132896844946829528",
+      "source": "web",
+      "source_label": "apple.com",
+      "source_url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "discuss_url": "https://news.ycombinator.com/item?id=50920167",
+      "interests": [
+        "chips"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "gemini-live-duplex-1",
+      "kicker": "AI",
+      "headline": "Google's Gemini Live Duplex 1 can see, listen and talk at the same time",
+      "why_read": "Full-duplex conversation (no more waiting your turn) is what makes a voice agent feel like a colleague rather than a walkie-talkie.",
+      "body": [
+        "Google DeepMind announced Gemini Live 1 and Gemini Live Duplex 1, models for real-time audio and video conversation. Duplex 1 is its first full-duplex model, able to see, listen and speak at once, while Live 1 upgrades the production engine for global scale.",
+        "Both can be tried today in Google AI Studio, and Gemini Live 1 is on mobile in the Gemini app."
+      ],
+      "authors": [
+        "Slav Petrov",
+        "Tara Sainath"
+      ],
+      "source": "web",
+      "source_label": "blog.google",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "discuss_url": "https://news.ycombinator.com/item?id=50925298",
       "interests": [
         "ai"
       ],
@@ -301,135 +390,67 @@
       "featured": false
     },
     {
-      "id": "factoriobench",
-      "kicker": "AI × BENCHMARKS",
-      "headline": "FactorioBench drops models into 41 broken Factorio factories, and frontier models hold a huge lead",
-      "why_read": "On most public evals open-weight models look close to the frontier; long-horizon factory debugging says otherwise.",
+      "id": "skydive-hindi-elderly",
+      "kicker": "AI × LIFE",
+      "headline": "An 82-year-old, bedridden mother now uses AI by speaking Hindi to OpenAI's SkyDive",
+      "why_read": "Behind the benchmark race, this is what accessible AI actually looks like at home.",
       "body": [
-        "Olam Labs released FactorioBench, an open-source benchmark that puts models into 41 complex Factorio worlds where they have to diagnose and fix broken factories through Linux computer use in custom harnesses.",
-        "The launch post makes the point directly: open-weight models seem to be catching up on many public evals, but here frontier models hold a huge lead. That makes it a useful counterweight to leaderboard headlines like today's DeepSeek gain."
+        "Gaurav Kheterpal says OpenAI's SkyDive is a godsend for the elderly: his 82-year-old bedridden mother now uses AI simply by speaking Hindi, and he shared a video of it.",
+        "For those who would rather run their own, a new project on Hacker News, Opensky, bills itself as an open-source SkyDive alternative for macOS, Windows and Linux, driven by voice or text through ChatGPT or Gemini Live, or offline with Ollama and Whisper."
       ],
       "authors": [
-        "Olam Labs"
+        "@gauravkheterpal"
       ],
       "source": "x",
-      "source_label": "@sensho",
-      "source_url": "https://x.com/sensho/status/2132940325325025542",
-      "discuss_url": "https://x.com/i/trending/2133019069741781325",
+      "source_label": "@gauravkheterpal",
+      "source_url": "https://x.com/gauravkheterpal/status/2133214626737504395",
+      "discuss_url": "https://news.ycombinator.com/item?id=50920909",
       "interests": [
         "ai",
-        "open-source"
+        "life"
       ],
       "lead": false,
       "featured": false
     },
     {
-      "id": "cloudflare-8-6b-cpu-deal",
-      "kicker": "AI × INFRASTRUCTURE",
-      "headline": "Cloudflare signs an $8.6 billion, seven-year CPU compute deal with an unnamed US AI company",
-      "why_read": "Agents need lots of plain CPUs for tools and sandboxes, not just GPUs, and this deal puts a price on that.",
+      "id": "langchain-raven-1",
+      "kicker": "AI × DEV TOOLS",
+      "headline": "LangChain's Raven-1 grades agent runs at about 90% of Opus 5.5's accuracy for 1/450th the cost",
+      "why_read": "Cheap enough to evaluate every production agent run instead of sampling, which changes how you debug agents.",
       "body": [
-        "Cloudflare announced an agreement worth more than $8.6 billion with a leading US AI company it didn't name, to supply CPU compute infrastructure. Per X's summary, the seven-year deal includes $7.9 billion for CPU infrastructure to run AI workflows at scale and $750 million in prepaid cloud services, with 45% of the capacity delivered by mid-2027.",
-        "It's a reminder that agentic workloads, with their tool calls, code execution and browsers, run largely on CPUs next to the accelerators."
+        "Raven-1 is a trajectory model for evaluating production agent runs, with up to 5 million input tokens. LangChain puts it at about 90% of Claude Opus 5.5's accuracy at 450× lower cost, roughly $1.14 per 1,000 trajectories.",
+        "A lightweight model first scores 128-token chunks for relevance, then a decision model analyzes the top sections and returns structured answers with evidence tied to exact messages or tool calls. It is free through December 31 in LangSmith and on OpenRouter."
       ],
       "authors": [
-        "Cloudflare"
+        "X News"
       ],
       "source": "x",
-      "source_label": "@Cloudflare",
-      "source_url": "https://x.com/Cloudflare/status/2132587293529489645",
-      "discuss_url": "https://x.com/i/trending/2132591976742576434",
+      "source_label": "X News",
+      "source_url": "https://x.com/i/trending/2133346015491027116",
+      "discuss_url": "https://x.com/i/trending/2133346015491027116",
       "interests": [
         "ai",
-        "systems"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "netflix-agent-architecture",
-      "kicker": "SYSTEMS × AGENTS",
-      "headline": "How Netflix runs agents in production: sandboxing, agent identity, policy and observability",
-      "why_read": "As an architect, this is the checklist the industry is settling on for running agents safely, from a shop that runs at scale.",
-      "body": [
-        "@rseroter flagged a Netflix Engineering post on how the company runs agents, saying the \"must haves\" for a production-grade agent architecture are taking shape. The post centers on four pillars: sandboxing, agent identity, policy and observability.",
-        "None of that is about the model. It's the platform work around it, the same plumbing any enterprise will need before agents touch real systems. You reposted it."
-      ],
-      "authors": [
-        "@rseroter"
-      ],
-      "source": "x",
-      "source_label": "@rseroter",
-      "source_url": "https://x.com/rseroter/status/2132978509945639140",
-      "discuss_url": "https://x.com/rseroter/status/2132978509945639140",
-      "interests": [
-        "ai",
-        "systems"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "go-contributions-llm-era",
-      "kicker": "DEV TOOLS × OPEN SOURCE",
-      "headline": "The Go team sets rules for LLM-era contributions after total CLs more than double in three months",
-      "why_read": "One of the most careful open-source projects is spelling out how it handles AI-written patches, and other maintainers will copy it.",
-      "body": [
-        "The Go blog says total CLs to the project more than doubled over the past three months, as LLM-generated contributions pile work onto a fixed set of maintainers. Going forward, contributors must self-review and fully understand anything they submit, including commit messages, docs and bug reports, because \"accountability for contributions to Go rests with people, not AI or other tools.\"",
-        "Maintainers may close contributions that don't meet that bar without review, and repeat violators may be banned. The team is also exploring an AGENTS.md that explains the project's expectations directly to LLMs, plus self-attestation for new contributors."
-      ],
-      "authors": [
-        "The Go Team"
-      ],
-      "source": "web",
-      "source_label": "go.dev",
-      "source_url": "https://go.dev/blog/llm-era",
-      "discuss_url": "https://news.ycombinator.com/item?id=50905666",
-      "interests": [
-        "dev-tools",
-        "open-source"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "llm-sdks-go-binary-75mb",
-      "kicker": "DEV TOOLS × GO",
-      "headline": "The Anthropic and OpenAI SDKs added 75 MB to one developer's Go binary",
-      "why_read": "A small project ballooned past 100 MB just from calling two LLM APIs, and the post explains why Go's dead-code elimination didn't save it.",
-      "body": [
-        "Joseph Liu was building a small Go project that makes basic LLM API calls when the compiled binary came out over 100 MB, 75 MB of it from the Anthropic and OpenAI SDKs. He adds that the Anthropic SDK needs 2 GB just to build.",
-        "He grants that much of both SDKs is generated from API specs and that heavier users may get value from them, but argues the labs can do better, since comparable SDKs like AWS's don't pull in nearly as much for basic calls. The bulk of the post explains why Go's linker can't strip the unreachable code."
-      ],
-      "authors": [
-        "Joseph Liu"
-      ],
-      "source": "web",
-      "source_label": "jo3-l.dev",
-      "source_url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50906767",
-      "interests": [
         "dev-tools"
       ],
       "lead": false,
       "featured": false
     },
     {
-      "id": "voyage-ilogs-llm-compression",
+      "id": "bittensor-30b-spot-gpus",
       "kicker": "AI × SYSTEMS",
-      "headline": "Voyage AI's ilogs makes LLM-based lossless compression 26× faster than the best baseline",
-      "why_read": "Agent logs are about to be the biggest text pile anyone stores, and this makes compressing them with a small LM practical.",
+      "headline": "A 30B model pretrained on scattered spot GPUs survives 958 evictions and comes out 14% cheaper per token",
+      "why_read": "If fault-tolerant training on preemptible hardware matches baselines, you may not need an expensive dedicated cluster to pretrain.",
       "body": [
-        "LLMs compress text very well but have been too slow and expensive to use. Voyage AI's ilogs co-optimizes a small language model with a compression engine, using tricks like model pruning and \"speculative unzipping,\" and reports a 26× speedup and 1.4× better compression than the best baseline, paq8px -8, on agent logs and Wikipedia.",
-        "The motivation is scale: the post says the agent logs OpenAI reported in the HuggingFace incident were about 10,000× the size of all Wikipedia text. It works on Linux and Mac, with checks to guarantee the compression is lossless."
+        "MacrocosmosAI and Verda Cloud ran a 9.5-day, 140-billion-token pretraining run on Bittensor's IOTA platform, across five Nvidia GPU types in two Finnish data centers. The setup absorbed 958 evictions, with containers lasting a median of 49 minutes.",
+        "The result landed within confidence intervals of baselines at 14% lower cost per token and 23% faster overall, according to X's summary."
       ],
       "authors": [
-        "Voyage AI"
+        "X News"
       ],
-      "source": "web",
-      "source_label": "blog.voyageai.com",
-      "source_url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50913660",
+      "source": "x",
+      "source_label": "X News",
+      "source_url": "https://x.com/i/trending/2133251608905502931",
+      "discuss_url": "https://x.com/i/trending/2133251608905502931",
       "interests": [
         "ai",
         "systems"
@@ -438,21 +459,43 @@
       "featured": false
     },
     {
-      "id": "krebs-ai-attack-tools-tech-debt",
-      "kicker": "SECURITY × AI",
-      "headline": "Krebs: AI attack tools are making margin calls on tech debt",
-      "why_read": "The new wave of breaches isn't about zero-days; it's automated tools chaining the misconfigurations every org already has.",
+      "id": "claude-code-three-updates",
+      "kicker": "AI × DEV TOOLS",
+      "headline": "Three Claude Code updates in 48 hours: SSH sessions GA, MCP events and voice in beta",
+      "why_read": "MCP events let a session react when an external tool finishes, which removes a lot of polling glue from agent workflows.",
       "body": [
-        "Brian Krebs writes that easy-to-use AI cyberattack platforms have driven a torrent of breaches and outages across corporate America and the US government in recent weeks. The FBI has joined security firms in warning about a spike in automated attacks from ARTEX, an autonomous AI penetration-testing tool first released on GitHub in July 2026.",
-        "ARTEX's developer pulled the code in October, but it had already been forked into several dozen copycats with names like CyberStrikeAI and Cairn. Experts say these tools succeed by rapidly finding and chaining low-level misconfigurations and exposures, which makes old tech debt the real attack surface."
+        "Yeemio rounded up three Claude Code updates in 48 hours: SSH sessions in Claude Desktop are now generally available; MCP events are in beta, so sessions can react when external tools finish; and voice conversations are in beta on web and desktop."
       ],
       "authors": [
-        "Brian Krebs"
+        "@yeemio"
+      ],
+      "source": "x",
+      "source_label": "@yeemio",
+      "source_url": "https://x.com/yeemio/status/2133107435879710972",
+      "discuss_url": "https://x.com/yeemio/status/2133107435879710972",
+      "interests": [
+        "ai",
+        "dev-tools"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "allstate-ai-attacks",
+      "kicker": "SECURITY × AI",
+      "headline": "Allstate says it has been attacked almost continuously by AI tools for weeks",
+      "why_read": "A major insurer publicly blaming rolling outages on AI-driven attacks is the defender side of today's Gemini Titanium story.",
+      "body": [
+        "In a December 15 notice to customers, Allstate said it has been attacked almost continuously by AI tools designed to break into or disable technology systems over the last several weeks. Defending required rolling outages of operating systems, some supporting customer service.",
+        "Allstate says it reversed late fees, reinstated expired policies and will remediate losses for affected customers, and that it will advocate for appropriate regulation of AI."
+      ],
+      "authors": [
+        "Allstate"
       ],
       "source": "web",
-      "source_label": "krebsonsecurity.com",
-      "source_url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50914441",
+      "source_label": "allstate.com",
+      "source_url": "https://www.allstate.com/serviceupdate",
+      "discuss_url": "https://news.ycombinator.com/item?id=50921788",
       "interests": [
         "security",
         "ai"
@@ -461,66 +504,42 @@
       "featured": false
     },
     {
-      "id": "ios-zero-day-hotd0g",
-      "kicker": "SECURITY × APPLE",
-      "headline": "A researcher publishes an iOS zero-day after getting no response from Apple",
-      "why_read": "It was the most-upvoted story on Hacker News overnight by a wide margin, and it's worth watching for an iOS patch.",
+      "id": "vercel-kernel-regression",
+      "kicker": "SYSTEMS",
+      "headline": "A two-second stall in build traces led Vercel to a Linux kernel regression, and a fix upstream",
+      "why_read": "A good reminder that tracing down to the kernel still pays: 2.3s off every build is a lot of compute.",
       "body": [
-        "A researcher released an iOS zero-day publicly in a GitHub repo called hotd0g, saying Apple never responded to the report. The Hacker News post passed 2,200 points, far ahead of everything else on the front page.",
-        "Few technical details are confirmed beyond the repo, so watch for Apple's response and an emergency update, and keep devices current."
+        "Vercel traced a two-second stall in its build traces to a Linux kernel regression, patched it and sent the fix upstream. Builds now initialize 2.3 seconds faster on average and 14 seconds faster at P99."
       ],
       "authors": [
-        "lostfnm"
-      ],
-      "source": "github",
-      "source_label": "github.com/lostfnm",
-      "source_url": "https://github.com/lostfnm/hotd0g",
-      "discuss_url": "https://news.ycombinator.com/item?id=50906571",
-      "interests": [
-        "security"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "elliptic-curve-dlog-l-half-claim",
-      "kicker": "MATH × CRYPTO",
-      "headline": "A new preprint claims elliptic-curve discrete logarithms can be solved in L[1/2] time",
-      "why_read": "If it holds up, it would be a sub-exponential attack on the math behind most of today's public-key crypto; for now it's an unverified claim.",
-      "body": [
-        "A preprint dated December 16, 2026, posted in the kzoacn/math GitHub repo, claims an algorithm for elliptic-curve discrete logarithms in L[1/2] time. The best known generic attacks on well-chosen curves are exponential, which is why elliptic-curve cryptography gets away with short keys.",
-        "That makes this an extraordinary claim, and the Hacker News thread is treating it that way. Nobody should rotate keys over it yet, but it's one to watch alongside this month's string of AI-assisted number theory results."
-      ],
-      "authors": [
-        "kzoacn"
-      ],
-      "source": "github",
-      "source_label": "github.com/kzoacn",
-      "source_url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-      "discuss_url": "https://news.ycombinator.com/item?id=50914594",
-      "interests": [
-        "math",
-        "security"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "rakyll-two-disciplines",
-      "kicker": "DEV TOOLS × CRAFT",
-      "headline": "@rakyll: software engineering may split into two disciplines",
-      "why_read": "A short way to name what many teams are feeling: durable infrastructure on one side, fast disposable layers on the other.",
-      "body": [
-        "@rakyll suggested it wouldn't be a stretch for software engineering to split into two distinct disciplines: stable, opinionated, hard-to-replace infrastructure building on one side, and \"slop driven disposable layers that has to be built and iterated on fast\" on the other.",
-        "It lines up with today's Go policy and Netflix agent posts: the durable layer needs more human accountability, not less. You reposted it."
-      ],
-      "authors": [
-        "@rakyll"
+        "@vercel"
       ],
       "source": "x",
-      "source_label": "@rakyll",
-      "source_url": "https://x.com/rakyll/status/2132939195689914604",
-      "discuss_url": "https://x.com/rakyll/status/2132939195689914604",
+      "source_label": "@vercel",
+      "source_url": "https://x.com/vercel/status/2133257419845431649",
+      "discuss_url": "https://x.com/vercel/status/2133257419845431649",
+      "interests": [
+        "systems",
+        "open-source"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "github-pr-artifacts",
+      "kicker": "DEV TOOLS",
+      "headline": "GitHub PR artifacts enter public preview: commit-linked Markdown and interactive HTML on every PR",
+      "why_read": "Agents produce reports, visual diffs and code tours; now they have a place to live next to the code they describe.",
+      "body": [
+        "GitHub's new Artifacts tab, now in public preview, lets you share commit-linked Markdown or interactive HTML on a pull request, including visual diffs, performance reports and code tours."
+      ],
+      "authors": [
+        "@github"
+      ],
+      "source": "x",
+      "source_label": "@github",
+      "source_url": "https://x.com/github/status/2133372891727077869",
+      "discuss_url": "https://x.com/indrayam/status/2133424635786023091",
       "interests": [
         "dev-tools"
       ],
@@ -528,152 +547,134 @@
       "featured": false
     },
     {
-      "id": "unifi-remote-kvm",
-      "kicker": "SYSTEMS × HOMELAB",
-      "headline": "Ubiquiti brings license-free KVM to UniFi with UniFi Remote",
-      "why_read": "BIOS-level remote access built into the network gear many homelabs already run, with no license fee.",
+      "id": "fastai-problem-finding",
+      "kicker": "AI",
+      "headline": "Rachel Thomas: AI undermines decades of research on effective problem solving",
+      "why_read": "A sharp counterpoint on a day full of AI proofs: the hard part is finding the right problem, and models are trained to skip it.",
       "body": [
-        "Ubiquiti introduced UniFi Remote, which builds KVM into UniFi: Remote Viewer to see what users see, Remote Desktop to control Macs and PCs from Site Manager, and UniFi Remote Hardware KVM to share BIOS-level access across an Org Fabric. Ubiquiti says it is completely license-free. You reposted the announcement."
+        "In the first of a two-part series based on her NeurIPS 2026 Education Track keynote, fast.ai's Rachel Thomas argues that 50+ years of research on problem solving contradicts how AI models are trained and used. Across art, molecular biology and industrial design, the hardest part is finding the right problem to solve, not solving a well-defined one.",
+        "Current models are built to take a well-specified problem and output a solution. Part two will cover research on human happiness."
       ],
       "authors": [
-        "Ubiquiti"
-      ],
-      "source": "x",
-      "source_label": "@Ubiquiti",
-      "source_url": "https://x.com/Ubiquiti/status/2132852150405325223",
-      "discuss_url": "https://x.com/Ubiquiti/status/2132852150405325223",
-      "interests": [
-        "systems"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "go-concurrency-distilled",
-      "kicker": "DEV TOOLS × GO",
-      "headline": "Go concurrency distilled: a free interactive mini-book with runnable examples",
-      "why_read": "A compact tour of Go concurrency you can run in the browser, and pointedly AI-free.",
-      "body": [
-        "@ohmypy's new interactive mini-book gives a brief overview of many Go concurrency topics with examples you can run in the browser, plus a PDF version. He notes the book is AI-free. You reposted it alongside a \"month of Rust\" writeup from @rustaceans_rs."
-      ],
-      "authors": [
-        "@ohmypy"
-      ],
-      "source": "x",
-      "source_label": "@ohmypy",
-      "source_url": "https://x.com/ohmypy/status/2103814447374774562",
-      "discuss_url": "https://x.com/ohmypy/status/2103814447374774562",
-      "interests": [
-        "dev-tools"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "spcx-nasdaq-100-weight",
-      "kicker": "SPACE × MARKETS",
-      "headline": "SPCX's Nasdaq 100 weight jumps more than 50% at Friday's close as CoreWeave exits",
-      "why_read": "Index rebalancing means passive funds will be buying more SpaceX stock on Friday, which matters to your SPCX position.",
-      "body": [
-        "Per a post you reposted from @Umbisam, at Friday's close CoreWeave ($CRWV) leaves the Nasdaq 100 while SpaceX's ($SPCX) weight rises by more than 50%, from about 2.8% to about 4.3%. That forces index-tracking funds to add SPCX shares at the rebalance."
-      ],
-      "authors": [
-        "@Umbisam"
-      ],
-      "source": "x",
-      "source_label": "@Umbisam",
-      "source_url": "https://x.com/Umbisam/status/2132940756553777583",
-      "discuss_url": "https://x.com/Umbisam/status/2132940756553777583",
-      "interests": [
-        "space",
-        "markets"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "apple-60b-texas",
-      "kicker": "TEXAS × INDUSTRY",
-      "headline": "Apple to invest more than $60 billion in Texas through 2028",
-      "why_read": "Another big industrial commitment for Texas, the same week Musk called the state an industrial powerhouse.",
-      "body": [
-        "Kalshi flagged that Apple will invest more than $60 billion in Texas through 2028. You reposted it. In a separate reply Elon Musk wrote that \"Houston is going to make so many things,\" in a thread about Texas as an industrial powerhouse."
-      ],
-      "authors": [
-        "Kalshi"
-      ],
-      "source": "x",
-      "source_label": "@Kalshi",
-      "source_url": "https://x.com/Kalshi/status/2132817952302858370",
-      "discuss_url": "https://x.com/elonmusk/status/2132904759476601217",
-      "interests": [
-        "texas",
-        "markets"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "permian-barnett-deeper-shale",
-      "kicker": "ENERGY × TEXAS",
-      "headline": "The next shale frontier: drilling about two miles down into the Barnett under the Permian",
-      "why_read": "West Texas oil output depends on finding new rock, and the deeper Barnett strata are where producers are heading next.",
-      "body": [
-        "Javier Blas called it a must-read: the new-ish frontier in the US shale revolution is going deeper in the Permian to tap the Barnett strata, about two miles under the surface of West Texas. He credits the reporting to @DavidWethe."
-      ],
-      "authors": [
-        "Javier Blas"
-      ],
-      "source": "x",
-      "source_label": "@JavierBlas",
-      "source_url": "https://x.com/JavierBlas/status/2132882694061031427",
-      "discuss_url": "https://x.com/JavierBlas/status/2132882694061031427",
-      "interests": [
-        "energy",
-        "texas"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "fda-multi-cancer-blood-test",
-      "kicker": "SCIENCE × HEALTH",
-      "headline": "The FDA approves the first blood test that screens for multiple cancers at once",
-      "why_read": "A single blood draw that checks for several cancers could change routine screening; David Sinclair walks through who should consider it.",
-      "body": [
-        "David Sinclair reports that the FDA has approved the first blood test that screens for multiple cancers at once, and explains how it works, whether you should get tested and at what age. You bookmarked it Monday night."
-      ],
-      "authors": [
-        "David Sinclair"
-      ],
-      "source": "x",
-      "source_label": "@davidasinclair",
-      "source_url": "https://x.com/davidasinclair/status/2132922296285143321",
-      "discuss_url": "https://x.com/davidasinclair/status/2132922296285143321",
-      "interests": [
-        "science",
-        "life"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "classroom-phones-invite",
-      "kicker": "LIFE × KINDNESS",
-      "headline": "A teacher on how he finally solved phones in class: invite students to park them instead of forcing them",
-      "why_read": "A kind, research-backed approach to a fight every parent and teacher knows, and it worked when phone hotels didn't.",
-      "body": [
-        "Jay Wamsted says rules like face-down phones and phone hotels never worked: students still ended up on Netflix, TikTok and FaceTime. He couldn't force anyone to park a device, and fighting about it only moved the conflict.",
-        "This year he doesn't make anyone do anything with their phones. He invites them instead, after a series of \"long, boring dad speeches\" about the brain and the research on addiction. The post drew more than 400 points on Hacker News."
-      ],
-      "authors": [
-        "Jay Wamsted"
+        "Rachel Thomas"
       ],
       "source": "web",
-      "source_label": "jaywamsted.substack.com",
-      "source_url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-      "discuss_url": "https://news.ycombinator.com/item?id=50915069",
+      "source_label": "fast.ai",
+      "source_url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "discuss_url": "https://news.ycombinator.com/item?id=50921804",
       "interests": [
+        "ai"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "fervo-geothermal-doe",
+      "kicker": "ENERGY",
+      "headline": "DOE backs Fervo's next plant, the world's largest enhanced geothermal project, at 1 GW",
+      "why_read": "Firm, carbon-free baseload is what data centers want, and enhanced geothermal is starting to deliver it at gigawatt scale.",
+      "body": [
+        "The U.S. Department of Energy says it is investing in the world's largest enhanced geothermal project. Fervo's next-generation plant will support 1 GW of new power, enough for 850,000 homes, and about 4,000 US jobs."
+      ],
+      "authors": [
+        "U.S. Department of Energy"
+      ],
+      "source": "x",
+      "source_label": "@ENERGY",
+      "source_url": "https://x.com/ENERGY/status/2133231152638935219",
+      "discuss_url": "https://x.com/ENERGY/status/2133231152638935219",
+      "interests": [
+        "energy"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "tamu-space-institute",
+      "kicker": "SPACE × TEXAS",
+      "headline": "Texas A&M's new Space Institute puts the Moon and Mars under one roof, next to NASA Johnson",
+      "why_read": "Football-field-sized lunar and Martian test beds in Houston: a very Aggie way to do space.",
+      "body": [
+        "Texas A&M opened its Space Institute next door to NASA Johnson in Houston. It has the world's largest indoor lunar and Martian landscapes, each about the size of a football field, for testing rovers, robots and spacesuits."
+      ],
+      "authors": [
+        "Texas A&M System"
+      ],
+      "source": "x",
+      "source_label": "@tamusystem",
+      "source_url": "https://x.com/tamusystem/status/2133320549728150000",
+      "discuss_url": "https://x.com/indrayam/status/2133370496280596634",
+      "interests": [
+        "space",
+        "texas",
+        "science"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "india-eu-fta-signed",
+      "kicker": "INDIA × POLICY",
+      "headline": "The EU and India sign their free trade agreement as Modi visits Brussels",
+      "why_read": "Two of the world's largest markets finally have a deal, with tech R&D in Pune, Bengaluru and Gurugram as part of the vision.",
+      "body": [
+        "Ursula von der Leyen welcomed Narendra Modi to Brussels as the EU and India signed their free trade agreement, calling it a landmark of global trade and 'the mother of all deals'. Italy's Giorgia Meloni said Italy believed in the partnership from the start.",
+        "Commerce minister Piyush Goyal described what success looks like in 10 years: resilient high-tech supply chains from Rotterdam to Mumbai and European R&D centres in Pune, Bengaluru and Gurugram. He also called the week a 'hat-trick of mega deals'."
+      ],
+      "authors": [
+        "@vonderleyen"
+      ],
+      "source": "x",
+      "source_label": "@vonderleyen",
+      "source_url": "https://x.com/vonderleyen/status/2133217410287104204",
+      "discuss_url": "https://x.com/PiyushGoyal/status/2133244198220644362",
+      "interests": [
+        "india",
+        "policy"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "siberian-dna-ice-age-france",
+      "kicker": "SCIENCE",
+      "headline": "A woman buried in France 23,000 years ago carried Siberian DNA",
+      "why_read": "Ancient DNA keeps showing that Ice Age people were far more connected than the maps of isolated refugia suggest.",
+      "body": [
+        "At the last glacial maximum, 25,000-20,000 years ago, hunter-gatherers retreated into two southern refugia: Franco-Iberian and Balko-Italian, whose populations can be told apart by DNA.",
+        "A woman buried in France 23,000 years ago carried Siberian ancestry, which the authors writing in The Conversation say reveals long-distance contacts during the Ice Age."
+      ],
+      "authors": [
+        "The Conversation"
+      ],
+      "source": "web",
+      "source_label": "theconversation.com",
+      "source_url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+      "discuss_url": "https://news.ycombinator.com/item?id=50929378",
+      "interests": [
+        "science"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "nic-fire-old-new-thing",
+      "kicker": "SYSTEMS × LAUGHTER",
+      "headline": "Raymond Chen's favorite kind of bug: the one that made network cards catch fire, literally",
+      "why_read": "Ten laptops, ten PCMCIA cards and a fix you can only test by burning hardware: debugging war stories don't get better.",
+      "body": [
+        "In the late 1990s, a developer asked an admin for ten of one specific laptop and ten of one specific PCMCIA network card, urgently. On that combination, changing the card's settings while it was sending or receiving packets burned out a non-socketed chip on the motherboard, with smoke, leaving the machine dead.",
+        "He needed spares just to be able to test the fix. Raymond Chen tells the rest on The Old New Thing."
+      ],
+      "authors": [
+        "Raymond Chen"
+      ],
+      "source": "web",
+      "source_label": "devblogs.microsoft.com",
+      "source_url": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
+      "discuss_url": "https://news.ycombinator.com/item?id=50932698",
+      "interests": [
+        "systems",
         "life"
       ],
       "lead": false,

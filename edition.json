@@ -1,8 +1,591 @@
 {
-  "date": "2026-12-18",
-  "weekday": "Friday",
+  "date": "2026-12-19",
+  "weekday": "Saturday",
   "title": "The Daily Diff",
   "stories": [
+    {
+      "id": "google-gemini-helium",
+      "kicker": "AI × FRONTIER",
+      "headline": "Google introduces Gemini Helium, a fast, low-cost model using over 40% fewer output tokens",
+      "why_read": "Google's new high-volume workhorse cuts live coding costs by up to 30% while delivering top-tier speed across API, AI Studio, and Search.",
+      "body": [
+        "Google DeepMind unveiled Gemini Helium, a new model engineered for speed, cost efficiency, and complex everyday workloads. Writing on the Google blog, Chief AI Architect Koray Kavukcuoglu said Helium reaches top-tier intelligence while generating over 40% fewer output tokens than Gemini Hydrogen, trimming live coding costs by up to 30%.",
+        "Available immediately in the Gemini API, Google AI Studio, the Gemini app, and Google Search, Helium targets multi-step agentic workflows—from organizing messy meeting notes to writing secure production code—where token verbosity and latency have become the primary bottlenecks."
+      ],
+      "authors": [
+        "Koray Kavukcuoglu"
+      ],
+      "source": "google",
+      "source_label": "Google DeepMind",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "discuss_url": "https://news.ycombinator.com/item?id=50953587",
+      "interests": [
+        "ai"
+      ],
+      "lead": true,
+      "featured": false
+    },
+    {
+      "id": "meta-muse-glimmer-1-5",
+      "kicker": "AI × OPEN WEIGHTS",
+      "headline": "Meta releases Muse Glimmer 1.5, an Apache 2.0 30B local multimodal agent model",
+      "why_read": "A dense 30B open-weight model built for always-on desktop agents beats Qwen4-35B-A3B on agentic benchmarks and runs on a single consumer GPU or Mac.",
+      "body": [
+        "Meta launched Muse Glimmer 1.5, a 30-billion-parameter dense multimodal language model released under the permissive Apache 2.0 license. Designed to run locally on a single consumer GPU or compatible Mac, it reads screens and documents, calls tools reliably, and maintains persistent state and self-managed memory across hours-long sessions.",
+        "On Meta's published agent benchmarks, Muse Glimmer 1.5 (xhigh) posts 1,547 Elo on AA-Briefcase v1.1, 65.0 on AutomationBench-AA, and 39.7 on Agents' Last Exam v1.1—surpassing Qwen4-35B-A3B (1,485 Elo and 57.9) and Qwen 3.8-27B while remaining small enough to quantize and deploy on local hardware."
+      ],
+      "authors": [
+        "Meta AI"
+      ],
+      "source": "meta",
+      "source_label": "Meta AI",
+      "source_url": "https://dev.meta.ai/models/muse-glimmer",
+      "discuss_url": "https://news.ycombinator.com/item?id=50957517",
+      "interests": [
+        "ai",
+        "open-source"
+      ],
+      "lead": true,
+      "featured": false
+    },
+    {
+      "id": "anthropic-safeguards-ai-research",
+      "kicker": "AI × SAFETY",
+      "headline": "Anthropic will block LLM pretraining research starting with its next Opus model",
+      "why_read": "A rare hard line on recursive self-improvement: Anthropic is deliberately capping how much future public Claude releases help build stronger LLMs.",
+      "body": [
+        "Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish announced expanded safeguards on using Claude for AI research. Starting with the next Opus release, Anthropic will block work on LLM pretraining, and since Claude Fable 5.2 it has also adjusted training to slow how quickly public models improve at LLM R&D—aiming not to advance substantially beyond Claude Opus 5.5 in that domain.",
+        "Non-LLM machine learning such as financial models, recommenders, and fraud prevention is not targeted, though Anthropic acknowledges the filters may produce false positives. Blocks will be surfaced transparently, and users can fall back to earlier Claude models when hit."
+      ],
+      "authors": [
+        "Sam McCandlish"
+      ],
+      "source": "anthropic",
+      "source_label": "Anthropic",
+      "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "discuss_url": "https://news.ycombinator.com/item?id=50960304",
+      "interests": [
+        "ai"
+      ],
+      "lead": false,
+      "featured": true
+    },
+    {
+      "id": "openai-gpt-live-1-2-video",
+      "kicker": "AI × VOICE",
+      "headline": "OpenAI launches GPT-Live-1.2 with native full-duplex video and screen sharing",
+      "why_read": "ChatGPT's new default voice model listens, speaks, and sees simultaneously—and also powers voice inside Codex.",
+      "body": [
+        "OpenAI rolled out GPT-Live-1.2, its newest real-time voice model with native full-duplex video and phone screen sharing on iOS and Android. Users can point a camera at a project or share a screen while talking through step-by-step guidance without pausing for turn-taking.",
+        "GPT-Live-1.2 becomes the default voice model for Plus, Pro, Business, and Enterprise subscribers and powers voice in Codex, while a lighter tier, GPT-Live-1.2 Quip, becomes the default for Free and Go users."
+      ],
+      "authors": [
+        "OpenAI"
+      ],
+      "source": "openai",
+      "source_label": "OpenAI",
+      "source_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "discuss_url": "https://news.ycombinator.com/item?id=50953208",
+      "interests": [
+        "ai"
+      ],
+      "lead": false,
+      "featured": true
+    },
+    {
+      "id": "anthropic-rattle-verified-parser-bugs",
+      "kicker": "SYSTEMS × VERIFICATION",
+      "headline": "Anthropic previews Rattle, a formally verified Rust-like language—and a researcher finds three parser spec bugs in 24 hours",
+      "why_read": "Formal proofs guarantee a parser matches its grammar spec, not that the spec matches what humans meant to write.",
+      "body": [
+        "Anthropic released Rattle as a research preview alongside AnTT, the proof assistant backing its contracts and formally verified parser. Within a day of the GitHub drop, Modestas Valauskas documented three syntax bugs—including a match arm where placing an attribute before a char literal gets rejected even though replacing the char with an integer passes.",
+        "Valauskas's post is a crisp reminder of formal verification's classic boundary: Rattle's parser is genuinely proved to agree with its executable grammar specification, which means the bugs live inside the specification itself rather than the proof checker."
+      ],
+      "authors": [
+        "Modestas Valauskas",
+        "Anthropic"
+      ],
+      "source": "modulovalue",
+      "source_label": "modulovalue",
+      "source_url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "discuss_url": "https://news.ycombinator.com/item?id=50958822",
+      "interests": [
+        "systems",
+        "ai"
+      ],
+      "lead": false,
+      "featured": true
+    },
+    {
+      "id": "spacex-letter-senators-broadband",
+      "kicker": "SPACE × POLICY",
+      "headline": "SpaceX fires back with a 3-page letter to 13 Democratic senators over the Commerce broadband deal",
+      "why_read": "SpaceX goes on the record to defend its Commerce Department agreement after senators challenged the $738M broadband subsidy trade-off.",
+      "body": [
+        "Following criticism from 13 Democratic senators over a Commerce Department arrangement involving $738 million in rural broadband subsidies, SpaceX published a three-page letter pushing back directly on the lawmakers' claims.",
+        "Shared widely on X by Sawyer Merritt, the rebuttal underscores how aggressively SpaceX is now defending Starlink's federal broadband footing as orbital connectivity moves from niche backup to primary rural infrastructure."
+      ],
+      "authors": [
+        "Sawyer Merritt"
+      ],
+      "source": "x",
+      "source_label": "X · @SawyerMerritt",
+      "source_url": "https://x.com/indrayam/status/2134161370459332984",
+      "discuss_url": "https://x.com/indrayam/status/2134161370459332984",
+      "interests": [
+        "space"
+      ],
+      "lead": false,
+      "featured": true
+    },
+    {
+      "id": "chonk-cpp-mistral-5-nano-3090",
+      "kicker": "AI × INFERENCE",
+      "headline": "Show HN: chonk.cpp hits 107.9 tok/s on a single RTX 3090 running 95B Mistral 5 Nano",
+      "why_read": "Smart MoE expert caching in VRAM plus overlapped PCIe transfers turns a five-year-old 24GB card into a frontier-speed local inference rig.",
+      "body": [
+        "Developer V3sr released chonk.cpp, a set of CUDA extensions for llama.cpp designed specifically for sparse Mixture-of-Experts models. By caching hot MoE experts in VRAM and overlapping PCIe transfers with active inference compute, the fork achieves 107.9 tokens per second on a single RTX 3090 running Mistral 5 Nano (95B total parameters).",
+        "Arriving just one day after Mistral's torrent drop of the NemoChonks family, the project demonstrates how quickly systems hackers are turning sparse open weights into genuinely fast single-GPU local inference."
+      ],
+      "authors": [
+        "V3sr"
+      ],
+      "source": "github",
+      "source_label": "GitHub · V3sr/chonk.cpp",
+      "source_url": "https://github.com/V3sr/chonk.cpp",
+      "discuss_url": "https://news.ycombinator.com/item?id=50956530",
+      "interests": [
+        "ai",
+        "open-source"
+      ],
+      "lead": false,
+      "featured": true
+    },
+    {
+      "id": "tesla-used-prices-ai4-giga-texas-model-yl",
+      "kicker": "TESLA",
+      "headline": "Elon Musk says used Tesla prices are rising and AI4 Model S/X could appreciate—as Giga Texas delivers 500 Model Y L a day",
+      "why_read": "Autonomy hardware scarcity meets Austin delivery volume as TSLA closes the week at $393.33, up 12.65%.",
+      "body": [
+        "Elon Musk noted on X that used Tesla prices are climbing fast, predicting that discontinued Model S and Model X vehicles equipped with AI4 hardware could become collectible as FSD matures. Meanwhile, an Austin buyer picking up a Model Y L at Gigafactory Texas reported technicians saying the plant is delivering 500 cars a day.",
+        "The twin signals capped a strong week for Tesla on the tape, with TSLA finishing at $393.33 (+12.65%) and Joe Rogan praising Cybercab and FSD going mainstream on a new podcast episode."
+      ],
+      "authors": [
+        "Elon Musk",
+        "Nick Gray"
+      ],
+      "source": "x",
+      "source_label": "X · @elonmusk",
+      "source_url": "https://x.com/indrayam/status/2134042890628194720",
+      "discuss_url": "https://x.com/indrayam/status/2134068774185611615",
+      "interests": [
+        "tesla"
+      ],
+      "lead": false,
+      "featured": true
+    },
+    {
+      "id": "spacex-louisiana-vermilion-parish-spaceport",
+      "kicker": "SPACE",
+      "headline": "SpaceX's proposed Louisiana spaceport would bring Vermilion Parish $25M a year",
+      "why_read": "Turning land that previously generated $83,000 annually into a $25M/year economic engine shows why Gulf Coast parishes are courting Starship.",
+      "body": [
+        "A breakdown circulating on X highlighted the fiscal scale of SpaceX's proposed Louisiana spaceport in Vermilion Parish: the site would generate roughly $25 million per year for the parish on land that previously brought in just $83,000 annually.",
+        "Alongside Starbase in South Texas and Pad 39A in Florida, a Louisiana coastal footprint would add another Gulf corridor for SpaceX's expanding launch and recovery operations."
+      ],
+      "authors": [
+        "DogeDesigner"
+      ],
+      "source": "x",
+      "source_label": "X · @cb_doge",
+      "source_url": "https://x.com/indrayam/status/2134039065884348733",
+      "discuss_url": "https://x.com/indrayam/status/2134039065884348733",
+      "interests": [
+        "space"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "farzadrender-cpp-apple-silicon-m5-ultra",
+      "kicker": "SYSTEMS × GRAPHICS",
+      "headline": "FarzadRender: custom C++ rendering engine for Apple Silicon finishes a video in 19 minutes on an M5 Ultra",
+      "why_read": "Purpose-built native C++ cuts a 45-to-200-hour Blender job down to 19 minutes on Mac hardware.",
+      "body": [
+        "Creator Farzad shared video results from FarzadRender, a custom C++ rendering engine written specifically for Apple Silicon Macs. A production video that would have taken between 45 and 200 hours in Blender completed in just 19 minutes on an M5 Ultra.",
+        "The open repository underscores how much headroom remains on unified-memory Apple Silicon when creators bypass general-purpose pipelines in favor of bespoke native code."
+      ],
+      "authors": [
+        "Farzad"
+      ],
+      "source": "x",
+      "source_label": "X · @farzyness",
+      "source_url": "https://x.com/farzyness/status/2134132456219357462",
+      "discuss_url": "https://x.com/farzyness/status/2134132456219357462",
+      "interests": [
+        "systems"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "starship-carbon-fiber-to-stainless-steel",
+      "kicker": "SPACE × MATERIALS",
+      "headline": "Why Starship switched from carbon fiber to stainless steel—a materials breakdown goes viral",
+      "why_read": "A sharp engineering recap of the cryogenics, weldability, and thermal math behind SpaceX's most famous pivot.",
+      "body": [
+        "Ed Leon Klinger's tongue-in-cheek thread cataloging the materials-science and manufacturing reasoning in Elon Musk's clip on Starship's switch from carbon fiber to stainless steel drew wide attention on X.",
+        "Walking through cryogenic strength, high-temperature reentry margins, tooling cost, and rapid iteration speed, the breakdown captures why 30X-series stainless steel unlocked Starbase's factory cadence."
+      ],
+      "authors": [
+        "Ed Leon Klinger"
+      ],
+      "source": "x",
+      "source_label": "X · @edleonklinger",
+      "source_url": "https://x.com/edleonklinger/status/2134019160866693322",
+      "discuss_url": "https://x.com/edleonklinger/status/2134019160866693322",
+      "interests": [
+        "space",
+        "science"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "tesla-battery-preconditioning-app",
+      "kicker": "TESLA",
+      "headline": "Tesla adds manual start/stop battery preconditioning from the car or mobile app",
+      "why_read": "A long-requested quality-of-life upgrade lets drivers warm their pack for fast charging without spoofing a Supercharger destination.",
+      "body": [
+        "Tesla Charging announced that owners can now manually start and stop battery preconditioning for fast charging directly from the vehicle touchscreen or the Tesla mobile app.",
+        "Previously, drivers relying on third-party DC fast chargers or heading out in cold weather had to route to a nearby Supercharger in navigation just to trigger pack heating."
+      ],
+      "authors": [
+        "Tesla Charging"
+      ],
+      "source": "x",
+      "source_label": "X · @TeslaCharging",
+      "source_url": "https://x.com/indrayam/status/2134036817435357539",
+      "discuss_url": "https://x.com/indrayam/status/2134036817435357539",
+      "interests": [
+        "tesla"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "tesla-dodge-shiji-bridge-zhuhai",
+      "kicker": "TESLA × SAFETY",
+      "headline": "Tesla narrowly dodges an out-of-control oncoming vehicle on Shiji Bridge in Zhuhai",
+      "why_read": "Viral dashcam footage from China shows a split-second evasive maneuver avoiding a head-on bridge collision.",
+      "body": [
+        "Dashcam video from Shiji Bridge in Zhuhai, China captured a Tesla narrowly swerving clear of an oncoming vehicle that lost control and crossed into its path.",
+        "The clip quickly went viral on Chinese social media and X, adding another dramatic real-world save to the growing library of high-speed avoidance footage."
+      ],
+      "authors": [
+        "Tesla Aaron L"
+      ],
+      "source": "x",
+      "source_label": "X · @TeslaAaronL",
+      "source_url": "https://x.com/TeslaAaronL/status/2134146710758621622",
+      "discuss_url": "https://x.com/TeslaAaronL/status/2134146710758621622",
+      "interests": [
+        "tesla"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "redis-github-breach-signing-key",
+      "kicker": "SECURITY",
+      "headline": "Redis confirms GitHub breach: hijacked engineer accounts reached the packages.redis.io signing key",
+      "why_read": "Stolen developer credentials—not a code bug—let attackers push secret-dumping CI workflows straight into Redis's package-signing infrastructure.",
+      "body": [
+        "Redis confirmed that two engineers' GitHub accounts were hijacked using stolen credentials and used to push malicious CI workflows that exfiltrated secrets, reaching the signing key for packages.redis.io.",
+        "KnoxCall's timeline details how the attackers leveraged trusted CI runners to harvest signing material, making this another stark reminder for infrastructure teams to audit maintainer MFA, workflow approvals, and signing-key isolation."
+      ],
+      "authors": [
+        "KnoxCall"
+      ],
+      "source": "knoxcall",
+      "source_label": "KnoxCall Blog",
+      "source_url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "discuss_url": "https://news.ycombinator.com/item?id=50957204",
+      "interests": [
+        "systems"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "cockroachdb-closed-source-protection",
+      "kicker": "SYSTEMS × DATABASES",
+      "headline": "CockroachDB moves new versions to private source code development",
+      "why_read": "Cockroach Labs closes its source code 'in the age of AI,' completing a seven-year march from open source to BSL to private repo.",
+      "body": [
+        "Cockroach Labs co-founder Peter Mattis announced that future versions of CockroachDB will move to private source-code development, citing the need to protect its intellectual property in the age of AI.",
+        "Having shifted from open source to the Business Source License in 2019 and the CockroachDB Software License in 2024, the move sparked heated debate on Hacker News over whether AI coding agents have permanently altered the economics of source-available infrastructure."
+      ],
+      "authors": [
+        "Peter Mattis"
+      ],
+      "source": "cockroachlabs",
+      "source_label": "Cockroach Labs",
+      "source_url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "discuss_url": "https://news.ycombinator.com/item?id=50957123",
+      "interests": [
+        "systems"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "google-litert-gemma-4-desktop",
+      "kicker": "AI × ON-DEVICE",
+      "headline": "Google's new LiteRT accelerators speed up Gemma 4 on Windows, macOS, and Linux desktops",
+      "why_read": "Cross-platform hardware acceleration makes running Google's open Gemma 4 models locally on laptops significantly faster out of the box.",
+      "body": [
+        "Google AI Edge engineers Marissa Ikonomidis and Jingjiang Li introduced new desktop hardware accelerators for LiteRT, Google's cross-platform on-device inference runtime, bringing faster local execution for Gemma 4 across Windows, macOS, and Linux.",
+        "The update lowers friction for developers shipping local-first AI features that need consistent latency across consumer laptops without requiring cloud API round-trips."
+      ],
+      "authors": [
+        "Marissa Ikonomidis",
+        "Jingjiang Li"
+      ],
+      "source": "google",
+      "source_label": "Google Developers",
+      "source_url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "discuss_url": "https://news.ycombinator.com/item?id=50952346",
+      "interests": [
+        "ai",
+        "open-source"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "gitlab-post-quantum-ssh-ml-dsa",
+      "kicker": "SECURITY × SYSTEMS",
+      "headline": "GitLab.com now supports post-quantum SSH keys using ML-DSA",
+      "why_read": "Paired with OpenSSH 10.6+, every layer of Git-over-SSH authentication and transport on GitLab can now resist future quantum attacks.",
+      "body": [
+        "GitLab Engineering Fellow Stan Hu announced live support for post-quantum ML-DSA SSH keys on GitLab.com. Combined with OpenSSH 10.6 or later, developers can protect both key exchange and user authentication for Git pushes and pulls against future quantum threats.",
+        "The rollout brings post-quantum cryptography out of standards drafts and into daily developer workflows with minimal configuration overhead."
+      ],
+      "authors": [
+        "Stan Hu"
+      ],
+      "source": "gitlab",
+      "source_label": "GitLab Blog",
+      "source_url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "discuss_url": "https://news.ycombinator.com/item?id=50961089",
+      "interests": [
+        "systems"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "next-token-prediction-076ms-cpu",
+      "kicker": "AI × RESEARCH",
+      "headline": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "why_read": "A hybrid of two fast memory structures and a tiny neural net shows how far sub-millisecond language modeling can go without a GPU.",
+      "body": [
+        "In a new paper (arXiv:2612.28930), Utrecht University researcher Antal van den Bosch asks how accurate a next-token predictor can be under a strict budget of one millisecond per token on a single CPU core.",
+        "By combining two memory-based lookup structures with a very small neural network, the architecture reaches 0.76 ms per token on ordinary CPU hardware—an intriguing counterpoint to billion-parameter GPU-only scaling."
+      ],
+      "authors": [
+        "Antal van den Bosch"
+      ],
+      "source": "arxiv",
+      "source_label": "arXiv",
+      "source_url": "https://arxiv.org/abs/2612.28930",
+      "discuss_url": "https://news.ycombinator.com/item?id=50958326",
+      "interests": [
+        "ai",
+        "science"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "cyberpunk-2077-linux-m5-max-70fps",
+      "kicker": "SYSTEMS × HARDWARE",
+      "headline": "Cyberpunk 2077 hits 70.65 fps on native Linux on an M5 Max MacBook Pro",
+      "why_read": "Open-source Apple Silicon Linux graphics drivers now run AAA titles at 96.6% of native macOS Metal speed.",
+      "body": [
+        "Benchmarks published by Aurora Silicon show Cyberpunk 2077 v2.51 running at 70.65 fps on native Linux (Borealis) on a 16-inch M5 Max MacBook Pro with 40 GPU cores and 128 GB unified memory at 2560×1600 High—just 2.48 fps behind macOS Metal's 73.13 fps.",
+        "At 1920×1200 Low, native Linux reaches 138.49 fps (85.2% of macOS), marking a milestone for Linux GPU driver maturity on modern Apple Silicon."
+      ],
+      "authors": [
+        "Aurora Silicon"
+      ],
+      "source": "weirdware",
+      "source_label": "Aurora Silicon",
+      "source_url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "discuss_url": "https://news.ycombinator.com/item?id=50960211",
+      "interests": [
+        "systems"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "trigger-dev-deterministic-firecracker",
+      "kicker": "SYSTEMS × INFRA",
+      "headline": "Trigger.dev removes 43 sources of nondeterminism to replay Firecracker microVMs byte-for-byte",
+      "why_read": "Deterministic KVM replay turns once-in-a-thousand-runs microVM heisenbugs into reproducible local recordings.",
+      "body": [
+        "Trigger.dev senior backend engineer Wes Mason detailed how his team hunted down and eliminated 43 distinct sources of host-to-guest nondeterminism—including clocks, entropy, and scheduling jitter—so a single seed replays a Firecracker microVM byte-for-byte on hardware KVM.",
+        "For teams running untrusted or agentic workloads inside microVMs, deterministic replay bridges the gap between lightweight virtualization and production-grade debugging."
+      ],
+      "authors": [
+        "Wes Mason"
+      ],
+      "source": "trigger",
+      "source_label": "Trigger.dev",
+      "source_url": "https://trigger.dev/blog/deterministic-firecracker-vms",
+      "discuss_url": "https://news.ycombinator.com/item?id=50924597",
+      "interests": [
+        "systems"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "libjpeg-turbo-future-ai-bug-reports",
+      "kicker": "OPEN SOURCE × AI",
+      "headline": "The future of libjpeg-turbo is uncertain as AI drives a 10x surge in bug reports",
+      "why_read": "Even when LLM-found bugs are real, a tenfold jump in triage load is breaking the volunteer maintainer model of foundational C libraries.",
+      "body": [
+        "The maintainer of libjpeg-turbo posted a candid warning on GitHub Discussions that the project's future is 'very uncertain' after AI tools increased the pace of incoming bug reports by at least 10x.",
+        "Noting that false-positive rates have dropped as LLMs improve, the maintainer stressed that the sheer volume of valid-looking edge-case reports still overwhelms a small team maintaining critical internet plumbing."
+      ],
+      "authors": [
+        "libjpeg-turbo Admin"
+      ],
+      "source": "github",
+      "source_label": "GitHub · libjpeg-turbo",
+      "source_url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+      "discuss_url": "https://news.ycombinator.com/item?id=50951802",
+      "interests": [
+        "systems",
+        "open-source"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "annas-archive-torrent-swarm-triage",
+      "kicker": "SYSTEMS × ARCHIVE",
+      "headline": "Anna's Archive Torrent Swarm Triage maps 25,386 torrents as 341 TB go dead",
+      "why_read": "A live health dashboard turns distributed preservation into an actionable rescue queue, topping Hacker News with 1,200+ points.",
+      "body": [
+        "ATor, a live swarm-health dashboard for Anna's Archive, tracks 25,386 torrents totaling 1,392.4 TB of books and papers—revealing 6,577 dead torrents (341 TB), 5,535 critical (260.5 TB), and 10,517 endangered (520.9 TB) versus only 2,757 healthy.",
+        "Volunteers can filter by available disk space, copy magnet links for endangered packs, and seed the rarest slices first, illustrating the real fragility of decentralized archives without coordinated triage."
+      ],
+      "authors": [
+        "Project Elyx"
+      ],
+      "source": "github",
+      "source_label": "ATor · Project Elyx",
+      "source_url": "https://project-elyx.github.io/ATor/",
+      "discuss_url": "https://news.ycombinator.com/item?id=50955002",
+      "interests": [
+        "systems",
+        "open-source"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "opendingo-reject-all-tracking-study",
+      "kicker": "PRIVACY × WEB",
+      "headline": "OpenDingo audit: clicking 'Reject all' fails to stop tracking on 42% of EU websites",
+      "why_read": "A 40,215-site crawl shows that even when cookie consent banners work as advertised, trackers keep firing on 2 in 5 sites.",
+      "body": [
+        "In a November–December 2026 scan of 40,215 EU websites, OpenDingo found cookie banners on 13,235 sites and confirmed a working 'Reject all' click on 9,260 of them—yet 42% of those sites continued tracking users anyway.",
+        "The audit reinforces what privacy engineers have long suspected: consent banners mostly shift legal liability onto clicks while leaving third-party scripts largely unchecked."
+      ],
+      "authors": [
+        "OpenDingo"
+      ],
+      "source": "opendingo",
+      "source_label": "OpenDingo",
+      "source_url": "https://opendingo.com/research/2026-11-popular-websites",
+      "discuss_url": "https://news.ycombinator.com/item?id=50961743",
+      "interests": [
+        "systems"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "gta-vi-playable-30fps-linux-portwatch",
+      "kicker": "SYSTEMS × GAMING",
+      "headline": "Leaked GTA VI Xbox Series build reaches 30 FPS playable milestone on Linux",
+      "why_read": "Less than a month after the executable leaked, reverse-engineering and recompilation projects have it booting and running at 30 FPS on Linux.",
+      "body": [
+        "PortWatch VI—a tracker scoring every serious attempt to recompile, emulate, or port the leaked GTA VI Xbox Series executable to PC—flagged a major milestone as Linux builds reached 30 FPS playability just 25 days after the binary surfaced.",
+        "The rapid progress showcases how mature modern static-recompilation toolchains and shader-translation layers have become in the open-source emulation community."
+      ],
+      "authors": [
+        "PortWatch VI"
+      ],
+      "source": "portwatch",
+      "source_label": "PortWatch VI",
+      "source_url": "https://portwatch-vi.xyz/",
+      "discuss_url": "https://news.ycombinator.com/item?id=50957790",
+      "interests": [
+        "systems"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "microverdi-europe-electric-micro-suv",
+      "kicker": "EV × HARDWARE",
+      "headline": "The Microverdi is Europe's 118-inch modular electric micro-SUV answer to the Slate Truck",
+      "why_read": "From the makers of the retro Microlino comes a tiny, affordable modular electric utility vehicle built for tight European streets.",
+      "body": [
+        "Micro—the Swiss company behind the bubble-car Microlino—revealed the Microverdi, a 118-inch-long modular electric micro-SUV designed around simple, low-cost urban utility in the spirit of the Slate Truck.",
+        "As legacy automakers struggle to hit sub-$25,000 EV price points, stripped-down modular micro-EVs are quietly carving out a practical category of their own."
+      ],
+      "authors": [
+        "Iulian Dnistran"
+      ],
+      "source": "insideevs",
+      "source_label": "InsideEVs",
+      "source_url": "https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/",
+      "discuss_url": "https://news.ycombinator.com/item?id=50924182",
+      "interests": [
+        "ev"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "kath-korevec-embroidery-new-ascii",
+      "kicker": "CRAFT × WEB",
+      "headline": "Kath Korevec: 'Embroidery design is the new ASCII'—ships major update to kathy.pm",
+      "why_read": "A joyful personal-web refresh blends stitched textile motifs with modern front-end craft.",
+      "body": [
+        "Product leader and builder Kath Korevec shipped a major redesign of her personal site kathy.pm, declaring 'embroidery design is the new ASCII' and sharing a video walkthrough of the stitched visual language on X.",
+        "In an era of uniform AI-generated landing pages, tactile, quirky personal sites stand out immediately—reminding builders that the small web is still fun."
+      ],
+      "authors": [
+        "Kath Korevec"
+      ],
+      "source": "x",
+      "source_label": "X · @simpsoka",
+      "source_url": "https://x.com/simpsoka/status/2133992311839445136",
+      "discuss_url": "https://x.com/simpsoka/status/2133992311839445136",
+      "interests": [
+        "culture"
+      ],
+      "lead": false,
+      "featured": false
+    },
     {
       "id": "mistral-5-nano-flash-nemochonks",
       "kicker": "AI × OPEN WEIGHTS",
@@ -23,7 +606,7 @@
         "ai",
         "open-source"
       ],
-      "lead": true,
+      "lead": false,
       "featured": false
     },
     {
@@ -45,7 +628,7 @@
       "interests": [
         "space"
       ],
-      "lead": true,
+      "lead": false,
       "featured": false
     },
     {
@@ -66,579 +649,6 @@
       "discuss_url": "https://x.com/i/trending/2133752871405682904",
       "interests": [
         "ai"
-      ],
-      "lead": false,
-      "featured": true
-    },
-    {
-      "id": "anthropic-claude-conjectures-biology",
-      "kicker": "AI × SCIENCE",
-      "headline": "Anthropic opens Claude Conjectures—an AI-generated biology catalog backed by $100M in lab grants",
-      "why_read": "Instead of waiting for labs to prompt one question at a time, Anthropic let agent teams mine public genomics at scale and is paying wet labs to test the hits.",
-      "body": [
-        "Over two months, Anthropic's molecular biology group paired teams of Claude agents with public genomics datasets to generate tens of thousands of candidate discoveries, distilling several hundred into an open catalog called Claude Conjectures. Early highlights include potential four-letter genetic codes, overlooked shark olfactory genes, and natural gene-editing candidates.",
-        "To bridge computation and the bench, Anthropic is committing up to $100 million in grants—$120,000 in cash plus $100,000 in Claude credits per academic or nonprofit project—with a requirement that experimental results be published openly within six months."
-      ],
-      "authors": [
-        "Anthropic"
-      ],
-      "source": "anthropic",
-      "source_label": "Anthropic",
-      "source_url": "https://www.anthropic.com/conjectures",
-      "discuss_url": "https://news.ycombinator.com/item?id=50938868",
-      "interests": [
-        "ai",
-        "science"
-      ],
-      "lead": false,
-      "featured": true
-    },
-    {
-      "id": "opencode-v260-goodbye-electron-rune",
-      "kicker": "AI × DEV TOOLS",
-      "headline": "OpenCode v2.6.0 ditches Electron for a native Rust desktop and web app on Rune",
-      "why_read": "Your favorite coding agent shouldn't eat a gigabyte of RAM just to render a chat pane—OpenCode rewrote the whole shell from scratch.",
-      "body": [
-        "OpenCode shipped v2.6.0 with a ground-up rewrite off Electron onto Rust and Rune across macOS, Windows, and Linux. The release drops Chromium at launch, trims installer sizes by up to 40%, and runs as low as 40 MB CPU / 90 MB GPU in Windows Task Manager with automatic migration from v2.5.1.",
-        "Alongside the native shell, v2.6.0 introduces zero-build plain-JavaScript GUI plugins (`plugin.toml` + live reload) and an Automations Workbench, showing that developer tools are finally pushing back on Electron bloat even in fast-moving AI coding workflows."
-      ],
-      "authors": [
-        "OpenCode"
-      ],
-      "source": "opencode",
-      "source_label": "OpenCode",
-      "source_url": "https://opencode.ai/changelog/v2.6.0",
-      "discuss_url": "https://news.ycombinator.com/item?id=50936753",
-      "interests": [
-        "ai",
-        "dev-tools"
-      ],
-      "lead": false,
-      "featured": true
-    },
-    {
-      "id": "tesla-megafactory-30000th-megapack",
-      "kicker": "TESLA × ENERGY",
-      "headline": "Tesla's California Megafactory builds its 30,000th Megapack 2 XL—over 117 GWh in four years",
-      "why_read": "Grid-scale storage is quietly becoming Tesla's steadiest compounding engine, and Lathrop just crossed a massive manufacturing milestone.",
-      "body": [
-        "Tesla's Megapack team announced that Megafactory California produced its 30,000th Megapack 2 XL unit last week, bringing cumulative output from the plant to more than 117 gigawatt-hours of stationary energy storage in four years.",
-        "As hyperscalers and utilities scramble for firming capacity to absorb AI data-center loads and intermittent renewables, utility-scale batteries at multi-gigawatt run rates have turned into one of the highest-margin pieces of the energy transition."
-      ],
-      "authors": [
-        "Tesla Megapack"
-      ],
-      "source": "x",
-      "source_label": "X · @Tesla_Megapack",
-      "source_url": "https://x.com/indrayam/status/2133793014648803733",
-      "discuss_url": "https://x.com/elonmusk/status/2133699885652447513",
-      "interests": [
-        "tesla",
-        "energy"
-      ],
-      "lead": false,
-      "featured": true
-    },
-    {
-      "id": "deepmind-formal-verification-signal-machine-code",
-      "kicker": "AI × SECURITY",
-      "headline": "Google DeepMind formally verifies Signal's security at the machine-code level",
-      "why_read": "Proving cryptographic properties all the way down to compiled machine code—not just source—closes the compiler trust gap on real-world messaging software.",
-      "body": [
-        "Researchers at Google DeepMind (Swarat Chaudhuri, Pushmeet Kohli, and colleagues) published arXiv:2612.26424 demonstrating machine-code-level formal verification of Signal's security properties. Historically, mathematical proofs of software correctness have struggled to scale beyond toy models or high-level specifications.",
-        "By pushing verification down to the actual binary instructions executed on the CPU, the work shows how AI-assisted proof engineering can bring airtight mathematical guarantees to production cryptographic code that millions rely on every day."
-      ],
-      "authors": [
-        "Swarat Chaudhuri",
-        "Pushmeet Kohli"
-      ],
-      "source": "arxiv",
-      "source_label": "arXiv · Google DeepMind",
-      "source_url": "https://arxiv.org/abs/2612.26424",
-      "discuss_url": "https://news.ycombinator.com/item?id=50946331",
-      "interests": [
-        "ai",
-        "security",
-        "systems"
-      ],
-      "lead": false,
-      "featured": true
-    },
-    {
-      "id": "wells-fargo-uber-90m-rides-tesla-robotaxi",
-      "kicker": "TESLA × AUTONOMY",
-      "headline": "Wells Fargo projects Uber could lose 90 million rides to Tesla Robotaxi in 2028 alone",
-      "why_read": "Wall Street is starting to model Cybercab's unit-cost advantage directly against rideshare incumbents and lidar-heavy fleets.",
-      "body": [
-        "A new Wells Fargo note estimates that Tesla's Robotaxi network could siphon 90 million rides from Uber in 2028 alone. The analysts' core cost thesis is blunt: they estimate the sensor suite alone on a Waymo vehicle costs roughly twice as much as an entire Cybercab.",
-        "Even with execution and regulatory hurdles still ahead, the math explains why rideshare multiples are increasingly sensitive to every new Robotaxi geofence and FSD release—if vision-only autonomy clears the safety bar, fleet capex tilts sharply toward Tesla."
-      ],
-      "authors": [
-        "Sawyer Merritt"
-      ],
-      "source": "x",
-      "source_label": "X · @SawyerMerritt",
-      "source_url": "https://x.com/SawyerMerritt/status/2133794070363308458",
-      "discuss_url": "https://x.com/elonmusk/status/2133805106453770650",
-      "interests": [
-        "tesla",
-        "autonomy"
-      ],
-      "lead": false,
-      "featured": true
-    },
-    {
-      "id": "qwen4-35b-a3b-consumer-gpu-speeds",
-      "kicker": "AI × OPEN WEIGHTS",
-      "headline": "Alibaba's Qwen4-35B-A3B hits 338 tok/s on an RTX 5090 and 105 tok/s on a $300 RTX 3060",
-      "why_read": "A 35B multimodal MoE that activates only 3B parameters per token makes 1M-context local inference shockingly fast on everyday GPUs.",
-      "body": [
-        "Alibaba's open-weight Qwen4-35B-A3B packs 35 billion total parameters while activating just 3 billion per token, supporting text, images, video, and a 1-million-token context window. Community benchmarks on llama.cpp show 338 tokens per second on an RTX 5090 for coding prompts—and up to 1,474 tok/s on short tasks with qwen4_fast.",
-        "Even more striking for homelab builders: expert streaming and DFlash2 speculative decoding push the model to 105 tok/s on a $300 RTX 3060, eroding the assumption that capable multimodal agents require data-center iron."
-      ],
-      "authors": [
-        "X News"
-      ],
-      "source": "x",
-      "source_label": "X News",
-      "source_url": "https://x.com/i/trending/2133823465883127957",
-      "discuss_url": "https://x.com/i/trending/2133823465883127957",
-      "interests": [
-        "ai",
-        "open-source"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "tesla-fsd-v15-1-3-christmas-rollout",
-      "kicker": "TESLA × AUTONOMY",
-      "headline": "Tesla rolls out FSD V15.1.3 with 90 mph Mad Max speed and Reality View winter wonderland",
-      "why_read": "The holiday build pairs a tangible highway-speed bump for Supervised FSD with a playful real-time snow shader over live road geometry.",
-      "body": [
-        "Tesla began pushing FSD (Supervised) V15.1.3 to customer vehicles overnight. Alongside raising the top operating speed in Mad Max mode from 85 mph to 90 mph, the Christmas update upgrades Santa Mode inside Reality View—blanketing live surroundings in snow, adding red-and-green turn arrows, and perching Optimus on the back of a rocket-thruster sleigh to signal lane changes.",
-        "Under the holiday skin, the smooth real-time stylization of live occupancy scenes is a fun showcase of how much spare vision-rendering headroom Tesla's in-car visualization stack now has."
-      ],
-      "authors": [
-        "Sawyer Merritt"
-      ],
-      "source": "x",
-      "source_label": "X · @SawyerMerritt",
-      "source_url": "https://x.com/SawyerMerritt/status/2133794716106002525",
-      "discuss_url": "https://x.com/SawyerMerritt/status/2133730153268461937",
-      "interests": [
-        "tesla",
-        "autonomy"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "nomodem-esp32-s3-software-lte",
-      "kicker": "SYSTEMS × HARDWARE",
-      "headline": "NoModem runs software-defined LTE on a $5 ESP32-S3 with no modem chip and no SIM card",
-      "why_read": "Turning a commodity Wi-Fi microcontroller's radio into a working LTE phone with real TCP/UDP sockets is peak embedded-systems wizardry.",
-      "body": [
-        "Developer Jonathan Muller released NoModem, an open-source project that repurposes the built-in Wi-Fi radio of a $5 ESP32-S3 into a software-defined LTE handset. It pairs a SoftSIM with real IP, UDP, and TCP sockets plus a receive-only cell scanner—all without a dedicated cellular baseband chip or physical SIM.",
-        "While clearly an experimental RF hack rather than a carrier-certified replacement, it's a vivid reminder of how far software-defined radio techniques can stretch dirt-cheap silicon."
-      ],
-      "authors": [
-        "Jonathan Muller"
-      ],
-      "source": "github",
-      "source_label": "GitHub",
-      "source_url": "https://github.com/jonathanmuller/NoModem",
-      "discuss_url": "https://news.ycombinator.com/item?id=50947421",
-      "interests": [
-        "systems",
-        "hardware"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "1password-autofill-menu-height-leak",
-      "kicker": "SECURITY",
-      "headline": "1Password's autofill menu leaked names, emails, and partial card digits to any visited web page",
-      "why_read": "Even when the browser hides an extension's popup contents, measuring the menu's height as it filters was enough to exfiltrate vault metadata.",
-      "body": [
-        "Terra Security researcher Oren Yomtov disclosed '1Leak,' a side-channel vulnerability in 1Password's browser extension that allowed any website visited while a vault was unlocked to silently extract the user's name, email addresses, and the first and last four digits of saved payment cards using hidden input fields.",
-        "Although the browser kept the autofill popup's text inaccessible, pages could observe the menu's height as 1Password filtered suggestions. 1Password patched card-digit leaks in v8.12.48.25 and names in v8.12.50.20, but Terra Security notes email addresses still leak under default settings unless 'Show emails and usernames in autofill suggestions' is switched off."
-      ],
-      "authors": [
-        "Oren Yomtov"
-      ],
-      "source": "terra-security",
-      "source_label": "Terra Security",
-      "source_url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "discuss_url": "https://news.ycombinator.com/item?id=50939439",
-      "interests": [
-        "security"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "addy-osmani-ai-native-sdlc",
-      "kicker": "AI × DEV TOOLS",
-      "headline": "Addy Osmani on the AI-native SDLC: Claude Code merged PRs more than doubled while reverts dropped by over half",
-      "why_read": "Real engineering metrics from a production codebase cut through the hype about whether agent-written code actually ships cleaner.",
-      "body": [
-        "In a widely shared breakdown on moving engineering teams toward an AI-native software development lifecycle, Addy Osmani highlighted internal velocity and quality data from the Claude Code repository itself: between June and September, merged pull requests more than doubled while the share of commits that had to be reverted fell by more than 50%.",
-        "The takeaway for architects isn't just 'generate more code'—it's pairing agentic implementation with tighter automated verification, review loops, and smaller reversible diffs so throughput rises without drowning maintainers in regressions."
-      ],
-      "authors": [
-        "Addy Osmani"
-      ],
-      "source": "x",
-      "source_label": "X · @addyosmani",
-      "source_url": "https://x.com/addyosmani/status/2133626124265816114",
-      "discuss_url": "https://x.com/addyosmani/status/2133626124265816114",
-      "interests": [
-        "ai",
-        "dev-tools"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "claude-desktop-voice-dictation-async",
-      "kicker": "AI × DEV TOOLS",
-      "headline": "Claude desktop adds system-wide voice dictation in 60 languages and mid-run chat in Claude Code",
-      "why_read": "Hold a shortcut to dictate cleaned-up text into any app, and nudge Claude Code while it's still mid-task instead of waiting for a turn to finish.",
-      "body": [
-        "Anthropic rolled out 'quick write' in beta for the Claude desktop app across macOS, Windows, and Linux, letting users on Free through Ultra plans hold a global shortcut, speak into any application, and receive cleaned-up text in 60 languages.",
-        "On the coding side, `@ClaudeDevs` also shipped non-blocking replies in Claude Code on desktop—so you can ask how a long run is going or queue an extra requirement while it keeps working—paired with a new guide on managing long-horizon agent sessions."
-      ],
-      "authors": [
-        "Anthropic"
-      ],
-      "source": "x",
-      "source_label": "X News",
-      "source_url": "https://x.com/i/trending/2133632304295841796",
-      "discuss_url": "https://x.com/indrayam/status/2133775229055094868",
-      "interests": [
-        "ai",
-        "dev-tools"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "arm-anthropic-model-hardware-standard",
-      "kicker": "AI × ROBOTICS",
-      "headline": "Arm and Anthropic expand the Model Hardware Standard so AI agents can safely drive lab gear and robots",
-      "why_read": "Think MCP for physical hardware: a single permissioned interface with device-enforced safety limits, backed by AWS, Infineon, NXP, and Universal Robots.",
-      "body": [
-        "Arm and Anthropic expanded the Model Hardware Standard, building on earlier work with HHMI Janelia to let AI agents discover, connect to, and operate physical instruments and factory robots from multiple vendors through one standardized protocol.",
-        "Arm contributed networking and security layers where owners set permissions and devices enforce hard safety boundaries locally. Early adopters and testers include AWS, Infineon, NXP, Universal Robots, and Oracle—laying down plumbing for 'physical AI' that doesn't rely on brittle custom glue code."
-      ],
-      "authors": [
-        "Arm",
-        "Anthropic"
-      ],
-      "source": "x",
-      "source_label": "X News",
-      "source_url": "https://x.com/i/trending/2133251609689829656",
-      "discuss_url": "https://x.com/i/trending/2133251609689829656",
-      "interests": [
-        "ai",
-        "robotics"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "vertical-15m-ai-hardware-engineers",
-      "kicker": "AI × HARDWARE",
-      "headline": "Vertical emerges from stealth with $15M to build autonomous AI agents for hardware engineering",
-      "why_read": "Founded by a Cambridge physicist and alumni from Aston Martin F1 and DeepMind, Vertical plugs directly into CAD and simulation stacks for aerospace and nuclear teams.",
-      "body": [
-        "Vertical emerged from stealth with a $15 million seed round backed by Founders Fund and Creandum to automate the full hardware design-simulate-analyze-iterate loop. Led by CEO Peter Dolan alongside co-founders from Formula 1 and Google DeepMind, its cloud agents plug into engineers' existing simulation software rather than forcing a rip-and-replace.",
-        "Early customers across aerospace, defense, space, and nuclear energy are already running Vertical on tasks like drone optimization and reactor safety checks—another sign that agentic loops are spilling out of software repos into physical engineering."
-      ],
-      "authors": [
-        "X News"
-      ],
-      "source": "x",
-      "source_label": "X News",
-      "source_url": "https://x.com/i/trending/2133584521362632884",
-      "discuss_url": "https://x.com/i/trending/2133584521362632884",
-      "interests": [
-        "ai",
-        "hardware"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "ark-invest-spacex-46t-orbital-ai",
-      "kicker": "SPACE × AI",
-      "headline": "ARK Invest models an extreme upside case: $46 trillion in SpaceX gross profit by 2036 from orbital AI compute",
-      "why_read": "Even if you discount ARK's sky-high assumptions heavily, the model captures why Wall Street is suddenly valuing SpaceX as an AI-infrastructure play, not just a launch company.",
-      "body": [
-        "In an eye-popping bull scenario, ARK Invest projected SpaceX could reach $46 trillion in annual gross profit by 2036 by capturing 90% of a $60 trillion AI compute market using space-based data centers cheaper to power and cool than terrestrial facilities. The model assumes a $35 billion gigawatt orbital deployment could rent for $125 billion a year.",
-        "Reactions split sharply between excitement over orbital compute economics and skepticism given SpaceX's ~$32 billion trailing revenue from launches and Starlink. Meanwhile, SpaceX ($SPCX) shares climbed near $152, testing the $150 mark from its June 2026 debut."
-      ],
-      "authors": [
-        "ARK Invest"
-      ],
-      "source": "x",
-      "source_label": "X News",
-      "source_url": "https://x.com/i/trending/2133627093418180897",
-      "discuss_url": "https://x.com/i/trending/2133658698639618174",
-      "interests": [
-        "space",
-        "ai"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "senators-challenge-spacex-738m-broadband-deal",
-      "kicker": "SPACE × POLICY",
-      "headline": "13 Democratic senators challenge Commerce Department deal where SpaceX forgoes $738M in broadband subsidies",
-      "why_read": "Rural broadband policy is colliding with Starlink's scale—and a deal that saves taxpayers $738 million is still drawing partisan fire.",
-      "body": [
-        "Thirteen Democratic senators sent a letter to the U.S. Commerce Department criticizing a federal broadband agreement with SpaceX in which the company agreed to forgo $738 million in federal subsidies while providing free Starlink service under the revised terms.",
-        "The clash underscores how contentious low-Earth-orbit satellite broadband has become inside federal infrastructure programs, pitting fiber-first subsidy rules against Starlink's already-deployed coverage."
-      ],
-      "authors": [
-        "Sawyer Merritt"
-      ],
-      "source": "x",
-      "source_label": "X · @SawyerMerritt",
-      "source_url": "https://x.com/SawyerMerritt/status/2133719890888708596",
-      "discuss_url": "https://x.com/SawyerMerritt/status/2133719890888708596",
-      "interests": [
-        "space",
-        "policy"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "vimag-labs-magnet-free-motor-india",
-      "kicker": "ENERGY × INDIA",
-      "headline": "India's VImag Labs builds a rare-earth-free Virtual Magnet Synchronous Motor with a 100% indigenous BOM",
-      "why_read": "Breaking China's chokehold on rare-earth permanent magnets is one of the quiet bottlenecks of EVs and industrial electrification.",
-      "body": [
-        "With China controlling the overwhelming majority of global rare-earth magnet supply chains, Indian deep-tech startup VImag Labs has developed a magnet-free Virtual Magnet Synchronous Motor built with a 100% indigenous bill of materials.",
-        "By eliminating permanent rare-earth magnets while targeting synchronous-motor efficiency, designs like VImag's offer India's EV, two-wheeler, and industrial-motor makers a path around geopolitical supply-chain risk."
-      ],
-      "authors": [
-        "Caleb Friesen"
-      ],
-      "source": "x",
-      "source_label": "X · @caleb_friesen",
-      "source_url": "https://x.com/caleb_friesen/status/2133535213498302971",
-      "discuss_url": "https://x.com/caleb_friesen/status/2133535213498302971",
-      "interests": [
-        "energy",
-        "india"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "magnolia-free-post-quantum-ca-europe",
-      "kicker": "SECURITY × SYSTEMS",
-      "headline": "Geomys introduces Magnolia, a free post-quantum Certificate Authority operated in Europe",
-      "why_read": "Merkle Tree Certificates over standard ACME mean post-quantum TLS won't bloat every handshake—and you can already test Magnolia in Chrome Canary.",
-      "body": [
-        "Cryptography firm Geomys announced Magnolia, a free, public post-quantum Certificate Authority operated from Europe that will issue Merkle Tree Certificates (MTCs) globally over ACME with no separate sign-up required.",
-        "Because traditional post-quantum signatures are much larger than RSA or ECDSA, Merkle Tree Certificates keep TLS handshakes lean. Magnolia already offers experimental endpoints for ACME client and TLS stack developers, with Chrome Canary support live today."
-      ],
-      "authors": [
-        "Geomys"
-      ],
-      "source": "magnolia",
-      "source_label": "Magnolia CA",
-      "source_url": "https://blog.magnolia-ca.eu/hello/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50942178",
-      "interests": [
-        "security",
-        "systems"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "hamel-lies-damned-lies-ai-benchmarks",
-      "kicker": "AI",
-      "headline": "Hamel Husain and Antaripa Saha: 'Lies, Damned Lies, and AI Benchmarks'",
-      "why_read": "A crisp teardown of why composite leaderboards mislead buyers—and why your own domain evals are the only score that counts.",
-      "body": [
-        "Eval practitioners Hamel Husain and Antaripa Saha published a sharp investigation into public AI benchmarks, dissecting how composite indices like multi-benchmark aggregates blend arbitrary weightings and contaminated or saturated tasks into a single seductive number.",
-        "Their practical prescription for teams spending real money on models: stop picking winners off somebody else's leaderboard chart and build lightweight, task-specific evaluations grounded in your actual production traces."
-      ],
-      "authors": [
-        "Hamel Husain",
-        "Antaripa Saha"
-      ],
-      "source": "hamel-blog",
-      "source_label": "Hamel's Blog",
-      "source_url": "https://hamel.dev/blog/posts/benchmarks/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50948647",
-      "interests": [
-        "ai"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "relic-y2k-point-in-time-model",
-      "kicker": "AI × SCIENCE",
-      "headline": "General Reasoning releases Relic-Y2K, a 20B model whose knowledge cutoff is December 31, 1999",
-      "why_read": "A 'time-machine' LLM that has never seen the 21st century lets researchers test forecasting and scientific discovery without data-leakage cheating.",
-      "body": [
-        "General Reasoning released Relic-Y2K-20B-Chat, a point-in-time language model trained strictly on pre-2000 data so the entire 21st century is an unseen future. The idea solves a stubborn evaluation problem: how do you test whether an AI can make a ten-year forecast or propose a breakthrough scientific theory without waiting a decade—and without accidentally leaking the answer from training data?",
-        "By rewinding the model's world to New Year's Eve 1999, everything discovered since becomes a clean, verifiable out-of-sample benchmark."
-      ],
-      "authors": [
-        "General Reasoning"
-      ],
-      "source": "general-reasoning",
-      "source_label": "General Reasoning",
-      "source_url": "https://www.gr.inc/releases/relic",
-      "discuss_url": "https://news.ycombinator.com/item?id=50946994",
-      "interests": [
-        "ai",
-        "science"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "pangram-false-positive-bounty-claimed",
-      "kicker": "AI",
-      "headline": "Pangram's $2,500 AI-detector false-positive bounty is claimed on pre-2021 human prose",
-      "why_read": "Putting real money on the table to break your own AI detector is the rare kind of public red-teaming that actually improves accuracy.",
-      "body": [
-        "AI-detection company Pangram announced that its $2,500 false-positive bounty—launched November 30 for the first person to submit a verifiable human-written text of at least 750 words published no later than 2021 that Pangram scored 75% or higher as AI—has been claimed.",
-        "Founder Max Spero framed the payout as a win for rigorous testing: every verified false positive on pre-LLM human writing exposes blind spots that synthetic benchmarks miss."
-      ],
-      "authors": [
-        "Max Spero"
-      ],
-      "source": "pangram",
-      "source_label": "Pangram",
-      "source_url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-      "discuss_url": "https://news.ycombinator.com/item?id=50944080",
-      "interests": [
-        "ai"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "grok-bot-code-mode-credit-limits",
-      "kicker": "AI × DEV TOOLS",
-      "headline": "Grok Bot adds code mode cutting token use 30% as power users bump into weekly credit limits",
-      "why_read": "A meta-moment for autonomous personal agents: routines are useful enough that people are burning through shared weekly quotas.",
-      "body": [
-        "As more users spin up specialized Grok Bot agents with shared cloud computers, scheduled routines, and 150+ connectors, heavy automation workloads are colliding with shared weekly credit limits on Premium plans ($30/month and up).",
-        "A December 15 update introduced code mode to speed up routines and cut token usage by roughly 30%, while the community swaps self-tuning prompt patterns to stretch weekly allowances further."
-      ],
-      "authors": [
-        "X News"
-      ],
-      "source": "x",
-      "source_label": "X News",
-      "source_url": "https://x.com/i/trending/2133752870537470130",
-      "discuss_url": "https://x.com/elonmusk/status/2133784622580527429",
-      "interests": [
-        "ai",
-        "dev-tools"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "gcc-clang-rust-quadratic-string-sort",
-      "kicker": "SYSTEMS",
-      "headline": "GCC, Clang, and Rust string sorting hits quadratic slowdown on adversarial inputs",
-      "why_read": "Even modern standard-library sorts with O(n log n) comparison bounds can degrade to O(n²) character comparisons on carefully crafted strings.",
-      "body": [
-        "A compact repository (`tczajka/slow-sort`) making the rounds on Hacker News demonstrates pathological string inputs that trigger quadratic runtime across GCC's libstdc++, Clang's libc++, and Rust's standard sort implementations.",
-        "Because comparison-based sorts count comparisons rather than string-comparison length, inputs sharing long prefixes can force worst-case character-by-character scanning—a useful reminder for systems engineers sorting untrusted user keys."
-      ],
-      "authors": [
-        "tczajka"
-      ],
-      "source": "github",
-      "source_label": "GitHub",
-      "source_url": "https://github.com/tczajka/slow-sort",
-      "discuss_url": "https://news.ycombinator.com/item?id=50946046",
-      "interests": [
-        "systems"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "spiegel-kerr-wipe-550m-medical-debt",
-      "kicker": "KINDNESS × LIFE",
-      "headline": "Evan Spiegel and Miranda Kerr wipe out $550 million in medical debt",
-      "why_read": "Your daily dose of kindness: buying distressed medical debt for pennies on the dollar turns philanthropy into half a billion dollars of immediate relief.",
-      "body": [
-        "Snapchat co-founder Evan Spiegel and his wife Miranda Kerr wiped out $550 million in medical debt for families, drawing widespread praise online—including from former Rep. Dean Phillips—as an example of high-leverage charitable giving.",
-        "Paired with separate news this week of Mark Cuban's Cost Plus Drugs integrating cash pricing for 2,500 medications directly into Google Gemini, healthcare cost relief is having a rare good week."
-      ],
-      "authors": [
-        "Dean Phillips"
-      ],
-      "source": "x",
-      "source_label": "X · @deanbphillips",
-      "source_url": "https://x.com/indrayam/status/2133749639962935758",
-      "discuss_url": "https://x.com/indrayam/status/2133758864134709452",
-      "interests": [
-        "life"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "senate-98-1-veto-override-epstein-act",
-      "kicker": "POLICY",
-      "headline": "Senate votes 98–1 to override presidential veto of the Epstein Files Transparency Act II",
-      "why_read": "A 98–1 override is a modern legislative unicorn—setting a record for the most yes votes and largest margin on a Senate veto override.",
-      "body": [
-        "In a rare display of near-unanimous bipartisan action, the U.S. Senate voted 98–1 to override the President's veto of the Epstein Files Transparency Act II, with Sen. Tommy Tuberville casting the lone no vote.",
-        "As journalist Yashar Ali noted, the tally sets a record for both the most yes votes and the widest margin on a Senate veto override—moving through both chambers in a fraction of Congress's usual timetable."
-      ],
-      "authors": [
-        "Yashar Ali"
-      ],
-      "source": "x",
-      "source_label": "X · @yashar",
-      "source_url": "https://x.com/yashar/status/2133643242902286625",
-      "discuss_url": "https://x.com/yashar/status/2133643242902286625",
-      "interests": [
-        "policy"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "keycloak-cve-2026-127227-auth-bypass",
-      "kicker": "SECURITY × SYSTEMS",
-      "headline": "Critical Keycloak vulnerability (CVE-2026-127227) exposes authentication bypass and account takeover",
-      "why_read": "If your enterprise identity stack runs Keycloak, this is a drop-everything patch check before the weekend.",
-      "body": [
-        "A high-profile NVD disclosure (CVE-2026-127227) flagged an authentication bypass and account-takeover vulnerability in Keycloak, the widely deployed open-source identity and access management server.",
-        "Because Keycloak sits at the front door of SSO, OIDC, and SAML estates across enterprise and cloud-native deployments, platform teams should audit versions and apply vendor mitigations immediately."
-      ],
-      "authors": [
-        "NVD"
-      ],
-      "source": "nvd",
-      "source_label": "NIST NVD",
-      "source_url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "discuss_url": "https://news.ycombinator.com/item?id=50942394",
-      "interests": [
-        "security",
-        "systems"
       ],
       "lead": false,
       "featured": false
@@ -662,29 +672,6 @@
       "interests": [
         "ai",
         "math"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "spacex-broadcom-ai-chip",
-      "kicker": "SPACE × CHIPS",
-      "headline": "Reuters: SpaceX is building an in-house AI chip with Broadcom, and Elon responds",
-      "why_read": "After OpenAI's Jalapeño, another giant compute buyer looks to design its own silicon, and this one also sells the compute.",
-      "body": [
-        "Sawyer Merritt shared Elon Musk's reply to a Reuters report that SpaceX is developing an in-house AI chip with Broadcom. Broadcom is the same partner behind OpenAI's Jalapeño, which topped yesterday's edition.",
-        "The economics explain the interest. In a post Anand bookmarked, James Cat estimates 1 GW of SpaceX compute costs about $35B to build and, rented at an average of $15B per GW-year over five years, would earn about $32.5B in profit at a 43% margin. A custom chip is the obvious lever on the build-cost side of that model."
-      ],
-      "authors": [
-        "@SawyerMerritt"
-      ],
-      "source": "x",
-      "source_label": "@SawyerMerritt",
-      "source_url": "https://x.com/SawyerMerritt/status/2133395082774815166",
-      "discuss_url": "https://x.com/TSLAFanMtl/status/2132981533161996382",
-      "interests": [
-        "space",
-        "chips"
       ],
       "lead": false,
       "featured": false

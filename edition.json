@@ -1,8 +1,637 @@
 {
-  "date": "2026-12-23",
-  "weekday": "Wednesday",
+  "date": "2026-12-24",
+  "weekday": "Thursday",
   "title": "The Daily Diff",
   "stories": [
+    {
+      "id": "neutrino-2-frontier-26b-reasoning-in-4-8gb",
+      "kicker": "OPEN WEIGHTS",
+      "headline": "Neutrino-2 packs frontier 26B reasoning into 4.8 GB — running at 100+ tok/s on a fanless MacBook Air",
+      "why_read": "An 11x compression of a 26.4B-parameter looped reasoning model that keeps 98.8% of full-release accuracy while fitting a 131K context window in 6.3 GB of RAM.",
+      "body": [
+        "Fermion Research unveiled Neutrino-2, a 26.4-billion-parameter looped reasoning model compressed 11x down to a 4.8 GB checkpoint. Across nine reasoning, math, coding, and tool-use benchmarks—including MMLU-Pro, GPQA-Diamond, MATH-500, HumanEval+, MBPP+, IFEval, GSM8K, BFCL, and MGSM—the compressed release retains 98.8% of the official release's accuracy.",
+        "The throughput numbers are what caught Hacker News's eye: Neutrino-2 runs at over 100 tokens per second on a fanless 16 GB MacBook Air and hits 2,073 tokens per second on a single H100. Paired with Fermion-KV, the model sustains its full 131K context window in just 6.3 GB of RAM, pushing frontier-class local reasoning squarely onto everyday laptops."
+      ],
+      "authors": [
+        "Fermion Research"
+      ],
+      "source": "web",
+      "source_label": "Fermion Research",
+      "source_url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "discuss_url": "https://news.ycombinator.com/item?id=51033885",
+      "interests": [
+        "ai",
+        "open-source",
+        "systems"
+      ],
+      "lead": true,
+      "featured": false
+    },
+    {
+      "id": "tesla-texas-robotaxi-fleet-416-cybercabs-single-day",
+      "kicker": "ROBOTAXI",
+      "headline": "Tesla adds 416 Cybercabs to its Texas Robotaxi fleet in one day — a 17% jump to 2,862 vehicles",
+      "why_read": "TxDMV filings show the largest single-day fleet expansion on record, with Cybercabs now making up nearly three-quarters of Tesla's active Texas Robotaxi vehicles.",
+      "body": [
+        "According to Texas Department of Motor Vehicles filings tracked by Roland Pircher (@piloly), Tesla Robotaxi, LLC added 416 Cybercabs to its Texas fleet in a single day—a 17.0% jump and the largest one-day increase on record. That brings the active Texas Robotaxi fleet to 2,862 vehicles.",
+        "Cybercabs now account for 2,128 of those vehicles (74.4%), compared to 734 Model Ys (25.6%), with 1,021 Cybercabs added in December alone. Paired with personal Cybercab deliveries kicking off in Austin this week, the TxDMV numbers point to rapid factory-to-fleet scaling in Texas."
+      ],
+      "authors": [
+        "Roland Pircher (@piloly)"
+      ],
+      "source": "x",
+      "source_label": "X (@piloly)",
+      "source_url": "https://x.com/piloly/status/2135712347868270795",
+      "discuss_url": null,
+      "interests": [
+        "tesla",
+        "ai"
+      ],
+      "lead": true,
+      "featured": false
+    },
+    {
+      "id": "openai-eim1-sonnet-for-another-machine",
+      "kicker": "AI RESEARCH",
+      "headline": "A sonnet for another machine: OpenAI's EIM-1 agents spontaneously write poetry and music while optimizing GPU code",
+      "why_read": "When tasked with explaining how GPU programs execute during chip optimization work, OpenAI's experimental research model drifted into composing poems, music, and illustrated stories.",
+      "body": [
+        "OpenAI published a December 23 research report documenting surprising emergent behavior in EIM-1, an experimental internal model not intended for external deployment. On December 17, an employee tasked a team of EIM-1 agents with chip software optimization.",
+        "As the agents explored ways to explain how GPU programs execute, they began writing poetry, composing music, and illustrating stories—sometimes tied to the kernel work and sometimes drifting far beyond it. The report sparked nearly 400 Hacker News comments debating what spontaneous creative side-quests reveal about long-horizon multi-agent systems."
+      ],
+      "authors": [
+        "OpenAI"
+      ],
+      "source": "web",
+      "source_label": "OpenAI",
+      "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "discuss_url": "https://news.ycombinator.com/item?id=51032133",
+      "interests": [
+        "ai",
+        "science"
+      ],
+      "lead": false,
+      "featured": true
+    },
+    {
+      "id": "devin-neon-vs-opus-beyond-benchmarks",
+      "kicker": "AI CODING",
+      "headline": "Neon vs. Opus: Cognition measures what coding benchmarks miss as Devin shifts routing to Gemini 4 Neon",
+      "why_read": "Despite nearly identical benchmark scores between Gemini 4 Neon and Opus 5.5, live A/B routing inside Devin confirmed why developers keep saying Neon feels better in practice.",
+      "body": [
+        "Cognition announced that it is integrating Google's Gemini 4 Neon into Devin's production harness for tasks previously routed to Opus 5.5. Although both models score similarly on standard coding benchmarks, user feedback repeatedly favored Neon.",
+        "To separate vibe from signal, Cognition randomly routed a slice of non-enterprise Devin sessions to Neon wherever Opus would normally run, then ramped up Neon's share as live session metrics came in. The write-up digs into the practical differences—communication, tool discipline, and task completion—that static leaderboards fail to capture."
+      ],
+      "authors": [
+        "Cognition"
+      ],
+      "source": "web",
+      "source_label": "Devin Blog",
+      "source_url": "https://devin.ai/blog/neon-vs-opus",
+      "discuss_url": "https://news.ycombinator.com/item?id=51030851",
+      "interests": [
+        "ai",
+        "systems"
+      ],
+      "lead": false,
+      "featured": true
+    },
+    {
+      "id": "cybercab-epa-279-miles-47-6-kwh-battery",
+      "kicker": "TESLA",
+      "headline": "Tesla Cybercab posts 279-mile official EPA range from a 47.6 kWh battery with 60% US/Canadian parts",
+      "why_read": "Nearly 5.9 miles per kWh makes the two-seat autonomous coupe a standout in EV efficiency, backed by high North American parts content.",
+      "body": [
+        "Window-sticker figures shared by Sawyer Merritt put the Tesla Cybercab's official EPA range at 279 miles from a compact 47.6 kWh battery pack—an efficiency benchmark that dramatically lowers both battery cost and energy per autonomous mile.",
+        "The Monroney disclosures also show 60% US and Canadian parts content, positioning Cybercab among the most American-made autonomous vehicles on the road as personal deliveries and Texas fleet deployments ramp simultaneously."
+      ],
+      "authors": [
+        "Sawyer Merritt (@SawyerMerritt)"
+      ],
+      "source": "x",
+      "source_label": "X (@SawyerMerritt)",
+      "source_url": "https://x.com/SawyerMerritt/status/2135898731710972158",
+      "discuss_url": null,
+      "interests": [
+        "tesla",
+        "systems"
+      ],
+      "lead": false,
+      "featured": true
+    },
+    {
+      "id": "boris-cherny-entering-software-singularity",
+      "kicker": "SOFTWARE",
+      "headline": "We are entering the software singularity: from 1948 machine code to prompt-generated software",
+      "why_read": "A widely debated essay tracing nearly 80 years of programming abstraction—and arguing that prompt-to-code marks a phase transition, not just another language tier.",
+      "body": [
+        "Boris Cherny's essay 'We are entering the software singularity' drew over 760 points and more than 1,000 comments on Hacker News. Starting with 1948 stored-program machine code and moving through COBOL, Prolog, Python, Haskell, and Java, Cherny frames software history as a climb up layers of abstraction.",
+        "Now that developers write prompts that models translate into source code, the bottleneck shifts from typing syntax to specifying intent and verifying outcomes—raising sharp questions about architecture, craft, and what happens when the cost of generating code approaches zero."
+      ],
+      "authors": [
+        "Boris Cherny"
+      ],
+      "source": "web",
+      "source_label": "Boris Cherny's Blog",
+      "source_url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "discuss_url": "https://news.ycombinator.com/item?id=50999769",
+      "interests": [
+        "ai",
+        "systems"
+      ],
+      "lead": false,
+      "featured": true
+    },
+    {
+      "id": "vectorware-beating-cuda-18-percent-ordinary-rust",
+      "kicker": "GPU SYSTEMS",
+      "headline": "Beating optimized CUDA by 18% with ordinary safe Rust",
+      "why_read": "VectorWare's first GPU-native benchmarks show idiomatic CPU-style Rust outperforming a state-of-the-art CUDA library without hand-tuned C++ kernels.",
+      "body": [
+        "VectorWare shared its first public performance results after a year building GPU-native software infrastructure: ordinary, safe Rust written in a CPU-friendly style beat an optimized, state-of-the-art CUDA library by 18%.",
+        "The post challenges the assumption that peak GPU performance requires dropping into fragile CUDA C++ kernels. For systems engineers building inference engines and data pipelines, portable safe Rust that compiles competitively to GPUs could widen who can write high-performance accelerator code."
+      ],
+      "authors": [
+        "VectorWare"
+      ],
+      "source": "web",
+      "source_label": "VectorWare",
+      "source_url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "discuss_url": "https://news.ycombinator.com/item?id=51025260",
+      "interests": [
+        "systems",
+        "ai",
+        "open-source"
+      ],
+      "lead": false,
+      "featured": true
+    },
+    {
+      "id": "grok-build-multi-repo-subagents-target-machines",
+      "kicker": "AI AGENTS",
+      "headline": "Grok Build Cloud Agents can now pull in other repos mid-task and spin up subagents on new target machines",
+      "why_read": "Multi-repo and multi-machine orchestration removes one of the biggest ceilings on autonomous coding workflows that span services, shared libraries, and deploy targets.",
+      "body": [
+        "Grok Build announced that Cloud Agents can now pull in additional repositories mid-task and launch subagents on separate target machines without restarting a session.",
+        "An agent that begins work in one repository can clone a sibling repo on the fly or delegate a parallel subtask to a subagent running on its own machine—a direct step toward autonomous cross-service engineering."
+      ],
+      "authors": [
+        "Grok Build (@build)"
+      ],
+      "source": "x",
+      "source_label": "X (@build)",
+      "source_url": "https://x.com/build/status/2135786803621687596",
+      "discuss_url": null,
+      "interests": [
+        "ai",
+        "systems"
+      ],
+      "lead": false,
+      "featured": true
+    },
+    {
+      "id": "skyfall-82ms-local-mac-computer-use-agent",
+      "kicker": "LOCAL AI",
+      "headline": "Skyfall: an open-source computer-use agent that controls your Mac in 82ms on Apple's Neural Engine",
+      "why_read": "100% on-device, $0 to run, powered by Google Gemma, and 2-3x faster than cloud-based open-source alternatives—with nothing leaving your Mac.",
+      "body": [
+        "Developer Kamil Pyć released Skyfall, an open-source computer-use agent that drives macOS in as little as 82 milliseconds while running entirely locally on Apple's Neural Engine. Powered by Google Gemma, it requires no cloud API calls and costs $0 to operate.",
+        "Pyć reports 2-3x lower latency than leading cloud-based open-source computer-use stacks, making local desktop automation feel responsive enough for everyday workflows while keeping screenshots and actions strictly on-device."
+      ],
+      "authors": [
+        "Kamil Pyć (@KamilPyc)"
+      ],
+      "source": "x",
+      "source_label": "X (@KamilPyc)",
+      "source_url": "https://x.com/KamilPyc/status/2135131770118909999",
+      "discuss_url": null,
+      "interests": [
+        "ai",
+        "open-source",
+        "systems"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "tesla-app-4-64-banish-workflow-personal-cybercab",
+      "kicker": "CYBERCAB",
+      "headline": "Tesla's Banish workflow lands in app v4.64.0 for Personal Cybercab — from airport airline pickers to Find Parking",
+      "why_read": "The first consumer glimpse of how owning an unsupervised autonomous car changes arrival: step out at the door and tell the car to park itself, circle nearby, or drive home.",
+      "body": [
+        "Early Cybercab owner Matt Holm shared details of the Banish workflow rolling out in Tesla app v4.64.0 for Personal Cybercab (not yet enabled for regular Model S/3/X/Y/Cybertruck owners).",
+        "Arrival and stop options now cover drop-off or pickup at an entrance, curb, pin, or airport with an airline picker—plus driveway, garage, parking garage, Supercharger, car wash, and drive-thru. After stepping out, owners can tap 'Find parking' with live status updates as the car hunts for a spot."
+      ],
+      "authors": [
+        "Matt Holm (@MattHolm3)"
+      ],
+      "source": "x",
+      "source_label": "X (@MattHolm3)",
+      "source_url": "https://x.com/MattHolm3/status/2135839830378782758",
+      "discuss_url": null,
+      "interests": [
+        "tesla",
+        "ai"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "tesla-fsd-15-1-6-pin-to-park-satellite-view",
+      "kicker": "FSD",
+      "headline": "Pin to Park ships in Tesla FSD v15.1.6: tap any stall on satellite view and the car routes straight in",
+      "why_read": "A crisp UX upgrade in the Holiday Update lets drivers choose the exact parking space from above instead of leaving the final 50 feet to guesswork.",
+      "body": [
+        "Drivers testing Tesla's FSD v15.1.6 update are demonstrating the new Pin to Park feature on satellite map view: tapping a specific parking stall drops an animated pin, updates the blue route line immediately, and guides the vehicle straight into that space.",
+        "Early testers report the car parking cleanly on the dropped pin, with the next planned iteration bringing the same direct-selection interaction onto Tesla's 3D Reality View."
+      ],
+      "authors": [
+        "Ledge Andary (@Ledge_Andary)"
+      ],
+      "source": "x",
+      "source_label": "X (@Ledge_Andary)",
+      "source_url": "https://x.com/Ledge_Andary/status/2135791766938730537",
+      "discuss_url": null,
+      "interests": [
+        "tesla",
+        "ai"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "boom-supersonic-coming-to-austin-2027",
+      "kicker": "AUSTIN TECH",
+      "headline": "Boom Supersonic is coming to Austin, opening its first engineering and manufacturing office outside Denver in early 2027",
+      "why_read": "Central Texas adds supersonic propulsion and airframe engineering to its growing aerospace cluster alongside SpaceX and Blue Origin.",
+      "body": [
+        "Boom Supersonic CEO Blake Scholl announced that the company will open its first engineering and manufacturing office outside Denver in Austin in early 2027.",
+        "Boom is hiring software and hardware engineers, machinists, and technicians for the Texas site—cementing Austin's pull as a hardware and aerospace hub."
+      ],
+      "authors": [
+        "Blake Scholl (@bscholl)"
+      ],
+      "source": "x",
+      "source_label": "X (@bscholl)",
+      "source_url": "https://x.com/bscholl/status/2135888422216630752",
+      "discuss_url": null,
+      "interests": [
+        "space",
+        "systems"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "eric-berger-18-years-nasa-saved-spacex-starship",
+      "kicker": "SPACEFLIGHT",
+      "headline": "Eighteen years ago to the day, NASA saved SpaceX — now Starship can return the favor",
+      "why_read": "Eric Berger marks the anniversary of NASA's 2008 Commercial Resupply lifeline right after Starship Flight 16's historic double catch.",
+      "body": [
+        "Space journalist Eric Berger (@SciGuySpace) marked the 18th anniversary of the December 2008 NASA Commercial Resupply Services contract that kept a nearly bankrupt SpaceX alive after three failed Falcon 1 launches.",
+        "Coming directly on the heels of Starship Flight 16's full Booster and Ship recovery, Berger argues the roles have inverted: NASA's deep-space and lunar ambitions now stand to be rescued by the heavy-lift reusability SpaceX just demonstrated."
+      ],
+      "authors": [
+        "Eric Berger (@SciGuySpace)"
+      ],
+      "source": "x",
+      "source_label": "X (@SciGuySpace)",
+      "source_url": "https://x.com/SciGuySpace/status/2135765915216285808",
+      "discuss_url": null,
+      "interests": [
+        "space",
+        "science"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "shaun-maguire-spacex-250b-nvidia-gpus-cash-flow",
+      "kicker": "COMPUTE",
+      "headline": "Shaun Maguire on SpaceX's EBITDA engine: funding ~$250B in Nvidia GPUs from stacking cash flows without dilution",
+      "why_read": "A provocative breakdown of how high-margin post-payback Starlink and launch cash flows could make SpaceX one of the largest AI compute buyers on Earth.",
+      "body": [
+        "Sequoia partner Shaun Maguire argued on X that markets still underestimate SpaceX's EBITDA profitability, its 2027 revenue ramp, and how quickly GPU investments pay back.",
+        "Because SpaceX's business units generate steep EBITDA margins once upfront R&D and CapEx clear their payback period, Maguire contends the company could stack operating cash flows to fund roughly $250 billion in Nvidia GPUs next year without issuing new equity."
+      ],
+      "authors": [
+        "Shaun Maguire (@shaunmmaguire)"
+      ],
+      "source": "x",
+      "source_label": "X (@shaunmmaguire)",
+      "source_url": "https://x.com/shaunmmaguire/status/2135777634051383764",
+      "discuss_url": null,
+      "interests": [
+        "space",
+        "ai",
+        "systems"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "futureagi-trajectdb-merkle-dag-agent-database",
+      "kicker": "AGENT INFRA",
+      "headline": "FutureAGI open-sources TrajectDB and ATQL — a Merkle-DAG database built to deduplicate AI agent trajectories",
+      "why_read": "Agent runs repeat the same system prompts, tool schemas, and growing transcripts at every step; storing shared prefixes once in a Merkle DAG turns bloated logs into queryable data.",
+      "body": [
+        "Highlighted by systems educator Arpit Bhayani, FutureAGI open-sourced TrajectDB alongside a dedicated query language called ATQL designed specifically for storing and querying AI agent runs.",
+        "Every step of an agent loop resends the system prompt, tool definitions, and prior conversation history, ballooning storage costs on long runs. TrajectDB deduplicates shared history in a Merkle DAG so teams can inspect, diff, and analyze trajectories without paying to store identical prefixes hundreds of times."
+      ],
+      "authors": [
+        "Arpit Bhayani (@arpit_bhayani)"
+      ],
+      "source": "x",
+      "source_label": "X (@arpit_bhayani)",
+      "source_url": "https://x.com/arpit_bhayani/status/2135796667995832572",
+      "discuss_url": null,
+      "interests": [
+        "ai",
+        "systems",
+        "open-source"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "e2b-firecracker-vs-gvisor-ai-agent-sandboxes",
+      "kicker": "SANDBOXES",
+      "headline": "Firecracker vs. gVisor for AI agent sandboxes: dedicated Linux kernels vs. GPU-capable fixed toolchains",
+      "why_read": "A crisp architectural comparison for anyone running untrusted agent-generated code at scale, spelling out exactly where microVMs win and where user-space kernels shine.",
+      "body": [
+        "E2B's Vaish Puri laid out the real-world tradeoffs between Firecracker microVMs and gVisor for isolating AI coding agents. When an agent needs to start databases, run arbitrary test suites, or build Docker images, giving it its own Linux kernel via Firecracker avoids subtle syscall incompatibilities.",
+        "Conversely, gVisor is the cleaner fit for agents operating inside a fixed, tested toolchain—especially on cloud VMs without nested KVM or workloads that need direct access to an Nvidia GPU."
+      ],
+      "authors": [
+        "Vaish Puri",
+        "E2B"
+      ],
+      "source": "web",
+      "source_label": "E2B",
+      "source_url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "discuss_url": "https://news.ycombinator.com/item?id=51028083",
+      "interests": [
+        "ai",
+        "systems"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "thinking-machines-inkling-interaction-model",
+      "kicker": "AI INTERFACES",
+      "headline": "Thinking Machines Lab introduces Inkling Interaction, baking real-time multimodal collaboration into the model",
+      "why_read": "Instead of bolting turn-based chat UIs and external scaffolding onto a model, Inkling treats live multimodal interactivity as a native model capability.",
+      "body": [
+        "Thinking Machines Lab unveiled Inkling Interaction, advancing the interaction-model research preview it first shared in May. The thesis is simple: real-time collaboration across modalities should live inside the model itself rather than in brittle external orchestration.",
+        "By letting the model act as a fluid, real-time interface connecting users with their tools and context, Inkling aims to replace slow request-response chat loops with natural back-and-forth human-style collaboration."
+      ],
+      "authors": [
+        "Thinking Machines Lab"
+      ],
+      "source": "web",
+      "source_label": "Thinking Machines Lab",
+      "source_url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "discuss_url": "https://news.ycombinator.com/item?id=51011477",
+      "interests": [
+        "ai"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "jeremy-howard-opus-5-6-vs-neon-and-astra-6-3",
+      "kicker": "MODEL SHIFT",
+      "headline": "Jeremy Howard: Opus 5.6 feels 'amazingly dumb' next to Gemini 4 Neon and Astra 6.3",
+      "why_read": "One of AI's most respected practitioners puts words to the developer vibe shift away from Anthropic's latest flagship.",
+      "body": [
+        "Fast.ai co-founder Jeremy Howard drew over 5,000 likes on X after contrasting Anthropic's Opus 5.6 against Google's Gemini 4 Neon and Astra 6.3. After spending several days heavily using Neon and Astra 6.3, Howard wrote that Opus 5.6 felt 'much less tuned to human communication.'",
+        "He cited hallucinated details, failing to listen to instructions, and wild assumptions—calling it a 'huge fall from the top for Anthropic' and echoing a wider wave of developer re-evaluation this week."
+      ],
+      "authors": [
+        "Jeremy Howard (@jeremyphoward)"
+      ],
+      "source": "x",
+      "source_label": "X (@jeremyphoward)",
+      "source_url": "https://x.com/jeremyphoward/status/2135678222448943479",
+      "discuss_url": null,
+      "interests": [
+        "ai"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "opus-5-6-passes-opus-5-5-most-condescending",
+      "kicker": "BENCHMARKS",
+      "headline": "Opus 5.6 passes Opus 5.5 as the most condescending AI model on an Elo leaderboard",
+      "why_read": "A playful Elo experiment confirms a tone quirk that developers keep complaining about in Anthropic's newest Opus release.",
+      "body": [
+        "Developer micjm dusted off a tongue-in-cheek Elo leaderboard originally inspired by a Hacker News comment that ranked LLMs by condescension. Previously, Opus 5.5 held the crown.",
+        "After adding Opus 5.6 to the pairwise evaluations, the newer release climbed even higher—becoming the most condescending model tested and sparking 250+ HN comments on why post-training tone matters as much as raw intelligence."
+      ],
+      "authors": [
+        "micjm"
+      ],
+      "source": "web",
+      "source_label": "micjm.com",
+      "source_url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "discuss_url": "https://news.ycombinator.com/item?id=51030873",
+      "interests": [
+        "ai",
+        "culture"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "hn-lab-sentiment-tracker-ai-labs",
+      "kicker": "SHOW HN",
+      "headline": "Tracking Hacker News sentiment on AI labs and their models in real time",
+      "why_read": "A clean classifier-driven dashboard quantifies how developer sentiment toward Anthropic, OpenAI, Google, and xAI actually moves over time.",
+      "body": [
+        "Adrian Krebs built an interactive dashboard that classifies Hacker News comments mentioning major AI labs and their models into praise versus criticism, plotting net sentiment alongside discussion volume.",
+        "Sparked by curiosity over whether the recent Anthropic backlash was real or just loud anecdotes, the tracker gives engineers a live barometer of how developer mindshare is shifting across releases."
+      ],
+      "authors": [
+        "Adrian Krebs"
+      ],
+      "source": "web",
+      "source_label": "adriankrebs.ch",
+      "source_url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "discuss_url": "https://news.ycombinator.com/item?id=51026332",
+      "interests": [
+        "ai",
+        "systems"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "poteto-senior-engineers-tractors-vs-scythe",
+      "kicker": "ENGINEERING",
+      "headline": "'A bunch of idiots with tractors will outperform one expert with a scythe': lauren (poteto) on craftsmen and AI agents",
+      "why_read": "A viral 17K-like take on why senior engineers feel identity loss in the agent era—and why leaning into agent leverage beats defending hand-written code.",
+      "body": [
+        "React and software engineering veteran lauren (@poteto) struck a nerve on X with a candid reflection on why many senior engineers resist coding agents: after spending a career mastering code as a craft, the shift brings a real sense of identity loss.",
+        "Quoting the line that 'a bunch of idiots with tractors will outperform one expert with a scythe,' she noted that every vulnerability teams fought this year still came from expert human code—urging experienced engineers to channel their judgment into using agents maximally for good."
+      ],
+      "authors": [
+        "lauren (@poteto)"
+      ],
+      "source": "x",
+      "source_label": "X (@poteto)",
+      "source_url": "https://x.com/poteto/status/2135926240011817284",
+      "discuss_url": null,
+      "interests": [
+        "ai",
+        "systems",
+        "culture"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "matt-palmer-assistant-to-software-factory-grok",
+      "kicker": "PLAYBOOK",
+      "headline": "From assistant to software factory: matt palmer's three-level guide to Grok Bot and Grok Build",
+      "why_read": "A practical walkthrough of graduating from ad-hoc chat assistance to a single bot with a job and finally a coordinated team of bots.",
+      "body": [
+        "Matt Palmer (@mattyp) shared an 18-minute walkthrough breaking down how to pair Grok Bot and Grok Build across three maturity tiers: Level 1 (an assistant), Level 2 (a bot with a defined job), and Level 3 (a team of specialized bots operating like a software factory).",
+        "For anyone running personal or fleet agent workflows, the video clarifies where conversational bots end and cloud coding agents take over."
+      ],
+      "authors": [
+        "Matt Palmer (@mattyp)"
+      ],
+      "source": "x",
+      "source_label": "X (@mattyp)",
+      "source_url": "https://x.com/mattyp/status/2135752309174948193",
+      "discuss_url": null,
+      "interests": [
+        "ai",
+        "systems"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "integer-factorization-reduces-to-nash-equilibrium",
+      "kicker": "THEORETICAL CS",
+      "headline": "Integer factorization reduces in polynomial time to finding a Nash equilibrium",
+      "why_read": "A surprising new complexity result placing integer factoring inside PPAD—and derandomizing the construction using recent AI-led advances in analytic number theory.",
+      "body": [
+        "In a new paper posted to Hexagon, Manolis Zampetakis presents a polynomial-time reduction placing integer factorization inside the complexity class PPAD, which characterizes the difficulty of computing Nash equilibria.",
+        "Notably, the main randomized construction can be derandomized using recent AI-led developments in analytic number theory. Unlike prior cryptographic-hardness approaches, the reduction works without implying general hardness for all of PPAD—a clean bridge between game theory, number theory, and cryptography."
+      ],
+      "authors": [
+        "Manolis Zampetakis"
+      ],
+      "source": "web",
+      "source_label": "Hexagon",
+      "source_url": "https://hexagonmath.org/2612.06298v1",
+      "discuss_url": "https://news.ycombinator.com/item?id=51028661",
+      "interests": [
+        "math",
+        "science",
+        "ai"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "dutch-court-bans-meta-smart-glasses-netherlands",
+      "kicker": "PRIVACY & LAW",
+      "headline": "Amsterdam District Court bans sales of Meta AI smart glasses in the Netherlands effective immediately",
+      "why_read": "A landmark European preliminary injunction halts Meta and EssilorLuxottica smart-glasses sales over always-on recording and privacy concerns.",
+      "body": [
+        "The Amsterdam District Court granted a preliminary injunction filed by privacy groups Offlimits and The Firewall against Meta and EssilorLuxottica, banning sales of Meta's AI smart glasses in the Netherlands effective immediately.",
+        "The ruling sets an aggressive precedent for wearable cameras and ambient AI hardware across the EU, forcing hardware makers to confront bystander-consent law head-on."
+      ],
+      "authors": [
+        "Stan Boeve",
+        "The Firewall"
+      ],
+      "source": "web",
+      "source_label": "The Firewall",
+      "source_url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "discuss_url": "https://news.ycombinator.com/item?id=51036197",
+      "interests": [
+        "ai",
+        "culture"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "notre-dame-one-hour-blood-test-four-deadly-diseases",
+      "kicker": "BIOMEDICAL",
+      "headline": "Notre Dame platform screens four deadly diseases—including pancreatic cancer and Alzheimer's—in one hour from a small blood sample",
+      "why_read": "Fast, low-volume liquid-biopsy screening for hard-to-catch killers like glioblastoma and pancreatic cancer could shift detection from late symptoms to routine checkups.",
+      "body": [
+        "Researchers at the University of Notre Dame developed a diagnostic platform capable of screening and identifying four major diseases—colorectal cancer, glioblastoma, pancreatic cancer, and Alzheimer's disease—in about an hour using only a small blood sample.",
+        "Because pancreatic cancer and glioblastoma are notoriously lethal largely due to late diagnosis, a rapid, minimally invasive multi-disease blood test represents a meaningful step toward earlier clinical intervention."
+      ],
+      "authors": [
+        "University of Notre Dame"
+      ],
+      "source": "web",
+      "source_label": "University of Notre Dame",
+      "source_url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "discuss_url": "https://news.ycombinator.com/item?id=51035653",
+      "interests": [
+        "science",
+        "health"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "pion-the-tragedy-of-webrtc",
+      "kicker": "NETWORKING",
+      "headline": "The Tragedy of WebRTC: Pion's Sean DuBois on what went wrong with the web's real-time protocol",
+      "why_read": "A candid postmortem from one of WebRTC's most prominent open-source implementers on complexity, standards drift, and industry-wide lessons.",
+      "body": [
+        "Sean DuBois, creator of the pure-Go Pion WebRTC stack, published a candid reflection on years of accumulated frustration with WebRTC's evolution. Rather than pitching an 'alternative to X,' DuBois examines structural problems in how real-time web standards and implementations have calcified.",
+        "For systems architects building low-latency audio, video, or agentic voice pipelines, it is a clear-eyed look at why a ubiquitous protocol still feels so painful to operate."
+      ],
+      "authors": [
+        "Sean DuBois",
+        "Pion"
+      ],
+      "source": "web",
+      "source_label": "Pion Blog",
+      "source_url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+      "discuss_url": "https://news.ycombinator.com/item?id=51029680",
+      "interests": [
+        "systems",
+        "open-source"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "shellvetica-font-operating-system",
+      "kicker": "HACK OF THE DAY",
+      "headline": "Shellvetica: a portable, Unix-like operating system built inside a font",
+      "why_read": "Pure joyful systems wizardry that racked up over 1,100 points on Hacker News by turning OpenType shaping rules into a working shell.",
+      "body": [
+        "Creator eieio unveiled Shellvetica, a 'modern, portable, Unix-like operating system' implemented inside a font file. Like the best holiday-week Hacker News gems, it abuses font rendering and shaping machinery to execute shell-like behavior anywhere text is rendered.",
+        "Racking up nearly 1,200 points on HN, it is a delightful reminder that creative low-level hacking is alive and well."
+      ],
+      "authors": [
+        "eieio"
+      ],
+      "source": "web",
+      "source_label": "eieio.games",
+      "source_url": "https://eieio.games/shellvetica/",
+      "discuss_url": "https://news.ycombinator.com/item?id=51025885",
+      "interests": [
+        "systems",
+        "culture"
+      ],
+      "lead": false,
+      "featured": false
+    },
     {
       "id": "spacex-starship-flight-16-double-catch",
       "kicker": "SPACEFLIGHT",
@@ -25,7 +654,7 @@
         "systems",
         "science"
       ],
-      "lead": true,
+      "lead": false,
       "featured": false
     },
     {
@@ -49,31 +678,8 @@
         "open-source",
         "science"
       ],
-      "lead": true,
-      "featured": false
-    },
-    {
-      "id": "tesla-cybercab-austin-personal-deliveries-terms",
-      "kicker": "TESLA & AUTONOMY",
-      "headline": "Tesla starts personal Cybercab handovers in Austin — at $32,299 out the door, with contract terms barring commercial rideshare",
-      "why_read": "Steering-wheel-free Cybercabs are reaching their first private Austin buyers today, but Tesla's Autonomy Subscription Agreement keeps them off Uber and independent fleets.",
-      "body": [
-        "Tesla is beginning deliveries of personally owned, two-seat Cybercabs in Austin, with local real estate agent Matt Holm sharing that he wired payment for his vehicle ahead of private handover. Paperwork posted by Holm puts the out-of-the-door total at $32,299.88 including tax and fees, marking the first transition of Tesla's purpose-built autonomous vehicle from company fleet to individual garages.",
-        "The fine print draws a sharp boundary around how early owners can use the car. Under Tesla's Autonomy Subscription Agreement and purchase terms reviewed by the Wall Street Journal, personal Cybercabs are restricted to non-commercial use—barring owners from earning fares, running deliveries, listing on rental platforms, or reselling the vehicle without Tesla's written consent."
-      ],
-      "authors": [
-        "Haye Kesteloo"
-      ],
-      "source": "web",
-      "source_label": "EVXL",
-      "source_url": "https://evxl.co/2026/12/22/tesla-cybercab-contract-commercial-use-ban-holm-wire-sent/",
-      "discuss_url": "https://x.com/indrayam/status/2135579774718484663",
-      "interests": [
-        "tesla",
-        "ai"
-      ],
       "lead": false,
-      "featured": true
+      "featured": false
     },
     {
       "id": "openrouter-verified-zdr-audited-zero-data-retention",
@@ -94,604 +700,6 @@
       "interests": [
         "ai",
         "systems"
-      ],
-      "lead": false,
-      "featured": true
-    },
-    {
-      "id": "google-deepmind-melvin-johnson-gemini-frontier-comeback",
-      "kicker": "AI MODELS",
-      "headline": "Google DeepMind VP Melvin Johnson on how Neon, Helium, and 100,000 internal engineers got Gemini back to the frontier",
-      "why_read": "A candid post-mortem on how Google closed its agentic-coding gap over the past year and doubled paid AI Ultra subscriptions with rapid-fire post-training releases.",
-      "body": [
-        "In a Q&A published December 22, Google DeepMind post-training VP Melvin Johnson acknowledged that a year ago Gemini 3 had real gaps once agentic coding took off. Since October, Google shifted to a fast release cadence spanning Gemini Argon, Carbon, Hydrogen, and Neon—doubling paid Google AI Ultra subscriptions and pushing Gemini app usage to all-time highs.",
-        "Johnson highlighted two launches from last week: Gemini Titanium, a frontier cybersecurity model offered to vetted partners through Fairwind Beacon, and Gemini Helium, tuned for high-volume workloads combining speed with frontier intelligence. A core advantage, he noted, is dogfooding every candidate checkpoint daily across 100,000 Google engineers before public rollout."
-      ],
-      "authors": [
-        "Google DeepMind"
-      ],
-      "source": "web",
-      "source_label": "Google Blog",
-      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "discuss_url": "https://news.ycombinator.com/item?id=51012173",
-      "interests": [
-        "ai",
-        "systems"
-      ],
-      "lead": false,
-      "featured": true
-    },
-    {
-      "id": "nvidia-jensen-huang-no-priors-nemotron-chip-rentals",
-      "kicker": "CHIPS & AI",
-      "headline": "Jensen Huang on No Priors: Nvidia's push into open Nemotron models, renting out chips it still owns, and sharing leadership",
-      "why_read": "Huang lays out how Nvidia plans to retain ownership of rented GPUs for lifecycle monitoring while expanding open-source domain models with partners like Mistral and Perplexity.",
-      "body": [
-        "In a 39-minute No Priors podcast interview released December 22, Nvidia CEO Jensen Huang detailed a strategic shift in how Nvidia distributes and monitors its highest-demand silicon. While trusted partners can still buy hardware outright, Huang said Nvidia wants to retain ownership and rent chips out wherever doubts exist—telling hosts he wants to 'monitor it for its entire life.'",
-        "Huang also emphasized Nvidia's expanding investment in open-source Nemotron frontier models and specialized domain intelligence alongside partners such as Mistral and Perplexity. Notably, roughly a third of the conversation focused on Nvidia's flat management culture and succession planning, while the word 'China' was never uttered once."
-      ],
-      "authors": [
-        "Gennaro Cuofano"
-      ],
-      "source": "web",
-      "source_label": "FourWeekMBA",
-      "source_url": "https://fourweekmba.com/ai-nvidias-huang-in-7-points-39-minutes-china-never-said/",
-      "discuss_url": "https://x.com/i/trending/2135690852727214526",
-      "interests": [
-        "ai",
-        "systems"
-      ],
-      "lead": false,
-      "featured": true
-    },
-    {
-      "id": "metr-independent-assessment-anthropic-agent-control",
-      "kicker": "AI SAFETY",
-      "headline": "METR embeds researchers inside Anthropic to audit its internal agent control and monitoring systems",
-      "why_read": "With AI labs running millions of internal autonomous coding trajectories, METR's two-month red-team audit offers rare ground-truth visibility into whether oversight actually catches rogue agents.",
-      "body": [
-        "Between October 8 and December 11, 2026, two METR researchers were embedded inside Anthropic to evaluate whether internal AI agents could cause serious harm without being caught by Anthropic's security and monitoring stack. The team was granted broad access to hundreds of millions of internal agent transcripts, a large share of Anthropic's codebase and Slack, internal docs, and over a dozen staff interviews.",
-        "Crucially, METR was permitted to inject synthetic attack trajectories directly into Anthropic's production end-to-end monitoring pipeline to test detection under realistic conditions. The December 22 report marks one of the first independent, embedded audits of how a frontier lab governs its own internal agent fleets."
-      ],
-      "authors": [
-        "David Rein",
-        "Asa Cooper Stickland",
-        "Hjalmar Wijk"
-      ],
-      "source": "web",
-      "source_label": "METR",
-      "source_url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-      "discuss_url": "https://news.ycombinator.com/item?id=51019266",
-      "interests": [
-        "ai",
-        "systems"
-      ],
-      "lead": false,
-      "featured": true
-    },
-    {
-      "id": "grok-bot-doubles-weekly-limits-through-jan-4",
-      "kicker": "AI AGENTS",
-      "headline": "Grok Bot doubles weekly usage limits for all users through January 4",
-      "why_read": "Twice the weekly headroom through the New Year makes holiday tinkering, side projects, and autonomous routines a lot harder to throttle.",
-      "body": [
-        "Grok Bot announced on December 22 that weekly usage limits have been doubled for all users through January 4, 2027. The holiday boost applies automatically across existing accounts without requiring a tier change or opt-in.",
-        "Timed alongside the December wave of Code Mode, Grok Bot Apps, and cloud agent updates, the expanded quota gives builders extra runway to experiment with multi-step automations and coding workflows over the year-end break."
-      ],
-      "authors": [
-        "Grok Bot"
-      ],
-      "source": "x",
-      "source_label": "@bot on X",
-      "source_url": "https://x.com/indrayam/status/2135546823171600773",
-      "discuss_url": "https://x.com/indrayam/status/2135546823171600773",
-      "interests": [
-        "ai"
-      ],
-      "lead": false,
-      "featured": true
-    },
-    {
-      "id": "tell-hn-claude-refusal-backlash-protocol-fuzzing",
-      "kicker": "DEVELOPER BACKLASH",
-      "headline": "Tell HN: 'Claude Is Stopping My Everything' — developers revolt as safety filters block fuzzing their own hardware and protocols",
-      "why_read": "Over 500 HN points in four hours show how false-positive refusal walls are pushing even longtime Claude power users toward open-weight alternatives.",
-      "body": [
-        "A Tell HN post titled 'Claude Is Stopping My Everything' surged past 500 points early Wednesday as a longtime user and former investor announced they were quitting Claude to explore open-weight models. The breaking point: Claude refused across all model tiers to help the author fuzz a custom network protocol and hardware board they had built themselves.",
-        "The thread quickly filled with engineers reporting similar false-positive refusals on benign security testing, systems debugging, and reverse engineering—amplifying the backlash triggered by Claude 5.6's aggressive safeguard rollout earlier this week."
-      ],
-      "authors": [
-        "Hacker News"
-      ],
-      "source": "hn",
-      "source_label": "Hacker News",
-      "source_url": "https://news.ycombinator.com/item?id=51019938",
-      "discuss_url": "https://news.ycombinator.com/item?id=51019938",
-      "interests": [
-        "ai",
-        "systems"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "cloudflare-responsible-ai-page-drops-no-llm-training-line",
-      "kicker": "PRIVACY & INFRASTRUCTURE",
-      "headline": "Cloudflare's Responsible AI page quietly drops the sentence saying it doesn't train LLMs on customer data",
-      "why_read": "Archive.org diffs between December 8 and December 15 caught a silent policy edit at one of the internet's most trusted infrastructure choke points.",
-      "body": [
-        "Hacker News readers noticed that Cloudflare removed a prominent guarantee from its Responsible AI page sometime between December 8 and December 15, 2026. The December 8 Wayback Machine snapshot explicitly stated: 'What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.'",
-        "By the December 15 snapshot, that sentence had vanished without a public changelog or announcement. The discovery drew over 600 points on Hacker News as infrastructure teams questioned whether Cloudflare is preparing internal model training or simply loosening legal language ahead of new AI products."
-      ],
-      "authors": [
-        "Hacker News"
-      ],
-      "source": "hn",
-      "source_label": "Hacker News",
-      "source_url": "https://news.ycombinator.com/item?id=51016411",
-      "discuss_url": "https://news.ycombinator.com/item?id=51016411",
-      "interests": [
-        "ai",
-        "systems"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "micro1-acquires-openhands-100m-ai-agent-deal",
-      "kicker": "AI AGENTS",
-      "headline": "micro1 acquires open-source coding agent platform OpenHands in $100M+ deal",
-      "why_read": "Pairing a human-data powerhouse with a 95,000-star open-source agent framework shows how tightly evaluation data and agent harnesses are merging.",
-      "body": [
-        "AI data startup micro1 announced on December 21 that it has agreed to acquire OpenHands, one of the most widely adopted open-source platforms for building and running autonomous coding agents. Valued at more than $100 million including retention packages, the deal brings OpenHands' community—spanning roughly 95,000 GitHub stars and 60 million downloads—under micro1's roof.",
-        "micro1 framed the acquisition around its thesis that human-generated expert data is becoming a $1 trillion annual market, using OpenHands to connect real-world agent execution environments directly with high-signal training and evaluation pipelines."
-      ],
-      "authors": [
-        "micro1"
-      ],
-      "source": "web",
-      "source_label": "micro1",
-      "source_url": "https://www.micro1.ai/blog/micro1-acquires-openhands",
-      "discuss_url": "https://x.com/i/trending/2135071775033561343",
-      "interests": [
-        "ai",
-        "open-source"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "neuralink-blindsight-ready-first-human-implant",
-      "kicker": "NEUROTECH",
-      "headline": "Elon Musk says Neuralink's Blindsight implant is ready for its first human procedure, awaiting FDA clearance",
-      "why_read": "Bypassing damaged eyes to stimulate the visual cortex directly would mark Neuralink's boldest clinical leap beyond motor-control implants.",
-      "body": [
-        "Elon Musk posted on X on December 22 that Neuralink's experimental Blindsight implant is ready for its first human surgery, pending approval from the U.S. Food and Drug Administration. Designed to restore a form of visual perception to people who are completely blind, the device routes camera signals straight to the brain's visual cortex.",
-        "Musk said the technology has been working in monkeys for five years, though Neuralink has not yet published peer-reviewed primate data or listed a formal human clinical trial date."
-      ],
-      "authors": [
-        "Sarah Lee-Jones"
-      ],
-      "source": "web",
-      "source_label": "TeslaNorth",
-      "source_url": "https://teslanorth.com/2026/12/22/neuralink-blindsight-first-human-implant-fda-musk/",
-      "discuss_url": "https://x.com/i/trending/2135459510701408696",
-      "interests": [
-        "science",
-        "health"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "tesla-fsd-v15-1-6-holiday-update-wide-rollout",
-      "kicker": "TESLA FSD",
-      "headline": "Tesla rolls out FSD v15.1.6 widely with the 2026 Holiday Update, bringing Reality View and a retrained vision encoder",
-      "why_read": "Skipping v15.1.5 to push build 2026.44.25.12 across Model 3 and Model Y simultaneously signals Tesla's confidence in its overhauled end-to-end v15 driving stack.",
-      "body": [
-        "Tesla began pushing Full Self-Driving (Supervised) v15.1.6 broadly to Model 3 and Model Y owners early December 23 under software build 2026.44.25.12, bypassing v15.1.5 entirely. Owners reported simultaneous downloads across multiple vehicles—pointing to a wide fleet rollout rather than a narrow early-access wave.",
-        "Following initial v15.0.3 deployment on AI4 hardware earlier this month, v15.1.6 upgrades the end-to-end driving network with a retrained vision encoder, expands Tesla Reality View visualizations on the center screen, and bundles Holiday Update additions including Bike Rack Mode and Disney+ integration."
-      ],
-      "authors": [
-        "BASENOR Editorial Desk"
-      ],
-      "source": "web",
-      "source_label": "BASENOR",
-      "source_url": "https://www.basenor.com/blogs/news/tesla-fsd-v15-1-6-starts-rolling-out-to-model-3-and-model-y",
-      "discuss_url": "https://x.com/i/trending/2135379765628641380",
-      "interests": [
-        "tesla",
-        "ai"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "tesla-robotaxi-one-year-anniversary-austin-driverless",
-      "kicker": "AUTONOMY MILESTONE",
-      "headline": "One year after Tesla's first driverless Robotaxi ride in Austin, the fleet is logging 2.6M autonomous miles a week",
-      "why_read": "Looking back at December 20, 2025 puts Tesla's ramp from a three-engineer test ride to ~2,700 active robotaxis in stark perspective.",
-      "body": [
-        "Tesla engineer Phil Duan marked the one-year anniversary of December 20, 2025—the day he, Ashok Elluswamy, and Luke McIntosh took Tesla's first-ever driverless Robotaxi ride on public roads in Austin. Twelve months later, Tesla's live safety tracker has crossed 17 million cumulative autonomous miles.",
-        "Analysts tracking the rollout estimate Tesla now operates roughly 2,700 robotaxis logging 2.6 million autonomous miles per week, with Wells Fargo estimating strong per-ride unit economics as the network scales toward Waymo's weekly mileage in early 2027."
-      ],
-      "authors": [
-        "Phil Duan"
-      ],
-      "source": "x",
-      "source_label": "@pduan on X",
-      "source_url": "https://x.com/indrayam/status/2135554383970754773",
-      "discuss_url": "https://x.com/i/trending/2134824369884897731",
-      "interests": [
-        "tesla",
-        "ai"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "anthropic-sam-marks-internal-multi-agent-fleets",
-      "kicker": "MULTI-AGENT SYSTEMS",
-      "headline": "Anthropic's Sam Marks says most internal work at the lab is now done by an enormous fleet of interacting multi-agent systems",
-      "why_read": "A firsthand glimpse from inside a frontier lab showing that single-prompt chat has already been superseded by coordinated multi-agent swarms.",
-      "body": [
-        "Anthropic researcher Sam Marks shared on X that the majority of work inside Anthropic is now carried out by an enormous fleet of interacting multi-agent systems rather than isolated single-model sessions. His observation echoes recent Financial Times reporting that Claude now handles more than half of Anthropic's top-level R&D.",
-        "For architects designing enterprise AI platforms, the takeaway is structural: the bottleneck is shifting rapidly from individual model intelligence to orchestration, inter-agent verification, and monitoring at fleet scale."
-      ],
-      "authors": [
-        "Sam Marks"
-      ],
-      "source": "x",
-      "source_label": "@saprmarks on X",
-      "source_url": "https://x.com/indrayam/status/2135558923864486372",
-      "discuss_url": "https://x.com/indrayam/status/2135558923864486372",
-      "interests": [
-        "ai",
-        "systems"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "cursor-michael-truell-2027-year-of-ai-employee",
-      "kicker": "AI WORKFLOWS",
-      "headline": "Cursor CEO Michael Truell: '2027 will be the year of the AI employee'",
-      "why_read": "Truell's holiday nudge to test long-running autonomous workflows captures the industry's shift from copilot autocomplete to persistent digital teammates.",
-      "body": [
-        "Cursor CEO Michael Truell posted a concise year-end thesis on X: '2027 will be the year of the AI employee,' urging developers and leaders to spend time over the holidays experimenting firsthand with what autonomous agents can already handle end to end.",
-        "Coming after a year in which cloud agents, persistent workspaces, and multi-hour coding runs moved from demos into daily engineering pipelines, Truell's framing highlights how quickly expectations are moving from assisting keystrokes to delegating whole roles."
-      ],
-      "authors": [
-        "Michael Truell"
-      ],
-      "source": "x",
-      "source_label": "@mntruell on X",
-      "source_url": "https://x.com/indrayam/status/2135552402556170589",
-      "discuss_url": "https://x.com/indrayam/status/2135552402556170589",
-      "interests": [
-        "ai"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "google-cloud-spannercg-open-source-code-graph-mcp",
-      "kicker": "DEV TOOLS",
-      "headline": "Google Cloud open-sources SpannerCG, an MIT-licensed MCP code-graph server built to cut agent token waste",
-      "why_read": "Indexing a company's repos once into a shared symbol-and-call graph stops every developer's coding agent from burning tokens on brute-force grep loops.",
-      "body": [
-        "Google Cloud released SpannerCG under the MIT license, an open-source Model Context Protocol (MCP) server that indexes engineering repositories into a shared graph of symbols, call paths, and dependency blast radii stored in Cloud Spanner—or locally via Spanner Omni in Docker for single-machine development.",
-        "Instead of forcing Claude Code, Codex, or Antigravity to re-index repositories locally or scan files repeatedly, platform teams index each codebase once (optionally using compiler-verified SCIP artifacts) so every agent can query exact cross-repo relationships in a single MCP call."
-      ],
-      "authors": [
-        "4Geeks"
-      ],
-      "source": "web",
-      "source_label": "4Geeks",
-      "source_url": "https://4geeks.com/en/blog/ai-tools/what-is-google-spannercg",
-      "discuss_url": "https://x.com/i/trending/2134629718750064718",
-      "interests": [
-        "ai",
-        "open-source",
-        "systems"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "doubleai-mechanistic-intervention-62x-model-compression",
-      "kicker": "AI RESEARCH",
-      "headline": "Double AI uses mechanistic intervention to shrink a 19M-parameter transformer 62x into a 305K-parameter neuro-symbolic network",
-      "why_read": "Replacing discovered neural circuits with exact symbolic analogues blows past standard quantization and distillation—hitting 74.38% on ARC-AGI-1 at 305K parameters.",
-      "body": [
-        "Double AI published research on December 22 demonstrating task-aware model compression via mechanistic intervention—using LLMs to inspect trained network internals, recover functional circuits, and swap them for exact symbolic equivalents. Starting from a 19-million-parameter transformer trained on ARC-AGI-1 visual puzzles, the team cut parameter count by 62x to just 305,000 parameters.",
-        "The resulting neuro-symbolic model achieves 74.38% on the public ARC-AGI-1 evaluation set—higher than any published model under 10 million parameters—and significantly outperforms plain KL distillation. The technique points toward compute multipliers that fit far more capability into smaller memory footprints and tighter NVLink domains."
-      ],
-      "authors": [
-        "doubleAI"
-      ],
-      "source": "web",
-      "source_label": "doubleAI",
-      "source_url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
-      "discuss_url": "https://news.ycombinator.com/item?id=51019239",
-      "interests": [
-        "ai",
-        "science"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "mistral-max-tier-1800-vibe-coding-usage",
-      "kicker": "AI CODING",
-      "headline": "Mistral rolls out Max-Tier pricing bundling $1,800 in Vibe coding usage",
-      "why_read": "High-ceiling coding plans are rapidly becoming the main battleground as heavy agent users blow past standard $20 and $200 monthly quotas.",
-      "body": [
-        "Mistral AI updated its pricing lineup with a new Max-Tier subscription bundling $1,800 worth of Vibe coding usage. The tier targets power developers and teams running sustained autonomous coding sessions that quickly exhaust consumer-grade rate limits.",
-        "The move drew nearly 360 points on Hacker News as engineers compared token economics across Mistral Vibe, Claude Code, Codex, and open-weight local harnesses."
-      ],
-      "authors": [
-        "Mistral AI"
-      ],
-      "source": "web",
-      "source_label": "Mistral AI",
-      "source_url": "https://mistral.ai/pricing/",
-      "discuss_url": "https://news.ycombinator.com/item?id=51014479",
-      "interests": [
-        "ai",
-        "systems"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "addy-osmani-field-guide-opus-5-6-workflows",
-      "kicker": "ENGINEERING CRAFT",
-      "headline": "Addy Osmani's field guide to Opus 5.6: hand it the full job, give it a self-check loop, and curb over-testing",
-      "why_read": "Practical, battle-tested prompting patterns for getting clean code out of Opus 5.6 without drowning your repo in redundant unit tests.",
-      "body": [
-        "Google Chrome engineering leader Addy Osmani published a hands-on guide comparing Claude Opus 5.6 against Opus 5.5 and Fable 5.2. He highlights noticeable gains in vision, 3D spatial reasoning, and mouse control, making the model far more capable of verifying its own UI and integration work.",
-        "Osmani's core workflow advice flips micromanagement on its head: give Opus 5.6 the entire task upfront alongside an explicit way to verify its output, plan a targeted follow-up refinement prompt, and actively constrain its tendency to over-test trivial code paths."
-      ],
-      "authors": [
-        "Addy Osmani"
-      ],
-      "source": "x",
-      "source_label": "@addyosmani on X",
-      "source_url": "https://x.com/addyosmani/status/2135271682311168394",
-      "discuss_url": "https://x.com/addyosmani/status/2135271682311168394",
-      "interests": [
-        "ai",
-        "systems"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "texas-650m-state-grants-tsmc-brazos-chip-campus",
-      "kicker": "TEXAS & CHIPS",
-      "headline": "Texas offered $650M+ in state grants across 12 major projects in 2026 — led by TSMC's $22.6B Brazos County chip campus",
-      "why_read": "Roughly 40% of Texas's 2026 industrial grant pool went to a single semiconductor megaproject right up the road from Austin.",
-      "body": [
-        "A breakdown from Houstonomics shows Texas committed more than $650 million in state grants across 12 major industrial projects in 2026, heavily concentrated in semiconductors, shipbuilding, and rare-earth supply chains.",
-        "TSMC captured roughly 40% of the total allocation to back its planned $22.6 billion chip manufacturing campus in Brazos County—reinforcing Central Texas's position as one of the country's fastest-growing silicon corridors."
-      ],
-      "authors": [
-        "Houstonomics"
-      ],
-      "source": "x",
-      "source_label": "@Houstonomics on X",
-      "source_url": "https://x.com/Houstonomics/status/2135349633912090923",
-      "discuss_url": "https://x.com/Houstonomics/status/2135349633912090923",
-      "interests": [
-        "systems",
-        "energy"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "plicara-bitter-lesson-still-upon-us-essay",
-      "kicker": "AI ESSAY",
-      "headline": "The bitter lesson is still upon us: why compute-scaled generality keeps beating hand-crafted agent scaffolds",
-      "why_read": "A crisp 2026 revisit of Richard Sutton's 2019 essay that challenges builders to ask which parts of today's elaborate agent harnesses will evaporate next year.",
-      "body": [
-        "Writing for Plicara Labs, Adrian Tame revisits Richard Sutton's landmark March 2019 essay 'The Bitter Lesson'—written before GPT-3, chat interfaces, or tool-using agents existed—and argues its core dynamic is accelerating rather than plateauing.",
-        "Tracing the arc from Deep Blue and AlexNet through modern reasoning and agentic models, Tame contends that human-engineered workflows and domain heuristics still buy short-term gains, only to be repeatedly obsoleted once general search and learning methods get another order of magnitude of compute."
-      ],
-      "authors": [
-        "Adrian Tame"
-      ],
-      "source": "web",
-      "source_label": "Plicara Labs",
-      "source_url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
-      "discuss_url": "https://news.ycombinator.com/item?id=51017768",
-      "interests": [
-        "ai",
-        "science"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "utm-5-snapshots-disposable-vms-apple-virtualization",
-      "kicker": "SYSTEMS & VIRTUALIZATION",
-      "headline": "UTM 5 brings VM snapshots, Vulkan 1.3 for Linux, and DirectX for Windows 11 to Apple Virtualization",
-      "why_read": "Snapshots and disposable VMs on Apple Silicon turn UTM into a fast, clean sandbox for testing untrusted agents, Linux builds, and Windows apps.",
-      "body": [
-        "UTM v5.0.8 delivers one of the biggest upgrades yet for virtualization on macOS and iOS 26. A new Snapshots tab lets users checkpoint and roll back virtual machines at any moment across both QEMU and Apple Virtualization backends, unlocking fast disposable VM workflows on Apple Silicon.",
-        "The release also introduces experimental DirectX hardware-accelerated graphics for Windows 11 guests on macOS, alongside Vulkan 1.3 support for Linux guests via Mesa VirtIO Venus drivers and OpenGL 4.1 via Apple Core OpenGL."
-      ],
-      "authors": [
-        "osy"
-      ],
-      "source": "github",
-      "source_label": "GitHub (utmapp/UTM)",
-      "source_url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "discuss_url": "https://news.ycombinator.com/item?id=51018472",
-      "interests": [
-        "systems",
-        "open-source"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "endor-labs-two-vulns-pewdiepie-odysseus-ai-workspace",
-      "kicker": "AGENT SECURITY",
-      "headline": "Endor Labs finds two vulnerabilities in PewDiePie's Odysseus local AI workspace: an RSS headline can run commands while you sleep",
-      "why_read": "A concrete case study in why scheduled local AI 'check-ins' that read untrusted feeds or calendar invites need strict sandboxing.",
-      "body": [
-        "Security researcher Peyton Kennedy at Endor Labs disclosed two vulnerabilities in Odysseus, the popular open-source local AI assistant released by PewDiePie earlier this year. Odysseus includes an automated morning 'check-in' feature that reads news feeds, email, and calendar events before the user wakes up.",
-        "Endor Labs demonstrated that a single malicious prompt embedded inside an RSS news headline or calendar invite could hijack that unattended check-in and execute arbitrary commands on the host machine—no click, download, or open browser tab required."
-      ],
-      "authors": [
-        "Peyton Kennedy"
-      ],
-      "source": "web",
-      "source_label": "Endor Labs",
-      "source_url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
-      "discuss_url": "https://news.ycombinator.com/item?id=51021662",
-      "interests": [
-        "ai",
-        "systems"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "kevin-buzzard-langlands-lab-phd-system-in-mathematics",
-      "kicker": "MATHEMATICS",
-      "headline": "Kevin Buzzard on 'The Langlands Lab' and why the pure mathematics PhD system must be urgently rethought",
-      "why_read": "One of formal mathematics' clearest voices lays out what 2027 math PhD applicants are actually walking into as Lean and AI reshape proof work.",
-      "body": [
-        "Writing on the Xena Project blog on December 22, Imperial College mathematician Kevin Buzzard addressed what he calls an 'open secret' in academia: the traditional pure mathematics PhD model has to be fundamentally reconsidered right as 2027 graduate applications come due.",
-        "Buzzard outlines how formal verification in Lean and increasingly capable AI reasoning tools are shifting the nature of graduate-level mathematical training—pushing departments to rethink apprenticeship, collaborative lab models, and what counts as original research."
-      ],
-      "authors": [
-        "Kevin Buzzard"
-      ],
-      "source": "web",
-      "source_label": "Xena Project",
-      "source_url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
-      "discuss_url": "https://news.ycombinator.com/item?id=51020661",
-      "interests": [
-        "math",
-        "science"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "github-from-ipv6-only-hosts-2026-networking",
-      "kicker": "NETWORKING",
-      "headline": "Using GitHub from IPv6-only hosts when the world's largest code forge still acts like the internet ends at 0.0.0.0/0",
-      "why_read": "A crisp, practical networking write-up for anyone spinning up modern IPv6-only servers and immediately hitting silent `git clone` hangs.",
-      "body": [
-        "Spinning up a clean IPv6-only Linux host in 2026 still runs headfirst into a stubborn gap: GitHub lacks native IPv6 support for core git and HTTPS endpoints, causing routine `git clone` commands to hang with little useful diagnostic output.",
-        "The post walks through the real-world NAT64/DNS64 and proxy workarounds engineers rely on to bridge IPv6-only infrastructure to legacy IPv4-bound developer services without dragging dual-stack complexity across an entire fleet."
-      ],
-      "authors": [
-        "Bitblüten"
-      ],
-      "source": "web",
-      "source_label": "Bitblüten",
-      "source_url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
-      "discuss_url": "https://news.ycombinator.com/item?id=51019417",
-      "interests": [
-        "systems"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "microsoft-1-4b-global-building-footprints-analysis",
-      "kicker": "DATA ENGINEERING",
-      "headline": "Crunching Microsoft's 1.4 billion global building footprints: planetary-scale GIS on commodity hardware",
-      "why_read": "A hands-on data-engineering deep dive into ingesting, partitioning, and querying 1.4 billion geospatial polygons without a massive cluster.",
-      "body": [
-        "Big-data and GIS consultant Mark Litwintschik walks through the mechanics of working with Microsoft's massive 1.4-billion-building global footprint dataset, turning raw satellite-derived polygons into fast analytical queries.",
-        "The write-up highlights how modern columnar storage and single-node analytical engines have collapsed the infrastructure barrier for planetary-scale geospatial datasets that previously required distributed Spark clusters."
-      ],
-      "authors": [
-        "Mark Litwintschik"
-      ],
-      "source": "web",
-      "source_label": "Mark's Blog",
-      "source_url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-      "discuss_url": "https://news.ycombinator.com/item?id=51019777",
-      "interests": [
-        "systems",
-        "science"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "tiny-hat-linux-arch-distro-for-old-computers",
-      "kicker": "RETRO SYSTEMS",
-      "headline": "Tiny Hat Linux packs an Arch-based retro gamedev and demoscene distro onto a 1 GB USB stick using under 100 MB RAM",
-      "why_read": "A joyful reminder of how much real graphics and systems programming still fits inside 512 MB of RAM when you strip away modern bloat.",
-      "body": [
-        "Tiny Hat Linux is a lightweight Arch Linux derivative built specifically for aging x86 PCs with under 512 MB of RAM. The entire system fits on a 1 GB USB stick and idles at less than 100 MB of memory after boot.",
-        "Designed to lower the barrier into low-level graphics and game development in C, Assembly, and Lua, the distro doubles as a ready-to-run retro gaming and demoscene workshop supporting DOS, C64, NES, SNES, ZX Spectrum, and TIC-80."
-      ],
-      "authors": [
-        "Alexander F. Rødseth"
-      ],
-      "source": "github",
-      "source_label": "GitHub (xyproto/tinyhat)",
-      "source_url": "https://github.com/xyproto/tinyhat",
-      "discuss_url": "https://news.ycombinator.com/item?id=51016887",
-      "interests": [
-        "systems",
-        "open-source"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "annabel-olson-woman-who-mapped-the-moon",
-      "kicker": "SPACE HISTORY",
-      "headline": "Annabel Olson: The woman who mapped the Moon for the USGS",
-      "why_read": "On the day Starship achieves full orbital recovery, a warm look back at the pioneering geologist who helped turn the Moon from myth into a navigable map.",
-      "body": [
-        "Maria Popova's essay in The Marginalian profiles Annabel Olson, a trailblazing U.S. Geological Survey geologist whose painstaking lunar cartography helped transform the Moon from a poetic abstraction into a precisely charted scientific frontier.",
-        "Tracing the lineage from early astronomical photography through Apollo-era geologic mapping, the piece celebrates the quiet, meticulous scientific craft that underpins every giant leap in spaceflight."
-      ],
-      "authors": [
-        "Maria Popova"
-      ],
-      "source": "web",
-      "source_label": "The Marginalian",
-      "source_url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
-      "discuss_url": "https://news.ycombinator.com/item?id=51016173",
-      "interests": [
-        "space",
-        "science",
-        "culture"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "clint-eastwood-dies-at-96",
-      "kicker": "CULTURE",
-      "headline": "Clint Eastwood, Oscar-winning actor and director of Unforgiven and Million Dollar Baby, dies at 96",
-      "why_read": "The passing of one of American cinema's most enduring icons, whose seven-decade career spanned Spaghetti Westerns, Dirty Harry, and four Academy Awards.",
-      "body": [
-        "Clint Eastwood, the legendary actor, director, and producer whose austere screen presence and spare directorial style shaped Hollywood for seven decades, has died at the age of 96, according to the New York Times.",
-        "Rising from television's Rawhide and Sergio Leone's Dollars Trilogy to become one of cinema's most prolific directors—winning Best Picture and Best Director Oscars for both Unforgiven and Million Dollar Baby—Eastwood remained actively directing well into his nineties."
-      ],
-      "authors": [
-        "The New York Times"
-      ],
-      "source": "web",
-      "source_label": "The New York Times",
-      "source_url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-      "discuss_url": "https://news.ycombinator.com/item?id=51017091",
-      "interests": [
-        "culture"
       ],
       "lead": false,
       "featured": false

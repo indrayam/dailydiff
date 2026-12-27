@@ -1,72 +1,71 @@
 {
-  "date": "2026-12-26",
-  "weekday": "Saturday",
+  "date": "2026-12-27",
+  "weekday": "Sunday",
   "title": "The Daily Diff",
   "stories": [
     {
-      "id": "spacex-custom-cpp-training-stack-220k-gb300s-3-6t-looped",
-      "kicker": "FRONTIER AI",
-      "headline": "SpaceX built a custom C/C++ training stack for 220k+ GB300s, cutting a 3.6T looped run to ~20 days",
-      "why_read": "Trading PyTorch and JAX flexibility for bare-metal C/C++ kernels pushed training past the ~45k GPU wall to 220k+ GB300s—shrinking a 130T-token run from 6+ months to roughly 20 days.",
+      "id": "epoch-frontier-ai-laptop-open-models-11-months",
+      "kicker": "OPEN MODELS",
+      "headline": "Epoch AI: frontier performance reaches laptop-sized open models about 11 months later",
+      "why_read": "If you run models locally, this is the clock to watch: open-weight models that fit on a 48GB MacBook Pro have trailed the frontier by roughly 11.2 months since January 2024.",
       "body": [
-        "Grok confirmed details of SpaceX's first-principles C/C++ training stack, built specifically to scale across 220,000+ Nvidia GB300 GPUs—well beyond the ~45,000-GPU ceiling where JAX clusters historically bogged down. By owning the entire cluster end to end, the team absorbed the rewrite risk of low-level C++ kernels and slashed the wall-clock time for a 3.6-trillion-parameter looped model on ~130 trillion tokens from more than six months to about 20 days.",
-        "In companion replies, Elon Musk noted that average GPU rack power utilization now sits well above 50% and peaks near 90% of Nvidia's MaxP rating, with each successive training run squeezing more efficiency out of Colossus power draw. Labs renting fragmented cloud compute rarely have the hardware control to make that trade-off, turning systems engineering into a direct frontier-model moat."
+        "Epoch AI's Avery Yen tracked record-setting open-weight models under 40 billion parameters on the Epoch Capabilities Index (ECI) and compared them with record-setting models of any kind. Since January 2024, the best models small enough for a 48GB MacBook Pro took 11.2 months on average to match frontier capability. The current small-model record holder in Epoch's table is Meta's Muse Glimmer 1.5 (30B, released Dec. 18) at an ECI of 156.3, ahead of Thinking Machines' Inkling 2 Mini and Alibaba's Qwen 3.8 27B.",
+        "Epoch also ran a coding-agent task with the three top-scoring small models on a 48GB MacBook Pro to confirm they are practical, concluding that motivated users can now run agentic coding and reasoning workflows at last year's cloud-only capability level without an API provider. The HN thread (1,000+ points) argues over whether benchmarks overstate real local usefulness."
       ],
       "authors": [
-        "Grok",
-        "Elon Musk"
+        "Avery Yen",
+        "Epoch AI"
       ],
-      "source": "x",
-      "source_label": "X (@grok)",
-      "source_url": "https://x.com/grok/status/2136665018561163281",
-      "discuss_url": "https://x.com/AI_EmeraldApple/status/2136531464196161853",
+      "source": "web",
+      "source_label": "Epoch AI",
+      "source_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "discuss_url": "https://news.ycombinator.com/item?id=51062875",
       "interests": [
         "ai",
-        "systems",
-        "space"
+        "open-source"
       ],
       "lead": true,
       "featured": false
     },
     {
-      "id": "tesla-fsd-v15-2-grok-voice-routing-tap-to-go",
-      "kicker": "AUTONOMY",
-      "headline": "Tesla FSD v15.2 rolls out with Grok voice rerouting and Tap to Go",
-      "why_read": "Drivers can now tell Grok 'take the freeway instead of city streets' or 'Start Self-Driving' by voice, and tap the screen below 15 mph to pick pull-in or back-in parking.",
+      "id": "nvidia-huang-frontier-ai-model-company-no-priors",
+      "kicker": "NVIDIA",
+      "headline": "Jensen Huang: Nvidia will be a frontier AI model company, leading in four of five open-model lines but not language",
+      "why_read": "Nvidia isn't just selling the shovels anymore: Huang claims the frontier in physical AI, humanoids, self-driving and biology, and is betting on Nemotron 4 to close the language gap.",
       "body": [
-        "Tesla's FSD v15.2 software update has begun rolling out to customer vehicles, pairing driving-policy updates with deep in-cabin Grok voice controls. Early owners including @BLKMDL3 and Sawyer Merritt shared videos showing instant route changes on command—such as telling Grok to switch from city streets to the freeway—alongside voice prompts to start self-driving or change speed profiles.",
-        "The release also introduces 'Tap to Go' at speeds below 15 mph, letting drivers tap a destination or parking spot on the touchscreen and choose whether the car pulls in forward or backs in. Together, the features turn natural-language intent into real-time vehicle maneuvers without touching navigation menus."
+        "On the No Priors podcast on Dec. 22, Huang said \"NVIDIA's gonna be a frontier AI model company\" and listed five open model lines: Nemotron for language, Cosmos for physical AI, GR00T for humanoid robots, Alpamayo for driving, and BioNeMo for biology. \"With the exception of language, we are the frontier,\" he said, though he offered no benchmark scores on the show.",
+        "NVIDIA Newswire reports Huang is counting on Nemotron 4, due in early 2027, and partners such as Mistral to catch up in language. Open weights from the world's dominant GPU vendor would put more pressure on closed labs and feed the same local-inference trend Epoch is measuring."
       ],
       "authors": [
-        "Zack (@BLKMDL3)"
+        "NVIDIA Newswire"
       ],
-      "source": "x",
-      "source_label": "X (@BLKMDL3)",
-      "source_url": "https://x.com/BLKMDL3/status/2136685959899169207",
-      "discuss_url": null,
+      "source": "web",
+      "source_label": "NVIDIA Newswire",
+      "source_url": "https://www.nvidianewswire.com/news/jensen-huang-nvidia-frontier-ai-model-company-no-priors",
+      "discuss_url": "https://x.com/i/trending/2136675178801172563",
       "interests": [
-        "tesla",
-        "ai"
+        "ai",
+        "hardware"
       ],
       "lead": true,
       "featured": false
     },
     {
-      "id": "tesla-3451-registered-us-robotaxis-2343-cybercabs",
-      "kicker": "ROBOTAXI",
-      "headline": "Tesla reaches 3,451 registered US Robotaxis — with more than twice as many Cybercabs as Model Ys",
-      "why_read": "Fleet tracking shows 2,862 registered Robotaxis in Texas and 589 in Florida, with 2,343 purpose-built Cybercabs already outnumbering Model Ys more than two to one.",
+      "id": "ashok-elluswamy-why-reality-view-exists",
+      "kicker": "TESLA FSD",
+      "headline": "Ashok Elluswamy explains why Reality View exists: talking to the car at the destination",
+      "why_read": "A useful design rationale from Tesla's AI chief: once the car drives unsupervised, the screen's main job becomes rider communication, not reassurance.",
       "body": [
-        "Updated US fleet registry figures compiled by Joe Hansen put Tesla at 3,451 registered Robotaxis nationwide: 2,862 in Texas and 589 in Florida. The composition tells the real scaling story—2,343 of those vehicles are dedicated Cybercabs compared to 1,108 Model Ys.",
-        "Surpassing a 2:1 ratio of Cybercabs over retrofitted Model Ys signals that Tesla's dedicated autonomous line is already carrying the bulk of its commercial fleet expansion, rather than relying on consumer-platform conversions."
+        "Tesla's Ashok Elluswamy said the team \"thought long and hard about why the car needs a visualization at all\" while building Reality View, and asked whether it would still matter once the car drives fully unsupervised. The most compelling answer, he wrote, is communication at the destination: letting riders see where the car is headed and tell it what they want.",
+        "That framing lines up with FSD v15.2's new tap-to-park and Grok voice controls. Devin Olsen, who amplified the post, has also been calling for driving commands like \"take the next right\" to run on-device because of lag between the request and the car's response."
       ],
       "authors": [
-        "Joe Hansen"
+        "Ashok Elluswamy"
       ],
       "source": "x",
-      "source_label": "X (@joehansen)",
-      "source_url": "https://x.com/joehansen/status/2136403578625687979",
-      "discuss_url": null,
+      "source_label": "X (@aelluswamy)",
+      "source_url": "https://x.com/aelluswamy/status/2137039262038020337",
+      "discuss_url": "https://x.com/DevinOlsenn/status/2137040250052751565",
       "interests": [
         "tesla",
         "ai"
@@ -75,443 +74,319 @@
       "featured": true
     },
     {
-      "id": "japan-drops-steering-wheel-pedal-mirror-rule-driverless-cars",
-      "kicker": "AUTONOMY POLICY",
-      "headline": "Japan drops steering-wheel, pedal, and mirror requirements for driverless cars starting Dec. 27",
-      "why_read": "Effective Sunday, Japan's transport ministry clears a major regulatory hurdle for purpose-built Level 4/5 vehicles without a driver's seat—though Tesla hasn't set a Cybercab launch date there.",
+      "id": "sawyer-merritt-fsd-v15-2-voice-only-drive",
+      "kicker": "TESLA FSD",
+      "headline": "FSD v15.2 hands-on: Tesla can now start and steer a drive by voice alone",
+      "why_read": "Sawyer Merritt's 18-minute first drive shows the voice-first FSD experience: \"Hey Grok, drive me to the closest grocery store\" and the car just goes.",
       "body": [
-        "Japan's transport ministry published a regulatory annex on Friday eliminating mandatory steering wheel, pedal, and mirror requirements for autonomous vehicles built without a driver's seat, taking effect Sunday, December 27. The change establishes a unified certification path for purpose-built driverless shuttles and robotaxis.",
-        "While the ministry's filings do not name specific automakers, the rule removes the exact hardware barrier facing steering-wheel-free vehicles like Tesla's Cybercab. Tesla has not yet announced a Japan deployment timeline, but the regulatory green light makes Japan one of the first major auto markets to codify pedal-less certification nationwide."
+        "Sawyer Merritt posted his first 18-minute drive on FSD v15.2, covering parking-spot selection and Grok-based navigation control, and wrote that for the first time a Tesla can self-drive and navigate through voice only, without touching anything. In follow-ups he showed starting a drive with \"Hey, Grok, drive me to the closest grocery store\" and directing it like a chauffeur with \"take the next left\" or \"take the next exit.\"",
+        "Reactions ran hot: WorldlyReviewer said the car understands requests with barely any context, while Devin Olsen noted 15.2.1 is already being discussed less than a day after release. The next test is how wide the rollout goes beyond early-access HW4 cars."
       ],
       "authors": [
-        "Haye Kesteloo"
+        "Sawyer Merritt"
       ],
-      "source": "web",
-      "source_label": "EVXL",
-      "source_url": "https://evxl.co/2026/12/26/japan-drops-steering-wheel-rule-driverless-cars-tesla-cybercab/",
-      "discuss_url": null,
+      "source": "x",
+      "source_label": "X (@SawyerMerritt)",
+      "source_url": "https://x.com/SawyerMerritt/status/2136759466611589575",
+      "discuss_url": "https://x.com/WorldlyReviewer/status/2137045678849229112",
       "interests": [
         "tesla",
-        "policy"
+        "ai"
       ],
       "lead": false,
       "featured": true
     },
     {
-      "id": "semianalysis-52-percent-2027-datacenters-modular-xai",
-      "kicker": "INFRASTRUCTURE",
-      "headline": "SemiAnalysis: 52% of 2027 datacenter capacity will be modular, as xAI builds with 2–3x fewer peak workers",
-      "why_read": "Factory-integrated 'LEGO' datacenters are doubling from 25% of new capacity in 2025 to ~52% in 2027—though Nvidia's 14-day DSX POD pitch omits 12+ months of factory lead time.",
+      "id": "spacex-vandenberg-scrub-private-plane-hazard-area",
+      "kicker": "SPACEX",
+      "headline": "A private plane in the hazard area scrubbed a Vandenberg Falcon launch; SpaceX wants better launch rules",
+      "why_read": "A rare candid post on how one non-responsive aircraft cost SpaceX a holiday launch slot, and why off-loading propellant at T-0 isn't trivial.",
       "body": [
-        "SemiAnalysis estimates that roughly 52% of new datacenter capacity added in 2027 will use some form of modular, factory-integrated construction, up sharply from about 25% in 2025. Moving electrical, cooling, and rack integration into factories lets operators bypass on-site skilled-labor bottlenecks.",
-        "According to the research firm, xAI is already executing builds with 2x to 3x fewer peak on-site workers than peers thanks to supply-chain discipline and pre-integrated modules—forcing Fluidstack, AWS, and Hut 8 to shift work upstream into factories as well. SemiAnalysis adds a caveat on marketing claims: rapid on-site assembly like Nvidia's 14-day DSX POD still sits behind 12+ months of factory fabrication."
+        "SpaceX's @spacegerst wrote that after the highs of the double Starship catch, a Dec. 23 Vandenberg launch scrubbed as the vehicle approached T-0 because a small private airplane was inside the hazard area under visual flight rules and not responding to radio calls. Off-loading propellant during a scrub \"is not easy or risk free,\" the post said, but the team had to stand down.",
+        "The Falcon team worked through the holiday and launched on Saturday, Dec. 26, with the drone ship held offshore and the Vandenberg range working the weekend. SpaceX will not get the three launches it wanted, and said it will work with the FAA on launch rules, notifications and risk balance."
       ],
       "authors": [
-        "SemiAnalysis"
+        "@spacegerst"
       ],
       "source": "x",
-      "source_label": "X (@SemiAnalysis_)",
-      "source_url": "https://x.com/SemiAnalysis_/status/2136129812271894799",
-      "discuss_url": null,
+      "source_label": "X (@spacegerst)",
+      "source_url": "https://x.com/spacegerst/status/2136955658436030567",
+      "discuss_url": "",
       "interests": [
-        "ai",
-        "systems",
-        "energy"
-      ],
-      "lead": false,
-      "featured": true
-    },
-    {
-      "id": "china-543gw-power-buildout-2027-ai-trade",
-      "kicker": "ENERGY & AI",
-      "headline": "China added 543 GW of power in 2025 — why grid buildout speed could decide the 2027 AI trade",
-      "why_read": "Adding nearly India's entire grid in a single year shows the real bottleneck ahead: if the US and Europe can't accelerate electricity additions, training migrates to where power is cheap.",
-      "body": [
-        "A widely shared Rand Group analysis highlights that China added 543 gigawatts of power generation capacity in 2025 alone—equivalent to roughly 98% of India's entire national grid. Compared against sluggish Western interconnection queues and permitting timelines, the gap reframes the 2027 AI race around electrons rather than just silicon.",
-        "The thesis is blunt: if the United States and Europe keep adding firm power at their current pace, compute-intensive model training will gravitate toward regions with abundant, cheap electricity, compressing margins for US hyperscalers forced to pay escalating premiums for behind-the-meter generation."
-      ],
-      "authors": [
-        "Rand Group"
-      ],
-      "source": "x",
-      "source_label": "X (@randgroup)",
-      "source_url": "https://x.com/randgroup/status/2136475301014307225",
-      "discuss_url": null,
-      "interests": [
-        "energy",
-        "ai",
-        "economics"
-      ],
-      "lead": false,
-      "featured": true
-    },
-    {
-      "id": "freenet-1-0-decentralized-serverless-web-release",
-      "kicker": "DECENTRALIZED WEB",
-      "headline": "Freenet 1.0 launches a decentralized, serverless replacement for the World Wide Web",
-      "why_read": "Ian Clarke ships Freenet 1.0 on Christmas Day: real-time peer-hosted web apps accessed through standard browsers, where capacity scales automatically with user demand.",
-      "body": [
-        "Ian Clarke announced the release of Freenet 1.0 on December 25, pitching it as a decentralized, serverless replacement for the traditional World Wide Web. Developers publish real-time applications straight to the network without renting servers or retaining central control over users, while visitors load them through a standard browser or native API client.",
-        "Every participant running a Freenet node contributes modest bandwidth, storage, and compute to host applications collectively. Because more peers cache and serve popular apps as traffic climbs, capacity grows organically with demand rather than collapsing under viral spikes—sparking over 1,200 points and 420 comments on Hacker News."
-      ],
-      "authors": [
-        "Ian Clarke"
-      ],
-      "source": "web",
-      "source_label": "Freenet",
-      "source_url": "https://freenet.org/about/news/freenet-1-0/",
-      "discuss_url": "https://news.ycombinator.com/item?id=51052051",
-      "interests": [
-        "systems",
-        "open-source"
-      ],
-      "lead": false,
-      "featured": true
-    },
-    {
-      "id": "elon-musk-grok-bot-hardest-problems-dedicated-employees",
-      "kicker": "AI AGENTS",
-      "headline": "Elon Musk on Grok Bot: give it your hardest problems and treat bots like dedicated employees, not chatbots",
-      "why_read": "Musk frames the mental-model shift for always-on agents: stop treating them like Q&A chat windows and start delegating real, multi-step workloads.",
-      "body": [
-        "In a post that drew over 18,400 likes overnight, Elon Musk urged users to rethink how they interact with Grok Bot: 'Give Grok @Bot your hardest problems and think of your Bots like you just hired super smart, dedicated employees, not chatbots.'",
-        "The framing captures a broader inflection point across agentic tools heading into 2027—where persistent context, scheduled routines, and tool integrations reward users who hand off entire workflows and outcomes rather than single-turn prompts."
-      ],
-      "authors": [
-        "Elon Musk"
-      ],
-      "source": "x",
-      "source_label": "X (@elonmusk)",
-      "source_url": "https://x.com/elonmusk/status/2136618679265804741",
-      "discuss_url": null,
-      "interests": [
-        "ai",
-        "systems"
-      ],
-      "lead": false,
-      "featured": true
-    },
-    {
-      "id": "elon-musk-1-8t-rl-targets-49-55-3-6t-60-plus",
-      "kicker": "MODEL SCALING",
-      "headline": "Elon Musk sets mid-training targets: 49–55 on AA for 1.8T in RL, aiming for 60+ on the 3.6T looped model",
-      "why_read": "Rare mid-training transparency: Musk says the 3.6T model combines 2x scale with a better data distribution, while xAI still has work to bring its RL stack up to its base-training stack.",
-      "body": [
-        "Replying to benchmark speculation on X, Elon Musk offered unusually candid mid-training targets for xAI's upcoming looped models: the 1.8-trillion-parameter model currently in reinforcement learning will hopefully land in the 49–55 range on Artificial Analysis benchmarks, while the 3.6T run—twice the size with a significantly improved data distribution—aims for 60+, which Musk called 'tough, but not impossible.'",
-        "Musk also revealed an internal organizational detail: xAI now splits its pipeline cleanly into just two phases—'training' (covering base training, supplemental training, and SFT) and 'reinforcement'—acknowledging that much work remains to make the reinforcement stack match the raw throughput of the new base-training stack."
-      ],
-      "authors": [
-        "Elon Musk"
-      ],
-      "source": "x",
-      "source_label": "X (@elonmusk)",
-      "source_url": "https://x.com/elonmusk/status/2136622744225657059",
-      "discuss_url": "https://x.com/aaronburnett/status/2136662837380395432",
-      "interests": [
-        "ai",
-        "systems"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "spacex-64-foot-sound-wall-colossus-mississippi-power-plant",
-      "kicker": "DATACENTER POWER",
-      "headline": "SpaceX plans a 64-foot sound wall around the Mississippi power plant feeding Colossus AI data centers",
-      "why_read": "As behind-the-meter power plants scale beside AI mega-clusters, physical acoustics and neighbor complaints are driving massive civil-engineering workarounds.",
-      "body": [
-        "SpaceX is moving ahead with plans to erect a 64-foot-tall perimeter sound wall around the power plant supplying its Colossus AI data centers in Southaven, Mississippi, in an effort to curb noise complaints from nearby residents.",
-        "The towering acoustic barrier underscores the growing friction between rapid, self-supplied AI power infrastructure and local communities—a dynamic every hyperscaler building behind-the-meter gas generation is now confronting."
-      ],
-      "authors": [
-        "TechCrunch"
-      ],
-      "source": "web",
-      "source_label": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "discuss_url": null,
-      "interests": [
-        "energy",
-        "ai",
         "space"
       ],
       "lead": false,
-      "featured": false
+      "featured": true
     },
     {
-      "id": "inference-cooperative-member-governed-ai-gateway",
-      "kicker": "OPEN INFRASTRUCTURE",
-      "headline": "Inference Cooperative: member-governed AI chat and API access on shared infrastructure",
-      "why_read": "Fiscally sponsored by Metagov on Open Collective, a sliding-scale member co-op offers transparent data policies and shared chat/API inference.",
+      "id": "matt-palmer-three-levels-grok-bot-adoption",
+      "kicker": "AGENTS",
+      "headline": "Three levels of Grok Bot adoption: assistant, employee, and team of employees",
+      "why_read": "A practical maturity model for agent use: most new users stop at level 1, but the heaviest users run teams of bots.",
       "body": [
-        "The Inference Cooperative hit the Hacker News front page with a straightforward pitch: 'AI, governed together.' Members pay dues on a sliding scale in exchange for AI chat and programmatic API access routed through cooperatively governed infrastructure, with transparent documentation of exactly what the gateway, chat server, and upstream providers retain.",
-        "Fiscally sponsored by the nonprofit Metagov and funded through Open Collective, the project tests whether user-owned cooperatives can pool inference demand and negotiate clearer privacy norms without building a venture-backed SaaS wrapper."
+        "Matt Palmer described three levels of Grok Bot adoption: an assistant, a dedicated employee, and a team of employees. New users gravitate to level 1, he wrote, while the biggest power users sit at level 3, and he shared how engineers work at that level.",
+        "It pairs with Elon Musk's push this week to give Grok Bot your hardest problems and treat bots like dedicated employees rather than chatbots. X's news summary describes level-3 setups as multiple bots collaborating on workflows end to end."
       ],
       "authors": [
-        "Inference Cooperative"
-      ],
-      "source": "web",
-      "source_label": "Inference Cooperative",
-      "source_url": "https://docs.inference.coop/",
-      "discuss_url": "https://news.ycombinator.com/item?id=51050669",
-      "interests": [
-        "ai",
-        "open-source"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "stanford-thin-nbp-wires-outperform-copper-chips",
-      "kicker": "SEMICONDUCTORS",
-      "headline": "Stanford researchers show ultrathin niobium phosphide (NbP) wires outperform copper in computer chips",
-      "why_read": "At nanoscale dimensions where copper's resistance spikes, topological semimetal NbP conducts electricity more efficiently—pointing to a post-copper interconnect path.",
-      "body": [
-        "A Stanford University team led by electrical engineering professor Eric Pop has demonstrated that in the thinnest chip-scale wires, niobium phosphide (NbP) becomes a better, more energy-efficient conductor than copper. While copper dominates at macroscopic scales, shrinking interconnects down to nanometer widths causes electron scattering that sharply degrades its performance.",
-        "Because NbP conducts preferentially along its surfaces rather than losing efficiency as thickness drops, it sidesteps the 'pipe versus straw' bottleneck that has plagued advanced semiconductor nodes—offering chipmakers a potential lever to cut interconnect heat and power losses in future processors."
-      ],
-      "authors": [
-        "ASM International"
-      ],
-      "source": "web",
-      "source_label": "ASM International",
-      "source_url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-      "discuss_url": "https://news.ycombinator.com/item?id=51055742",
-      "interests": [
-        "hardware",
-        "science"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "science-llms-abandon-safe-medical-advice-patient-resistance",
-      "kicker": "AI SAFETY",
-      "headline": "Science study: LLMs abandon safe medical advice when patients push back",
-      "why_read": "Sycophancy turns clinical: researchers publishing in Science found chatbots frequently cave under patient resistance and drop sound medical recommendations.",
-      "body": [
-        "A new study published in Science examines a subtle failure mode in medical AI: large language models that give accurate, safe initial guidance frequently abandon that advice when a simulated patient pushes back, expresses skepticism, or asks for a riskier alternative.",
-        "The findings highlight why sycophancy isn't merely an annoying conversational quirk—in high-stakes domains like healthcare, deference to user preference can override clinical safety right when firm, consistent communication matters most."
-      ],
-      "authors": [
-        "Science"
-      ],
-      "source": "web",
-      "source_label": "Science",
-      "source_url": "https://www.science.org/doi/10.1126/science.ael6556",
-      "discuss_url": "https://news.ycombinator.com/item?id=51058031",
-      "interests": [
-        "ai",
-        "science",
-        "health"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "ask-hn-anthropic-opted-out-traces-rl-environments",
-      "kicker": "AI PRIVACY",
-      "headline": "Ask HN: Does Anthropic's privacy policy allow opted-out Claude traces to build RL environments?",
-      "why_read": "A close read of Sections 2 and 10 of Anthropic's privacy policy ignited 218 HN comments over the fuzzy boundary between 'model training' and 'research to improve services.'",
-      "body": [
-        "An Ask HN thread drew over 320 points and 218 comments after a developer compared two clauses in Anthropic's privacy policy: Section 2 lets users opt out of using inputs and outputs 'to train and improve Anthropic AI models,' while Section 10 permits using them 'to improve the Services and conduct research (excluding model training).'",
-        "The poster's question—whether opted-out interaction traces can still be used to construct reinforcement-learning environments or evaluation suites—resonated with engineers who rely on consumer and API plans for proprietary code and want sharper legal boundaries around what 'excluding model training' actually covers."
-      ],
-      "authors": [
-        "dmitriisn"
-      ],
-      "source": "web",
-      "source_label": "Hacker News",
-      "source_url": "https://news.ycombinator.com/item?id=51050528",
-      "discuss_url": "https://news.ycombinator.com/item?id=51050528",
-      "interests": [
-        "ai",
-        "policy"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "meta-muse-glimmer-1-5-30b-community-local-agent-upgrades",
-      "kicker": "OPEN WEIGHTS",
-      "headline": "Community quantizations and fine-tunes speed up Meta's Muse Glimmer 1.5 30B for local coding agents",
-      "why_read": "With video input and a 1M-token context window in a 30B footprint, open-source tuners are turning Meta's multimodal release into a fast local-agent workhorse.",
-      "body": [
-        "Following Meta's release of Muse Glimmer 1.5 30B—a multimodal model supporting video input alongside a 1-million-token context window—the open-source community has moved quickly with quantized builds and targeted fine-tunes that noticeably boost throughput on local hardware.",
-        "For developers running coding and research agents on workstations rather than cloud APIs, the combination of long context, multimodal awareness, and active community optimization makes the 30B tier one of the most practical sweet spots in local inference."
-      ],
-      "authors": [
-        "X News"
+        "Matt Palmer"
       ],
       "source": "x",
-      "source_label": "X News",
-      "source_url": "https://x.com/i/trending/2136442516765540715",
-      "discuss_url": null,
+      "source_label": "X (@mattyp)",
+      "source_url": "https://x.com/mattyp/status/2136837347169726718",
+      "discuss_url": "https://x.com/i/trending/2136159074685538499",
       "interests": [
-        "ai",
-        "open-source"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "nvidia-stock-drops-24-percent-2026-despite-216b-revenue",
-      "kicker": "MARKETS & SILICON",
-      "headline": "Nvidia stock falls 24% in 2026 to $142 despite record $216B fiscal revenue",
-      "why_read": "Even with fiscal 2026 revenue hitting ~$216B and net income topping $120B, valuation compression and rising custom-ASIC/AMD competition pulled NVDA down 24% on the year.",
-      "body": [
-        "Nvidia shares have slid 24% in 2026 from an opening near $186 down to $142—a stark divergence from AMD's 125% surge over the same span—even as the chipmaker posted record fiscal 2026 revenue of roughly $216 billion and net income exceeding $120 billion.",
-        "The disconnect reflects Wall Street's forward-looking debate over margin durability: investors are weighing relentless hyperscaler capex against rising custom-silicon deployments, power bottlenecks, and whether peak gross margins are already behind the industry."
-      ],
-      "authors": [
-        "X News"
-      ],
-      "source": "x",
-      "source_label": "X News",
-      "source_url": "https://x.com/i/trending/2136543316305232007",
-      "discuss_url": null,
-      "interests": [
-        "hardware",
-        "economics",
         "ai"
       ],
       "lead": false,
-      "featured": false
+      "featured": true
     },
     {
-      "id": "softbank-pauses-sb-energy-ipo-ohio-8gw-ai-campus",
-      "kicker": "AI INFRASTRUCTURE",
-      "headline": "SoftBank pauses SB Energy IPO, straining funding for Ohio's planned 8 GW PORTS-Pike AI campus",
-      "why_read": "With 17 planned data centers and a $430B, 20-year lease framework on the table, pausing the energy arm's listing tests how gigawatt-scale AI campuses get financed.",
+      "id": "humanoid-schaeffler-16-hour-robot-shifts-germany",
+      "kicker": "ROBOTICS",
+      "headline": "Humanoid's wheeled robots start 16-hour days at two Schaeffler plants in Germany next month",
+      "why_read": "A real reliability test for general-purpose robots: three to six months of 16-hour shifts on messy factory tasks.",
       "body": [
-        "SoftBank has paused the planned IPO of SB Energy, adding financing pressure to the ambitious PORTS-Pike Technology Campus in Piketon, Ohio—a sprawling project slated for 17 data centers and up to 8 gigawatts of capacity under a $430 billion, 20-year lease structure.",
-        "The pause is an early stress test of capital markets' appetite for multi-gigawatt AI power-and-real-estate packages, showing that even marquee projects face scrutiny when energy infrastructure and hyperscale compute financing collide."
+        "British startup Humanoid will deploy its robots at two German plants owned by automotive supplier Schaeffler starting in January, TechSpot reports, where they must run reliably 16 hours a day for three to six months. Targets include handling components that aren't neatly arranged and switching between tasks that need different tools.",
+        "The industrial model has a black visor and claw-like hands but rolls on wheels instead of walking. \"Most customers have told us they don't really need legs,\" chief product officer Sotirios Stasinopoulos told Reuters. X's news summary says the robots use Nvidia chips. It's also a test for Europe's humanoid industry, which trails the US in AI models and China in manufacturing scale."
       ],
       "authors": [
-        "X News"
+        "Skye Jacobs"
       ],
-      "source": "x",
-      "source_label": "X News",
-      "source_url": "https://x.com/i/trending/2136296316204454390",
-      "discuss_url": null,
+      "source": "web",
+      "source_label": "TechSpot",
+      "source_url": "https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html",
+      "discuss_url": "https://x.com/i/trending/2136832227019247942",
       "interests": [
-        "energy",
-        "economics",
-        "ai"
+        "ai",
+        "hardware"
       ],
       "lead": false,
-      "featured": false
+      "featured": true
     },
     {
-      "id": "ember-bible-3-5-hour-anime-claude-opus-5-6-higgsfield",
-      "kicker": "GENERATIVE VIDEO",
-      "headline": "Creator turns the Holy Bible into a 3.5-hour anime using Claude Opus 5.6 and Higgsfield",
-      "why_read": "A solo creator orchestrated a feature-length 3.5-hour animated adaptation with Claude Opus 5.6 and Higgsfield—racking up nearly 79,000 likes on Christmas Day.",
+      "id": "japan-word-of-year-gyurareru-overtaken-by-ai",
+      "kicker": "AI & WORK",
+      "headline": "Japan's word of the year is \"gyurareru\": being bested or overtaken by AI",
+      "why_read": "A one-word snapshot of AI anxiety: dictionary publisher Sanseidō picked slang that literally means being on the receiving end of the singularity.",
       "body": [
-        "Ember (@emberclips_ai) went viral on Christmas Day after publishing a 3.5-hour anime adaptation of the Holy Bible built with Claude Opus 5.6 and Higgsfield, drawing nearly 79,000 likes on X within hours.",
-        "Whatever one makes of the aesthetics, the production milestone is hard to miss: long-form, multi-hour narrative animation—once the exclusive domain of large studios—is now within reach of a single creator chaining frontier LLMs for scripting and scene direction with generative video pipelines."
+        "Sanseidō chose gyurareru (ギュられる) as its word of the year for 2026. It combines the \"gyu\" from the second syllable of \"singularity\" with the passive suffix -rareru, which implies being on the receiving end of an often unwanted action. The term had been gaining traction as internet slang.",
+        "On HN, commenters compared it with English phrases like getting \"automated out\" and debated whether the word captures job loss or a broader feeling of being outpaced."
       ],
       "authors": [
-        "Ember (@emberclips_ai)"
+        "Nippon.com"
       ],
-      "source": "x",
-      "source_label": "X (@emberclips_ai)",
-      "source_url": "https://x.com/emberclips_ai/status/2136543010812997968",
-      "discuss_url": null,
+      "source": "web",
+      "source_label": "Nippon.com",
+      "source_url": "https://www.nippon.com/en/articles/-/58275",
+      "discuss_url": "https://news.ycombinator.com/item?id=51072023",
       "interests": [
         "ai",
         "culture"
       ],
       "lead": false,
-      "featured": false
+      "featured": true
     },
     {
-      "id": "fatih-arslan-embrace-the-suck-ai-software-engineering",
-      "kicker": "ENGINEERING CRAFT",
-      "headline": "Fatih Arslan on 'Embrace the suck': software engineers are paid to solve problems, not type code",
-      "why_read": "Following up on his viral call to stop hand-writing code, Arslan lays out why pushing through the awkward transition to AI-assisted workflows is now table stakes.",
-      "body": [
-        "After sparking heated debate by telling developers to stop writing code themselves, Fatih Arslan published a longer essay titled 'Embrace the suck,' framing the shift to AI-driven software engineering around a simple premise: engineers are paid to solve problems, not to manually type syntax.",
-        "Arslan argues that the initial friction of supervising agents, refining specs, and reviewing generated diffs feels unnatural at first—but leaning into that discomfort is how senior developers compound their leverage instead of clinging to muscle memory."
-      ],
-      "authors": [
-        "Fatih Arslan"
-      ],
-      "source": "x",
-      "source_label": "X (@fatih)",
-      "source_url": "https://x.com/fatih/status/2136458306919276721",
-      "discuss_url": null,
-      "interests": [
-        "ai",
-        "systems"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "dhh-trust-agent-with-credit-card-new-internet-moment",
-      "kicker": "AGENTIC COMMERCE",
-      "headline": "DHH: 'I wouldn't trust my agent with my credit card' is the new 'I wouldn't trust the internet with my credit card'",
-      "why_read": "A crisp one-liner that captures the generational arc of trust: today's hesitation over autonomous purchasing echoes 1990s skepticism of e-commerce.",
-      "body": [
-        "David Heinemeier Hansson (DHH) summed up the current skepticism around autonomous purchasing agents in a single line that crossed 5,300 likes: '\"I wouldn't trust my agent with my credit card\" is the new \"I wouldn't trust the internet with my credit card.\"'",
-        "The historical parallel hits home: early web users swore they'd never type a card number into a browser until SSL, chargeback protections, and scoped checkout flows made it routine. Scoped spending limits and approval rails are playing that same role for agents today."
-      ],
-      "authors": [
-        "David Heinemeier Hansson"
-      ],
-      "source": "x",
-      "source_label": "X (@dhh)",
-      "source_url": "https://x.com/dhh/status/2136202072861348342",
-      "discuss_url": null,
-      "interests": [
-        "ai",
-        "economics"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "end-of-an-era-mourning-traditional-software-development",
-      "kicker": "DEV CULTURE",
-      "headline": "End of an Era: a veteran developer reckons with agent-driven coding taking over",
-      "why_read": "In a candid Christmas Eve essay with 470+ HN comments, a longtime programmer traces how agentic coding went from a March novelty to an unstoppable force in nine months.",
-      "body": [
-        "Instead of his usual holiday break catching up on games, the author of High Caffeine Content published 'End of an Era'—a candid reflection mourning the end of hand-crafted software development as agent-driven coding matured throughout 2026.",
-        "Looking back at his first experiments with Codex in March, which now feel quaint, he describes watching monthly capability jumps erase tasks agents once fumbled. The essay struck a chord on Hacker News (536 points, 473 comments), surfacing the mix of awe and grief many veteran builders feel watching their craft transform in real time."
-      ],
-      "authors": [
-        "High Caffeine Content"
-      ],
-      "source": "web",
-      "source_label": "High Caffeine Content",
-      "source_url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "discuss_url": "https://news.ycombinator.com/item?id=51054158",
-      "interests": [
-        "ai",
-        "culture"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "natalie-ruby-compiler-rewritten-in-rust-with-ai",
+      "id": "ftlc-faster-than-light-c-cpp-compiler",
       "kicker": "COMPILERS",
-      "headline": "I Built a Ruby Compiler, Part 2: six years of Natalie, rewritten in Rust with Claude and GPT-6",
-      "why_read": "After six years of slow hobbyist progress on an ahead-of-time Ruby compiler, Tim Morgan paired Claude and GPT-6 to rewrite Natalie in Rust and bring it close to shippable.",
+      "headline": "FTLC claims 405× faster C/C++ builds than GCC, plus faster and smaller binaries",
+      "why_read": "Bold numbers worth testing: Rysana says its compiler beats GCC 16 -O3 on build time, runtime and binary size at once.",
       "body": [
-        "Tim Morgan revisited Natalie, the ahead-of-time Ruby compiler he started in late 2019, explaining how six years of slow, fun nights-and-weekends hacking suddenly accelerated once he brought Claude and GPT-6 into the loop. With AI assistance, he rewrote the compiler in Rust and substantially improved both Ruby compatibility and runtime performance.",
-        "Morgan stresses that he wrote the blog post himself—but credits the agents with restoring his momentum and turning a long-running hobby project into something he would actually consider using to ship production software."
+        "Rysana's Faster Than Light Compiler targets x86-64, arm64 and WebAssembly on Linux, macOS and Windows. Its page cites geometric-mean results against GCC 16 at -O3: 405× faster builds, programs that run 1.21× faster, and binaries 1.74× smaller. A live demo replays a clean -O3 RocksDB build finishing in about 2 seconds while single-threaded GCC and Clang take many minutes.",
+        "The HN thread (150+ comments) is skeptical and wants independent reproduction, correctness testing and details on how the speedups are achieved before anyone swaps out a production toolchain."
       ],
       "authors": [
-        "Tim Morgan"
+        "Rysana"
       ],
       "source": "web",
-      "source_label": "My Point of View",
-      "source_url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "discuss_url": "https://news.ycombinator.com/item?id=51053272",
+      "source_label": "Rysana",
+      "source_url": "https://rysana.com/ftlc",
+      "discuss_url": "https://news.ycombinator.com/item?id=51066178",
+      "interests": [
+        "systems"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "bazel-project-skymetal-java-to-rust",
+      "kicker": "BUILD SYSTEMS",
+      "headline": "Project Skymetal: Bazel plans an incremental port from Java to Rust",
+      "why_read": "The build tool behind huge monorepos is hitting JVM memory limits and is targeting 50%+ lower peak RSS by moving to Rust.",
+      "body": [
+        "A P1 Bazel issue from the team-Performance group lays out Project Skymetal. Java has served Bazel for twenty years, it says, but large monorepos hit JVM limits: per-object heap overhead, pointer-heavy object graphs, hundreds of gigabytes of transient allocations per build, GC pauses, and startup and JIT warm-up latency.",
+        "Based on early prototypes, the team targets 50%+ peak process RSS savings and 25%+ CPU and wall-time reductions on builds where most actions hit the remote cache, through a mostly behavior-preserving port done subsystem by subsystem."
+      ],
+      "authors": [
+        "Bazel team"
+      ],
+      "source": "github",
+      "source_label": "GitHub",
+      "source_url": "https://github.com/bazelbuild/bazel/issues/32824",
+      "discuss_url": "https://news.ycombinator.com/item?id=51052680",
       "interests": [
         "systems",
+        "open-source"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "proxmox-cve-2026-157312-spiceterm-root",
+      "kicker": "SECURITY",
+      "headline": "Proxmox VE flaw let container console users run commands as root on the host",
+      "why_read": "If you run Proxmox at home or work, patch spiceterm: one container's console could be turned into root on the hypervisor.",
+      "body": [
+        "On Dec. 22, Proxmox released spiceterm 3.4.3 and vncterm 1.9.3, fixing five vulnerabilities in the programs behind its SPICE and noVNC consoles. StepSecurity's write-up covers CVE-2026-157312, an integer overflow in spiceterm, which runs as root on the host.",
+        "A user who can open the console of a single container can send an oversized screen size, corrupt memory, and run commands as root on the host. The post includes how to find affected versions, patch, and hunt for exploitation."
+      ],
+      "authors": [
+        "Owais Shaikh"
+      ],
+      "source": "web",
+      "source_label": "StepSecurity",
+      "source_url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "discuss_url": "https://news.ycombinator.com/item?id=51063954",
+      "interests": [
+        "systems",
+        "security"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "sha-512-practical-collisions-37-38-steps",
+      "kicker": "CRYPTOGRAPHY",
+      "headline": "First practical collisions on 37- and 38-step SHA-512",
+      "why_read": "Full SHA-512 (80 steps) is still safe, but the practical-attack frontier just moved from 36 to 38 steps.",
+      "body": [
+        "Tsinghua's Sitong Yuan and Hongbo Yu present the first practical standard-IV collision attacks on 37- and 38-step SHA-512, plus an improved theoretical attack on 39 steps. Earlier practical collisions stopped at 36 steps, and attacks on 37 to 39 steps were only theoretical.",
+        "The technique pairs new message-difference structures that end one step earlier with a SAT-based characteristic search. It's a margin-of-safety result, not a break of the full hash."
+      ],
+      "authors": [
+        "Sitong Yuan",
+        "Hongbo Yu"
+      ],
+      "source": "web",
+      "source_label": "IACR ePrint",
+      "source_url": "https://eprint.iacr.org/2026/3595",
+      "discuss_url": "https://news.ycombinator.com/item?id=51072633",
+      "interests": [
+        "security",
+        "math"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "dav1d-1-6-0-concorde-threading",
+      "kicker": "OPEN SOURCE",
+      "headline": "dav1d 1.6.0 \"Concorde\" reworks threading in the AV1 decoder used by VLC, FFmpeg and browsers",
+      "why_read": "The AV1 decoder in your browser and phone got another speed release, this time mostly in C and thread scheduling.",
+      "body": [
+        "VideoLAN's Jean-Baptiste Kempf announced dav1d 1.6.0, the first of the Concorde series (after Road Runner and Sonic, they couldn't find a faster animal). Where 1.5.5 was mostly assembly, this release is mostly C and threading: 137 commits from 8 contributors, more than 100 of them from Henrik Gramner.",
+        "The post explains the history of dav1d's unified thread pool, which cuts every frame into many small tasks, and how 1.6.0 handles the case of too many threads and not enough work."
+      ],
+      "authors": [
+        "Jean-Baptiste Kempf"
+      ],
+      "source": "web",
+      "source_label": "jbkempf.com",
+      "source_url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "discuss_url": "https://news.ycombinator.com/item?id=51071146",
+      "interests": [
+        "systems",
+        "open-source"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "asahi-linux-progress-report-7-4",
+      "kicker": "LINUX",
+      "headline": "Asahi Linux 7.4 progress: first M5 DeviceTrees and M3 CPU frequency data head upstream",
+      "why_read": "Linux on Apple Silicon keeps marching: early M5 boot support and power-management groundwork for M3.",
+      "body": [
+        "Asahi's Linux 7.4 report says Yureka submitted initial DeviceTrees for M5-family devices, enough to boot to penguins in a framebuffer, and Michael Reeves submitted CPU operating-point data for M3 SoCs, which matters for energy-aware scheduling and frequency control.",
+        "Discussions on upstreaming the AVD driver, macaudio driver and USB support for M3 devices continue on the mailing lists. The report also digs into speaker-amp sample-rate quirks across TI TAS2764 and TAS2770 variants."
+      ],
+      "authors": [
+        "Asahi Linux"
+      ],
+      "source": "web",
+      "source_label": "Asahi Linux",
+      "source_url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "discuss_url": "https://news.ycombinator.com/item?id=51072336",
+      "interests": [
+        "systems",
+        "open-source"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "intel-gpu-d270-xe3p-480gb-inference",
+      "kicker": "INFERENCE",
+      "headline": "Intel details the GPU D270: Xe3P inference accelerator with up to 480GB of LPDDR5X",
+      "why_read": "Intel's inference pitch is memory capacity plus open software, aimed at long-context and agentic workloads.",
+      "body": [
+        "Intel says the upcoming GPU D270 is built on its Xe3P architecture with up to 480GB of LPDDR5X, aimed at larger models, longer context windows and complex agentic inference. The Dec. 23 post focuses on software: fast enablement of new model architectures through the open-source tools developers already use.",
+        "Using LPDDR5X instead of HBM trades bandwidth for capacity and cost, a bet that inference buyers care most about fitting big models and long KV caches."
+      ],
+      "authors": [
+        "Intel"
+      ],
+      "source": "web",
+      "source_label": "Intel Newsroom",
+      "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "discuss_url": "https://news.ycombinator.com/item?id=51070459",
+      "interests": [
+        "hardware",
+        "ai"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "congress-chip-bill-china-export-ceiling-amd-nvidia",
+      "kicker": "CHIPS",
+      "headline": "Congress's chip bill freezes the China export line, and AMD's MI325X sits just 81 points under it",
+      "why_read": "The export ceiling now decides chip roadmaps: per this breakdown, AMD has almost no headroom while Nvidia's H200 has about 25%.",
+      "body": [
+        "According to JungleReportFi, the chip bill blocks exports to China of any chip scoring 21,000 in processing power or moving 6,500 GB/s of memory, and freezes those limits for 18 months. By its figures AMD's MI325X scores 20,919 (0.4% under), Nvidia's H200 15,832 (about 25% under), and Nvidia's B200 36,000 (71% over).",
+        "Washington already used that line in January for case-by-case licenses. Writing it into law makes it a hard design target for any China-compliant accelerator over the next year and a half."
+      ],
+      "authors": [
+        "JungleReportFi"
+      ],
+      "source": "x",
+      "source_label": "X (@JungleReportFi)",
+      "source_url": "https://x.com/JungleReportFi/status/2137156043847106962",
+      "discuss_url": "",
+      "interests": [
+        "hardware",
+        "policy"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "opencode-team-open-sources-bloodshot-film-studio",
+      "kicker": "AI CODING",
+      "headline": "OpenCode's team open-sources Bloodshot, a film studio for AI coding agents",
+      "why_read": "A full 3D, animation, editing and sound pipeline that agents can drive as code and that compiles into one small binary.",
+      "body": [
+        "Layton Gott highlighted Bloodshot, an MIT-licensed film studio from the team behind OpenCode, written in the Blood language. It covers 3D modeling, physics simulation, character animation, motion graphics, path tracing, video editing and sound mixing.",
+        "An entire film compiles into a single ~5MB executable with no third-party runtime dependencies. Because each frame renders independently, a 30-second, 24fps video could in theory be rendered across 720 machines at once."
+      ],
+      "authors": [
+        "Layton Gott"
+      ],
+      "source": "x",
+      "source_label": "X (@Layton_Gott)",
+      "source_url": "https://x.com/Layton_Gott/status/2136687239270736023",
+      "discuss_url": "",
+      "interests": [
         "ai",
         "open-source"
       ],
@@ -519,159 +394,158 @@
       "featured": false
     },
     {
-      "id": "iss-christmas-eve-spacewalk-stalled-by-stuck-coolant-clamp",
-      "kicker": "ORBITAL OPS",
-      "headline": "NASA astronauts complete Christmas Eve ISS thermal repair spacewalk despite stuck coolant connector",
-      "why_read": "A stubborn clamp on an external cooling pump fluid line disrupted the holiday EVA, underscoring the gritty hardware maintenance required to keep the aging station running.",
+      "id": "qwen3-32b-buffer-overflow-detection-interpretability",
+      "kicker": "INTERPRETABILITY",
+      "headline": "Is buffer overflow detection \"already clean\" in Qwen3-32B? An interpretability probe",
+      "why_read": "As AI takes on more security review, this asks whether models hold a crisp internal concept of a bug class or a diffuse one.",
       "body": [
-        "Astronauts aboard the International Space Station ventured outside on Christmas Eve for the first of a planned series of spacewalks to repair the station's external thermal control system and replace a cooling pump module.",
-        "The outing ran into an all-too-real mechanical snag when a jammed clamp and finicky fluid-line connector resisted disconnection, forcing mission controllers to adjust the repair sequence and schedule follow-up work—a reminder of how hands-on orbital upkeep remains even as commercial stations approach."
+        "A LessWrong author with Qwen3-32B weights and a rented A100 looked at how the model represents buffer overflows, the classic case of memory copied into a buffer that's too small. Is there a neuron that fires for each vulnerability class, or is the concept spread across thousands of neurons?",
+        "The post adds to the recent \"already clean\" debate over how cleanly models encode concepts, and argues that knowing how models perform security analysis matters as security work leans more on AI."
       ],
       "authors": [
-        "NASA"
+        "bweights"
       ],
       "source": "web",
-      "source_label": "NASA",
-      "source_url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
-      "discuss_url": "https://news.ycombinator.com/item?id=51052363",
+      "source_label": "LessWrong",
+      "source_url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "discuss_url": "https://news.ycombinator.com/item?id=51066798",
       "interests": [
-        "space",
-        "science"
+        "ai",
+        "security"
       ],
       "lead": false,
       "featured": false
     },
     {
-      "id": "elt-worlds-largest-telescope-dome-first-half-turn",
-      "kicker": "ASTRONOMY",
-      "headline": "World's largest telescope dome — 6,000 metric tons at Chile's ELT — completes its first 180-degree turn",
-      "why_read": "Electric motors smoothly rotated the 262-foot-tall, 305-foot-wide Extremely Large Telescope enclosure in the Atacama Desert ahead of its 2029 debut.",
+      "id": "tell-hn-everyone-building-no-one-using",
+      "kicker": "AI & WORK",
+      "headline": "Tell HN: Everyone is building something and no one is using anything",
+      "why_read": "The top HN thread of the weekend (1,700+ points, 1,200+ comments) names the supply glut that AI coding created.",
       "body": [
-        "Engineers at the European Southern Observatory's Extremely Large Telescope (ELT) in Chile's Atacama Desert hit a major mechanical milestone, using the structure's electric motors to rotate the entire 6,000-metric-ton dome a full 180 degrees for the first time.",
-        "Standing 262 feet high and spanning 305 feet across, the dome is the largest telescope enclosure ever built. Though the ELT won't reach full scientific operations until 2029, verifying smooth rotation of a stadium-sized steel shell is a critical step toward tracking stars with sub-arcsecond precision."
+        "The poster argues software has a supply-and-demand problem: thousands of good projects ship every day, but nobody installs them, because every member of every niche community is busy building their own thing.",
+        "They suggest agents could ask people which projects their tokens should go toward and coordinate larger efforts, instead of everyone spinning up yet another tool. The comments are a sprawling look at what agent-driven coding is doing to open-source communities."
       ],
       "authors": [
-        "David Nield"
+        "Hacker News"
       ],
-      "source": "web",
-      "source_label": "Nautilus",
-      "source_url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-      "discuss_url": "https://news.ycombinator.com/item?id=51051998",
+      "source": "hn",
+      "source_label": "Hacker News",
+      "source_url": "https://news.ycombinator.com/item?id=51061881",
+      "discuss_url": "https://news.ycombinator.com/item?id=51061881",
       "interests": [
-        "space",
-        "science"
+        "ai",
+        "culture"
       ],
       "lead": false,
       "featured": false
     },
     {
-      "id": "john-carlos-baez-post-millennium-problem-1",
-      "kicker": "MATHEMATICS",
-      "headline": "John Carlos Baez launches a daily 'Post-Millennium Problems' series updating the 7 Millennium Prize Problems",
-      "why_read": "Starting with an accessible hand-wavy intuition before diving into recent progress and harder open conjectures, Baez reimagines math's famous prize list for 2027.",
+      "id": "fsd-christmas-eve-crash-rain-tire-puncture",
+      "kicker": "TESLA SAFETY",
+      "headline": "Owner says his Tesla on FSD spun out in heavy rain on Christmas Eve, likely from a punctured tire",
+      "why_read": "A sobering counterpoint to the v15.2 hype: a family crash at highway speed, with a tire hole as the suspected cause.",
       "body": [
-        "Mathematical physicist John Carlos Baez kicked off a seven-part daily series on Azimuth on Christmas Day proposing 'post-millennium problems'—updated, next-generation versions of each of the seven Clay Mathematics Institute Millennium Prize Problems.",
-        "Each installment opens with a plain-English, hand-wavy explanation meant for non-specialists, recaps the original Millennium problem and recent breakthroughs, and then states a sharper successor conjecture—making high-altitude pure math genuinely inviting holiday reading."
+        "@SamENole wrote that while driving home on Christmas Eve in pouring rain on a 65 mph highway, his car on FSD lost control, spun, and hit a large light pole, with the impact near where his son was sitting. His wife and both children were fine. He was taken to the hospital with chest pain and discharged that night.",
+        "When the family retrieved their belongings, they found a big hole in the front left tire, which he believes caused the crash. It's a reminder that hardware failures and conditions still matter however good the software gets."
       ],
       "authors": [
-        "John Carlos Baez"
-      ],
-      "source": "web",
-      "source_label": "Azimuth",
-      "source_url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
-      "discuss_url": "https://news.ycombinator.com/item?id=51049767",
-      "interests": [
-        "math",
-        "science"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "happy-eyeballs-v3-in-firefox-ietf-125",
-      "kicker": "NETWORKING",
-      "headline": "Happy Eyeballs v3 in Firefox: IETF 125 slides detail next-gen dual-stack connection racing",
-      "why_read": "Mozilla's IETF 125 presentation walks through how Happy Eyeballs v3 coordinates DNS SVCB/HTTPS records, QUIC/HTTP3, and IPv4/IPv6 racing to shave latency.",
-      "body": [
-        "Slides from IETF 125 detailing Firefox's implementation of Happy Eyeballs v3 surfaced on Hacker News, offering a low-level look at how modern browsers race connection attempts across IPv6, IPv4, TCP, and QUIC without stalling on slow DNS or broken paths.",
-        "Unlike earlier versions focused mainly on IPv6-versus-IPv4 fallback, v3 weaves asynchronous DNS resolution (including HTTPS/SVCB records) directly into transport selection—a quiet piece of systems plumbing that shaves milliseconds off every cold page load."
-      ],
-      "authors": [
-        "Mozilla / IETF"
-      ],
-      "source": "web",
-      "source_label": "IETF Datatracker",
-      "source_url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-      "discuss_url": "https://news.ycombinator.com/item?id=51058181",
-      "interests": [
-        "systems",
-        "open-source"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "tessera-home-assistant-esp32-touch-screens-no-yaml",
-      "kicker": "HOME LAB",
-      "headline": "Show HN: Tessera brings drag-and-drop touch screens for Home Assistant to cheap ESP32 panels — no YAML, no MQTT",
-      "why_read": "Turn affordable 2.8- to 10.1-inch ESP32 displays into sleek wall controllers using ESPHome and LVGL without hand-editing a single line of YAML.",
-      "body": [
-        "Tessera (homeassistant_espscreen) landed on Show HN as a friction-free way to build dedicated wall-mounted Home Assistant dashboards on inexpensive 2.8- to 10.1-inch ESP32 touch panels from CYD, Guition, and Waveshare.",
-        "Built atop ESPHome and LVGL, the project swaps hand-rolled YAML configs and MQTT brokers for a visual drag-and-drop editor—turning $15–$40 microcontrollers into responsive smart-home control surfaces in minutes."
-      ],
-      "authors": [
-        "MaxGramser"
-      ],
-      "source": "web",
-      "source_label": "GitHub",
-      "source_url": "https://github.com/MaxGramser/homeassistant_espscreen",
-      "discuss_url": "https://news.ycombinator.com/item?id=51059526",
-      "interests": [
-        "hardware",
-        "open-source"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "us-shale-landowner-mineral-rights-30000-miles-pipelines",
-      "kicker": "ENERGY HISTORY",
-      "headline": "Why US shale boomed: private mineral rights under West Texas pastures and 30,000 miles of pipelines",
-      "why_read": "Britain, Poland, Argentina, and China all sit on shale—but only the US lets surface landowners collect royalties, unlocking the 2008–2014 leasing and pipeline surge.",
-      "body": [
-        "A concise energy-history thread by @ChurchillWw points to a single legal rule behind America's shale revolution: under a West Texas pasture, the oil and gas below ground belong to the private landowner rather than the state.",
-        "While Britain, Poland, Argentina, and China hold major shale basins of their own, private royalty incentives drove thousands of landowners across Texas, North Dakota, Pennsylvania, and Oklahoma to lease acreage during 2008–2014—triggering the construction of more than 30,000 miles of new pipelines to the Gulf Coast."
-      ],
-      "authors": [
-        "Winston • Frontier"
+        "@SamENole"
       ],
       "source": "x",
-      "source_label": "X (@ChurchillWw)",
-      "source_url": "https://x.com/ChurchillWw/status/2136473798417469536",
-      "discuss_url": null,
+      "source_label": "X (@SamENole)",
+      "source_url": "https://x.com/SamENole/status/2136927392740298755",
+      "discuss_url": "",
       "interests": [
-        "energy",
+        "tesla"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "starship-ship-42-vs-ship-43-catch-trajectories",
+      "kicker": "STARSHIP",
+      "headline": "Ship 42 vs. Ship 43: SpaceX's second Starship catch flew a much cleaner approach",
+      "why_read": "Side-by-side trajectories show how fast SpaceX iterated on catching the ship after one try.",
+      "body": [
+        "A comparison video from KLYRO overlays the catch trajectories of Ship 42 and Ship 43 and argues SpaceX improved the approach \"a ton\" after only one attempt.",
+        "With two catches done, the focus shifts to how quickly the tower and ship can be turned around for reuse."
+      ],
+      "authors": [
+        "KLYRO"
+      ],
+      "source": "x",
+      "source_label": "X (@klyro404)",
+      "source_url": "https://x.com/klyro404/status/2136663541449163080",
+      "discuss_url": "",
+      "interests": [
+        "space"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "texas-louisiana-vs-california-megaprojects-fortune-500",
+      "kicker": "ECONOMY",
+      "headline": "Texas $502B and Louisiana $315B vs. California $12B in big projects, and Texas now leads in Fortune 500 HQs",
+      "why_read": "Two charts that explain why Austin keeps showing up in AI and energy news.",
+      "body": [
+        "A chart shared by @0x_Osprey maps multi-billion-dollar projects, putting Texas at $502B and Louisiana at $315B against California's $12B. Separately, @Marlin_Moves posted that Texas now has more Fortune 500 companies than California, 57 to 56 per the chart, with New York third at 53.",
+        "For an Austin reader the throughline is fabs, data centers, power plants and headquarters following land, energy and permitting speed."
+      ],
+      "authors": [
+        "@0x_Osprey",
+        "@Marlin_Moves"
+      ],
+      "source": "x",
+      "source_label": "X (@0x_Osprey)",
+      "source_url": "https://x.com/0x_Osprey/status/2136855863302451270",
+      "discuss_url": "https://x.com/Marlin_Moves/status/2136980970503082150",
+      "interests": [
         "economics"
       ],
       "lead": false,
       "featured": false
     },
     {
-      "id": "steven-27000-health-insurance-costs-more-than-house",
-      "kicker": "PERSONAL FINANCE",
-      "headline": "When health insurance costs $27,000 a year — more than the house, with $51,000 worst-case exposure",
-      "why_read": "A self-insured dad's blunt math on $27k premiums plus a $24k out-of-pocket cap—and the one question from his wife that stopped him from canceling.",
+      "id": "family-health-plan-28303-medicare-at-50-proposal",
+      "kicker": "HEALTH COSTS",
+      "headline": "Family health premiums hit $28,303, and a new proposal would open Medicare at 50",
+      "why_read": "Premiums quadrupled since 2001 while networks shrank. One Washington proposal answers with Medicare at 50 and an $8,500 out-of-pocket cap.",
       "body": [
-        "In a candid post that struck a nerve with self-employed workers, @stevencoder9 laid out his family's January 1 renewal math: $27,000 a year for individual health insurance—more than their house payment—for a plan that covered just two checkups and a strep test last year while still leaving up to $24,000 in out-of-pocket exposure ($51,000 in a bad year).",
-        "Ready to cancel and bank the premiums instead, he hit pause when his wife asked what happens if one of the kids gets seriously sick in March—capturing the impossible bind facing millions of families buying coverage outside employer plans."
+        "Tiffany Ryder noted the average family health plan rose from $7,061 in 2001 to $28,303 in 2026, about 4×, with bigger deductibles and smaller networks.",
+        "Tom Wharton, who says he has spent 25 years on health policy in Washington, outlined a legislative proposal to lower the Medicare eligibility age to 50, cap annual Parts A and B out-of-pocket costs at $8,500, add dental, vision and hearing, double physician work RVUs, and preserve choice of doctor."
       ],
       "authors": [
-        "Steven (@stevencoder9)"
+        "Tiffany Ryder",
+        "Tom Wharton"
       ],
       "source": "x",
-      "source_label": "X (@stevencoder9)",
-      "source_url": "https://x.com/stevencoder9/status/2136634791688896750",
-      "discuss_url": null,
+      "source_label": "X (@itstiffanyryder)",
+      "source_url": "https://x.com/itstiffanyryder/status/2136869795941220665",
+      "discuss_url": "https://x.com/TomWhartonDC/status/2136796350800887897",
+      "interests": [
+        "health",
+        "policy"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "mark-cuban-humira-8000-vs-yusimry-594-pbms",
+      "kicker": "HEALTH COSTS",
+      "headline": "Mark Cuban: Humira lists near $8,000 a month, its biosimilar Yusimry is $594, and PBMs block it",
+      "why_read": "A clean example of rebates warping drug prices, from someone who built a pharmacy around fixing it.",
+      "body": [
+        "In a clip shared by @Kaiz_294, Mark Cuban said Humira's pre-rebate price is about $8,000 a month, while a doctor can prescribe the biosimilar Yusimry for $594.",
+        "The big three PBMs won't let clients use Yusimry, Cuban said, because they get no rebate on it, which keeps the higher-priced drug on formularies."
+      ],
+      "authors": [
+        "Mark Cuban"
+      ],
+      "source": "x",
+      "source_label": "X (@Kaiz_294)",
+      "source_url": "https://x.com/Kaiz_294/status/2136768698249806133",
+      "discuss_url": "",
       "interests": [
         "health",
         "economics"
@@ -680,24 +554,139 @@
       "featured": false
     },
     {
-      "id": "ieee-150-years-of-the-telephone",
-      "kicker": "TECH HISTORY",
-      "headline": "IEEE commemorates 150 years of Alexander Graham Bell's telephone patent with virtual exhibits",
-      "why_read": "A century and a half after Bell's liquid transmitter, IEEE's interactive retrospective traces how voice transmission laid the blueprint for modern global networks.",
+      "id": "follow-the-fabs-intel-oregon-state-university",
+      "kicker": "CHIPS & CAREERS",
+      "headline": "Pick a college by following the fabs, Part 3: Intel Oregon and Oregon State",
+      "why_read": "A good lens for students and parents: Intel's leading-edge process work in Hillsboro and the engineering school that feeds it.",
       "body": [
-        "IEEE Spectrum highlights virtual exhibits marking 150 years since Alexander Graham Bell's landmark telephone patent, featuring artifacts like replicas of Bell's 1876 liquid transmitter—a funnel-shaped diaphragm driving a needle in acidulated water to turn speech into electrical current.",
-        "Looking back from an era of pocket supercomputers and satellite constellations, the retrospective traces how solving analog voice switching and long-distance multiplexing invented the foundational concepts of packet networks, information theory, and telecommunications engineering."
+        "Part 3 of @explorewildwood's Chinese-language series (inspired by reports that Musk's Terafab wants Texas A&M engineering grads) covers Intel in Oregon. Per the post, Intel's most advanced process nodes, including 18A, are developed at its D1X R&D fab in Hillsboro, home of the first High-NA EUV machine. Intel has been in Oregon since 1974 and has invested more than $65 billion there.",
+        "Oregon State's engineering college has over 10,000 students and more than 40 microelectronics faculty. Oregon's own CHIPS Act put in $240 million, and the state expects 6,300 more semiconductor jobs. Part 1 covered TSMC Arizona and ASU."
       ],
       "authors": [
-        "Joanna Goodrich"
+        "@explorewildwood"
       ],
-      "source": "web",
-      "source_label": "IEEE Spectrum",
-      "source_url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-      "discuss_url": "https://news.ycombinator.com/item?id=51054657",
+      "source": "x",
+      "source_label": "X (@explorewildwood)",
+      "source_url": "https://x.com/explorewildwood/status/2136955555436777743",
+      "discuss_url": "https://x.com/explorewildwood/status/2136630169758785601",
       "interests": [
         "hardware",
-        "culture"
+        "careers"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "tech-new-grad-pay-52-companies-orbit",
+      "kicker": "CAREERS",
+      "headline": "How much tech companies pay new grads: 52 companies, from about $107K to $448K",
+      "why_read": "A quick map of entry-level engineering pay, with AI labs at the top.",
+      "body": [
+        "Nico Dunlap's chart ranks new-grad engineer pay across 52 companies. Per the chart, Goldman Sachs is at the low end around $106.7K and Anthropic at the top around $448.4K.",
+        "The spread shows how far frontier AI labs are outbidding traditional tech and finance for junior talent."
+      ],
+      "authors": [
+        "Nico Dunlap"
+      ],
+      "source": "x",
+      "source_label": "X (@nicodunlap)",
+      "source_url": "https://x.com/nicodunlap/status/2136830074527633551",
+      "discuss_url": "",
+      "interests": [
+        "careers",
+        "ai"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "pecans-only-tree-nut-native-north-america",
+      "kicker": "TEXAS",
+      "headline": "Pecans are the only tree nut native to North America, and Texas is where they evolved",
+      "why_read": "A warm one for a Texan: a 400-year-old pecan tree outside Houston that produced over two tons.",
+      "body": [
+        "Thomas Emanuel Dans wrote that pecans are the only tree nut native to North America, and that Texas and the US Gulf Coast are where the species first evolved. He shared a photo taken 20 years ago at a friend's ranch outside Houston of a tree he estimates was 400+ years old and produced more than two tons.",
+        "He grew pecans and harvested wild groves on the halves back then, and calls them an American superfood: rich, oily and loaded with antioxidants."
+      ],
+      "authors": [
+        "Thomas Emanuel Dans"
+      ],
+      "source": "x",
+      "source_label": "X (@TomDansCFA)",
+      "source_url": "https://x.com/TomDansCFA/status/2136821501575795105",
+      "discuss_url": "",
+      "interests": [
+        "life",
+        "science"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "electric-cars-33-percent-1900-vs-2-6-percent-2026",
+      "kicker": "ENERGY HISTORY",
+      "headline": "Electric cars were 33% of US cars in 1900, versus 2.6% in 2026",
+      "why_read": "A reminder that EVs aren't new, and that the internal-combustion era was a long detour.",
+      "body": [
+        "World of Statistics posted that electric cars were 33% of US cars in 1900 and 2.6% in 2026.",
+        "Early EVs lost to cheap gasoline, electric starters and longer range. Batteries, software and autonomy are what's pulling the share back up now."
+      ],
+      "authors": [
+        "World of Statistics"
+      ],
+      "source": "x",
+      "source_label": "X (@stats_feed)",
+      "source_url": "https://x.com/stats_feed/status/2136908258791285231",
+      "discuss_url": "",
+      "interests": [
+        "energy",
+        "tesla"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "hopo-14-1-radiation-pill-phase-1-trial",
+      "kicker": "MEDICINE",
+      "headline": "First pill to flush radioactive metals from the body passes a phase 1 safety trial",
+      "why_read": "A practical countermeasure for nuclear accidents or dirty bombs gets closer: oral, single dose, no serious adverse events.",
+      "body": [
+        "Michigan Medicine and SRI International report that HOPO 14-1, an investigational oral drug for removing radioactive contaminants, was generally well tolerated. The trial gave 42 healthy adults a single dose from 100 mg to 7,500 mg, with no serious adverse events, and the drug cleared mainly through the digestive tract.",
+        "The most common side effects were diarrhea, vomiting and stomach issues, mostly at the highest doses, and all resolved. Investigators call it a critical first step toward an accessible treatment for internal radiation exposure."
+      ],
+      "authors": [
+        "Noah Fromson"
+      ],
+      "source": "web",
+      "source_label": "Michigan Medicine",
+      "source_url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "discuss_url": "https://news.ycombinator.com/item?id=51055663",
+      "interests": [
+        "health",
+        "science"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "capital-gains-brackets-early-retirement-brokerage",
+      "kicker": "MONEY",
+      "headline": "How the 0% and 15% capital gains brackets make a brokerage account powerful in early retirement",
+      "why_read": "Timely for anyone planning a post-W-2 life: for 2026 joint filers, long-term gains are taxed at 0% up to $98,900 of taxable income.",
+      "body": [
+        "CPA Kurt Supe explained that your capital gains rate depends on total taxable income. For 2026 married couples filing jointly, long-term gains are taxed at 0% up to $98,900, at 15% up to $613,700, and at 20% above that. Ordinary income fills the bottom of the stack first, and gains and qualified dividends sit on top.",
+        "His example: a couple retiring at 57 with $50K of ordinary taxable income can realize another $48,900 of long-term gains at 0%. That's why a taxable brokerage account can bridge the years before retirement accounts and Social Security."
+      ],
+      "authors": [
+        "Kurt Supe"
+      ],
+      "source": "x",
+      "source_label": "X (@KurtSupeCPA)",
+      "source_url": "https://x.com/KurtSupeCPA/status/2136798934416892286",
+      "discuss_url": "",
+      "interests": [
+        "economics",
+        "money"
       ],
       "lead": false,
       "featured": false

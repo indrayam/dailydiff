@@ -1,334 +1,351 @@
 {
-  "date": "2026-12-28",
-  "weekday": "Monday",
+  "date": "2026-12-29",
+  "weekday": "Tuesday",
   "title": "The Daily Diff",
   "stories": [
     {
-      "id": "anthropic-claude-desktop-device-check-test",
-      "kicker": "AI TRUST",
-      "headline": "Anthropic confirms a hidden device-check test in Claude Desktop, then turns it off",
-      "why_read": "If you run AI desktop apps on work machines, this is the week's reminder to ask what the client itself collects, not just what the model sees.",
+      "id": "grok-4-8-beta-trusted-partners",
+      "kicker": "GROK",
+      "headline": "Grok 4.8, a 1.8-trillion-parameter model, enters beta with SpaceX, Tesla and trusted partners",
+      "why_read": "The next Grok is already in outside hands, and the chatter says a bigger looped model may skip a version number entirely.",
       "body": [
-        "A post that went viral on Chinese-language X said Claude Desktop shipped a device-check module called \"Umber Finch\" that, in an offline Windows test, ran 153 system queries and produced a 136-field report, starting with system language, region and time zone. The post drew more than 17,000 likes and nearly 9,000 bookmarks.",
-        "An Anthropic engineer replied that it was a test on some Claude Desktop accounts meant to catch account farms and people who resell Claude access, which breaks Anthropic's policy, that it did not read chats, and that the test has been turned off. The reply itself passed 3.5 million views, and the Hacker News thread (about 1,700 points, 470+ comments) is a long argument about consent, telemetry and anti-abuse tradeoffs."
+        "Elon Musk said Grok 4.8, described as a 1.8-trillion-parameter model, is now in beta testing limited to SpaceX, Tesla and trusted partners, and X's news summary notes hopes for a public release around December 29. The same roundup frames today's Grok Bots as persistent teammates with their own cloud computers, handling work like translating documents, updating contracts and sorting out health-insurance coverage.",
+        "A post Anand retweeted from @tetsuoai adds a twist: it says the 1.8T looped model originally intended for Grok 4.9 outperformed the 1.7T model by a wide margin. Treat the version-numbering gossip as unconfirmed until xAI ships release notes, but the direction is clear: bigger models are moving into agent workloads first."
       ],
       "authors": [
-        "Anthropic engineer (via X)"
+        "Elon Musk",
+        "@tetsuoai"
       ],
       "source": "x",
-      "source_label": "X (Claude Desktop thread)",
-      "source_url": "https://x.com/i/status/2137276318526148657",
-      "discuss_url": "https://news.ycombinator.com/item?id=51080837",
+      "source_label": "X News (Grok 4.8 beta)",
+      "source_url": "https://x.com/i/trending/2137467765699313733",
+      "discuss_url": "https://x.com/indrayam/status/2137741872982569257",
+      "interests": [
+        "ai",
+        "grok"
+      ],
+      "lead": true,
+      "featured": false
+    },
+    {
+      "id": "cybercab-round-rock-police-report",
+      "kicker": "ROBOTAXI",
+      "headline": "Round Rock police report says the Cybercab changed lanes when it was unsafe",
+      "why_read": "The first detailed account of a Cybercab crash explains why Robotaxi still avoids freeways, and what Tesla has to fix before full service returns.",
+      "body": [
+        "Robotaxi Radar posted video of the police report on the Round Rock Cybercab incident: it says the vehicle changed lanes when it was unsafe, and Tesla said no other vehicle was involved. Shawn (@mylifeonmystyle) broke down the footage, arguing the car exited at the last moment and hit the barriers, with the same hesitation at a fork seen before. His analysis: the path decision came too late when the road topology changed, leaving a late lane change with too little safe space.",
+        "Commenters Anand follows read it as tuning rather than a fundamental flaw. @Genma_Jp says it explains why Robotaxi is still not using freeways, and FSDTester says it would explain the delay in returning Robotaxi to full service. Meanwhile headlines are relaying Musk's line that \"many small improvements\" are coming for Cybercab riders."
+      ],
+      "authors": [
+        "Robotaxi Radar",
+        "Shawn"
+      ],
+      "source": "x",
+      "source_label": "X (Robotaxi Radar)",
+      "source_url": "https://x.com/RobotaxiRadar/status/2137548372949004733",
+      "discuss_url": "https://x.com/mylifeonmystyle/status/2137610464062308363",
+      "interests": [
+        "tesla",
+        "robotaxi"
+      ],
+      "lead": true,
+      "featured": false
+    },
+    {
+      "id": "anthropic-removes-claude-fraud-test",
+      "kicker": "AI TRUST",
+      "headline": "Anthropic removes the Claude Desktop fraud test and deletes the data it collected",
+      "why_read": "Yesterday's device-check story got an official ending, and the backlash, a site called Time to DeClaude, is now the top post on Hacker News.",
+      "body": [
+        "Anthropic's help center says it updated Claude Desktop to remove a recent fraud-prevention test it ran across fewer than 10% of Free, Pro, Max and Ultra accounts, and not on Team or Enterprise. It says the test did not read chats, documents or anything users typed, that the collected information is being deleted, and that the test is off for everyone. Updating Claude Desktop removes the inactive code; Linux users who installed with apt need to update manually.",
+        "The cleanup has not quieted things down. \"Time to DeClaude,\" a community site urging people to cancel Claude and tracking which tools they move to, hit roughly 1,800 points on HN, while the removal notice itself drew more than 570 comments."
+      ],
+      "authors": [
+        "Anthropic"
+      ],
+      "source": "web",
+      "source_label": "Claude Help Center",
+      "source_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "discuss_url": "https://news.ycombinator.com/item?id=51097445",
       "interests": [
         "ai",
         "security"
       ],
-      "lead": true,
-      "featured": false
+      "lead": false,
+      "featured": true
     },
     {
-      "id": "whitney-tilson-cybercab-bull-19m-miles",
-      "kicker": "ROBOTAXI",
-      "headline": "Longtime Tesla short Whitney Tilson turns bullish after a Cybercab ride in Dallas",
-      "why_read": "A decade-long skeptic calling Cybercab \"this decade's iPhone\" lands the same week the Robotaxi fleet passed 19 million autonomous miles.",
+      "id": "ansible-galaxy-zero-day-breach",
+      "kicker": "SUPPLY CHAIN",
+      "headline": "Ansible Galaxy's outage was a zero-day breach, Lava says, with exposure dating back to Dec. 7",
+      "why_read": "If your playbooks pulled collections from Galaxy this month, directly or through a mirror, you have integrity checks to run.",
       "body": [
-        "Whitney Tilson, who spent more than ten years betting against Tesla, now recommends the stock in Stansberry's Investment Advisory after riding in a Cybercab in Dallas. He compares it to the iPhone and predicts it will do to Uber and Lyft what the iPhone did to BlackBerry, while still flagging safety as a risk.",
-        "The fleet math backs up the mood: a widely shared estimate from Phil Beisel, quoted by @TSLAFanMtl, puts Robotaxi at more than 19 million autonomous miles, with the last million taking about 2 days and 18 hours, roughly 364,000 miles a day."
+        "Security firm Lava says it discovered on December 26 that an attacker had exploited a zero-day vulnerability to compromise Ansible Galaxy's production infrastructure, raising the risk of malicious updates to trusted collections. Lava reported it to Red Hat the same day, Galaxy has been offline since, and on December 28 the Ansible Community team publicly confirmed a security incident.",
+        "Lava says organizations that downloaded collections since December 7, when the attack took place, should verify their integrity, and notes the speed of the attacker's activity raises the possibility that AI tools were used. Full technical details were added on December 29. Yesterday's fold treated this as an outage; it is now a supply-chain incident."
       ],
       "authors": [
-        "X News summary",
-        "@TSLAFanMtl"
-      ],
-      "source": "x",
-      "source_label": "X News",
-      "source_url": "https://x.com/i/trending/2137322838008725679",
-      "discuss_url": "https://x.com/TSLAFanMtl/status/2137201823605764278",
-      "interests": [
-        "tesla",
-        "ai"
-      ],
-      "lead": true,
-      "featured": false
-    },
-    {
-      "id": "epoch-nvidia-euv-capacity-share",
-      "kicker": "CHIPS",
-      "headline": "Nvidia's AI chips now use 6–9% of the world's EUV capacity, up from about 1% in 2023",
-      "why_read": "This is the bottleneck under every GPU roadmap: the more of ASML's EUV time AI eats, the more AI supply depends on how fast lithography capacity can grow.",
-      "body": [
-        "Epoch AI's Luukas Heydemann estimates that Nvidia's AI chips consumed 6–9% of global extreme-ultraviolet lithography capacity in 2026, up from roughly 1% in 2023. EUV machines come only from ASML and are needed for the finest features on leading-edge chips.",
-        "The analysis counts each pass of a wafer through an EUV tool and splits the load between logic dies and high-bandwidth memory, which barely registered in 2023 but grew quickly once HBM-heavy accelerators ramped. HN commenters (400+ points) debate what happens when AI demand runs into a fixed pool of scanners."
-      ],
-      "authors": [
-        "Luukas Heydemann",
-        "Epoch AI"
+        "Shaul Rachmani",
+        "Michael Katchinskiy"
       ],
       "source": "web",
-      "source_label": "Epoch AI",
-      "source_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "discuss_url": "https://news.ycombinator.com/item?id=51073598",
+      "source_label": "Lava Security",
+      "source_url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "discuss_url": "https://news.ycombinator.com/item?id=51090466",
       "interests": [
-        "ai",
-        "hardware"
+        "systems",
+        "security"
       ],
       "lead": false,
       "featured": true
     },
     {
-      "id": "grok-1-8t-chip-design-c-stack",
-      "kicker": "GROK",
-      "headline": "Musk: Grok 1.8T meets or beats public frontier models at real-world chip design",
-      "why_read": "Chip design is a hard, checkable workload, and it is the one Tesla, Optimus and SpaceX hardware actually need; the training-stack story behind it is the systems angle you have been retweeting.",
+      "id": "linux-man-pages-funding-pause",
+      "kicker": "OPEN SOURCE",
+      "headline": "Linux man-pages maintainer stops work indefinitely after sponsorship dries up",
+      "why_read": "The docs behind every `man 2 open` you have ever typed just lost their maintainer, and the reason is money, not burnout.",
       "body": [
-        "Elon Musk says Grok 1.8T is meeting or exceeding every publicly accessible frontier model on real-world chip design tasks. Separately, Grok 4.8 scored 56.8 on the Artificial Analysis Intelligence Index, sixth place, up from Grok 4.7's 34.4, though still behind Claude Opus 5.6 at 65.2. Skeptics are waiting for independent checks.",
-        "The speed comes from SpaceX's custom C/C++ training stack: per X's summary, a 3.6-trillion-parameter model now trains in 20 days on 220,000 Nvidia GB300s instead of more than six months, with hardware utilization rising from 67% to 91%. @beffjezos posted an animation explaining why the rewrite in C sped up training runs, and Musk said C/C++ remains the core at SpaceX and Tesla, with Rust appearing only occasionally."
+        "Alejandro Colomar wrote to the kernel and libc lists that his two-year sponsorship for maintaining the Linux man-pages project never increased, lost sponsors (from five to three) and fell below reasonable levels, with renewals taking months. A Google program that paid for safety work on the shadow project also appears to have stopped.",
+        "He says he can no longer sustain the work and will temporarily and indefinitely stop working on both man-pages and shadow, noting that the Sovereign Tech Agency and others have ignored his requests and that the Linux Foundation has not been part of the sponsorship. The HN thread drew nearly 400 comments."
       ],
       "authors": [
-        "Elon Musk",
-        "X News summary"
+        "Alejandro Colomar"
       ],
-      "source": "x",
-      "source_label": "X (@elonmusk)",
-      "source_url": "https://x.com/elonmusk/status/2137253348294434837",
-      "discuss_url": "https://x.com/beffjezos/status/2137167945591603209",
+      "source": "web",
+      "source_label": "LWN (linux-man list)",
+      "source_url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "discuss_url": "https://news.ycombinator.com/item?id=51093501",
+      "interests": [
+        "systems",
+        "open-source"
+      ],
+      "lead": false,
+      "featured": true
+    },
+    {
+      "id": "deepseek-engineer-year-end-essay",
+      "kicker": "OPEN MODELS",
+      "headline": "Inside the mind of a DeepSeek kernel engineer: open weights, the US-China race and the \"Big Sleep Theory\"",
+      "why_read": "A rare first-person view from the team behind DeepSeek's attention kernels on why open models matter to the people building them.",
+      "body": [
+        "Fred Gao translates and introduces a year-end essay by Liu Shengyu, a DeepSeek researcher in kernel development who delivered the primary attention kernel for DeepSeek V4.1 and previously captained Peking University's Weiming Supercomputing Team. In a September essay he warned that a closed-source AI monopoly could lead somewhere like Cyberpunk 2077, and he had especially harsh words for Anthropic.",
+        "The new piece covers how AI might reshape society, what he calls the \"Big Sleep Theory,\" and why he stays at DeepSeek even as the technology makes his own expertise obsolete. Gao highlights its optimism; HN has 300+ comments arguing about it."
+      ],
+      "authors": [
+        "Fred Gao",
+        "Liu Shengyu"
+      ],
+      "source": "web",
+      "source_label": "Fred Gao (Substack)",
+      "source_url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "discuss_url": "https://news.ycombinator.com/item?id=51093131",
       "interests": [
         "ai",
+        "open-source"
+      ],
+      "lead": false,
+      "featured": true
+    },
+    {
+      "id": "morris-worm-source-recovered",
+      "kicker": "SECURITY HISTORY",
+      "headline": "The Morris Worm's original source code has been found after 38 years",
+      "why_read": "Everything taught about the 1988 worm came from decompilations; the real source says the usual story of why it took down the internet is wrong.",
+      "body": [
+        "Sebastian Garcia of Stratosphere Lab says no researcher had seen the worm's original source code in 38 years: it was obtained for Robert Morris's trial, declared too dangerous, and then lost. His post, presented at the 40th Chaos Communication Congress, tells how he tracked it down.",
+        "He lists the worm's firsts (first internet worm, first buffer overflow exploited in the wild, first recorded NOP sled, first multi-architecture malware, and the reason CERT was created), and argues the recovered code shows the real reason it brought the internet down is not the one everybody repeats."
+      ],
+      "authors": [
+        "Sebastian Garcia"
+      ],
+      "source": "web",
+      "source_label": "Stratosphere Lab",
+      "source_url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "discuss_url": "https://news.ycombinator.com/item?id=51095312",
+      "interests": [
+        "security",
         "systems"
       ],
       "lead": false,
       "featured": true
     },
     {
-      "id": "riemann-8k-lean-training-data",
-      "kicker": "MATH + AI",
-      "headline": "Riemann-8K: mining the 17M-line Lean proof of RH turns small open models into much better provers",
-      "why_read": "A clean example of verified data beating more data: a Qwen 27B model nearly doubles its pass@4 on miniF2F after training on proofs checked in Lean.",
+      "id": "starship-florida-march-2027",
+      "kicker": "STARSHIP",
+      "headline": "Investors bet on Starship flying from Florida by March 2027",
+      "why_read": "SpaceX's valuation story now hinges on Starship cadence and AI data centers at the same time.",
       "body": [
-        "After Levent Alpöge released a Claude-assisted proof of the Riemann hypothesis in November with a Lean library of more than 17 million lines, researchers led from Shanghai Jiao Tong University replayed proofs step by step to turn intermediate theorems into training problems. Four teacher models proposed solutions, each checked in Lean, yielding 8,058 verified demonstrations from 4,139 theorems.",
-        "Fine-tuning three open-weight models, one attempt after training beat four attempts before training in all twelve benchmark comparisons. For Qwen3.8-27B, pass@4 rose from 39.34% to 70.49% on miniF2F and from 8.60% to 22.04% on ProofNet."
+        "X's news summary says SpaceX shares hover near $155 as investors look for quick Starship progress, after recent tests showed full booster and ship recovery. Jefferies projects 10 gigawatts of SpaceX data-center capacity next year, about 37% of US growth, and Goldman Sachs rates the stock a Buy at $245.",
+        "Short seller Jim Chanos is betting the other way, citing unproven AI data centers. Florida launches by March would be the next concrete check on the bull case."
       ],
       "authors": [
-        "Lai Wei",
-        "Xiangyu Zou",
-        "Linghe Kong",
-        "et al."
+        "X News"
       ],
-      "source": "web",
-      "source_label": "arXiv",
-      "source_url": "https://arxiv.org/abs/2612.32252",
-      "discuss_url": "https://news.ycombinator.com/item?id=51080492",
+      "source": "x",
+      "source_label": "X News (Starship Florida)",
+      "source_url": "https://x.com/i/trending/2137602472340246674",
+      "discuss_url": "",
+      "interests": [
+        "space"
+      ],
+      "lead": false,
+      "featured": true
+    },
+    {
+      "id": "codex-cloud-iphone-previews",
+      "kicker": "AI CODING",
+      "headline": "OpenAI's Codex Cloud now previews iPhone and iPad apps without Xcode",
+      "why_read": "Describe an app, watch it run on your phone, tweak it: mobile prototyping just moved into the coding agent.",
+      "body": [
+        "OpenAI added iPhone and iPad app previews to Codex Cloud: you describe an app and see a browser preview right away, then change it on the spot, with no Xcode setup. Early posts call every iPhone a place to start building.",
+        "The catch, per @VanceXin, is that previews run a SwiftUI subset in a browser rather than the real toolchain, so treat it as fast sketching rather than shipping."
+      ],
+      "authors": [
+        "@TheArqamJ",
+        "@benevenuto"
+      ],
+      "source": "x",
+      "source_label": "X (Codex Cloud)",
+      "source_url": "https://x.com/TheArqamJ/status/2137888634909110336",
+      "discuss_url": "https://x.com/benevenuto/status/2137889299324358821",
       "interests": [
         "ai",
-        "math",
-        "open-source"
+        "dev-tools"
       ],
       "lead": false,
-      "featured": true
+      "featured": false
     },
     {
-      "id": "m4-max-linux-battery-2-8x",
-      "kicker": "LINUX",
-      "headline": "M4 Max on Linux now gets up to 2.8× the battery life after 18 power fixes",
-      "why_read": "If you have wanted Linux on Apple Silicon as a daily laptop, battery life was the honest objection, and on these numbers it beats macOS in several tests.",
+      "id": "google-ai-studio-agent-deploys",
+      "kicker": "AI CODING",
+      "headline": "Google AI Studio lets coding agents deploy apps for free, including Codex and Claude Code",
+      "why_read": "Agent-built apps now have a no-credit-card hosting path, which lowers the bar for weekend experiments.",
       "body": [
-        "One 16-inch MacBook Pro was measured before and after 18 battery fixes to Linux, plus graphics driver and desktop work. Power use fell 32% to 64% depending on the task. Idle with the screen on went from 28.5 to 41.9 hours (macOS: 20.8), light desktop use from 18.1 to 32.7 hours, and 1080p60 video in a player from 11.3 to 31.6 hours.",
-        "The write-up stresses it was not just the GPU driver and breaks down where each watt came from. Tests used a very dim screen, so real-world hours will be lower."
+        "X's news summary says early-access users can test deployments to AI Studio from agents including Antigravity, Codex, Claude Code and Open Code. Starter Tier apps run on Cloud Run and Firestore with no credit card required.",
+        "The update builds on Google DeepMind's planning-coding-testing platform with Gemini 4 Neon and Gemini Helium, and adds a mobile app for reviewing agent progress. Some testers flag usage limits and account restrictions."
       ],
       "authors": [
-        "axxzy"
+        "X News"
       ],
-      "source": "web",
-      "source_label": "Aurora feed",
-      "source_url": "https://axxzywastaken.github.io/aurora-feed/",
-      "discuss_url": "https://news.ycombinator.com/item?id=51080048",
+      "source": "x",
+      "source_label": "X News (AI Studio)",
+      "source_url": "https://x.com/i/trending/2137115271647134082",
+      "discuss_url": "",
       "interests": [
-        "systems",
+        "ai",
+        "dev-tools"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "lauren-tan-blind-reviewers",
+      "kicker": "AGENT WORKFLOWS",
+      "headline": "Lauren Tan builds software with Grok Projects and blinded AI builders and reviewers",
+      "why_read": "A concrete multi-agent setup worth copying: builders and reviewers that cannot see each other, gated by tests on three OSes.",
+      "body": [
+        "Tan's setup uses two builders and two reviewers who can't see each other's work, plus a merge queue that only takes exact commits after Linux, macOS and Windows tests pass. A lightweight coordinator sets strategy while feature- and performance-focused Projects run in parallel, with four humans in the loop.",
+        "The takeaway in the discussion: durable design principles, empirical checks and mechanical gates like git hooks are what let agents run with more autonomy and fewer errors."
+      ],
+      "authors": [
+        "Lauren Tan"
+      ],
+      "source": "x",
+      "source_label": "X News (Grok Projects)",
+      "source_url": "https://x.com/i/trending/2137793353009725739",
+      "discuss_url": "",
+      "interests": [
+        "ai",
+        "dev-tools"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "grok-bot-holiday-edition",
+      "kicker": "GROK BOT",
+      "headline": "What's new in Grok Bot, holiday edition: iMessage, Slack primary bot, page watching, double limits",
+      "why_read": "A quick changelog for the agent product Anand lives in every day.",
+      "body": [
+        "Matt Palmer's holiday roundup lists Raleigh, iMessage, a primary bot in Slack, watching a web page for changes, double usage limits and referrals among the new Grok Bot features.",
+        "It lands the same week Adeo Ressi's end-to-end Grok Bot plus Grok Build recommendation circulated, and as X's news feed highlights people running whole businesses on fleets of bots."
+      ],
+      "authors": [
+        "Matt Palmer"
+      ],
+      "source": "x",
+      "source_label": "X (Matt Palmer)",
+      "source_url": "https://x.com/mattyp/status/2137600478431064481",
+      "discuss_url": "",
+      "interests": [
+        "ai",
+        "grok"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "musk-denies-nvidia-discounts",
+      "kicker": "CHIPS",
+      "headline": "Musk denies a New York Times report that Nvidia gives SpaceX special pricing",
+      "why_read": "Who gets GPUs, how fast and at what price is now front-page news, and SpaceX is one of the biggest buyers.",
+      "body": [
+        "A New York Times report alleged SpaceX gets discounts, faster deliveries, priority components and large rebates from Nvidia, tied to Musk's relationship with Jensen Huang. Musk denied pricing favoritism but, per X's summary, stayed quiet on delivery speed.",
+        "The summary also says SpaceX's AI push already uses two million Nvidia chips, and it points to the companies' public Kyber Galaxy orbital-compute partnership planned for 2027 launches."
+      ],
+      "authors": [
+        "X News"
+      ],
+      "source": "x",
+      "source_label": "X News (Nvidia and SpaceX)",
+      "source_url": "https://x.com/i/trending/2137810315773374821",
+      "discuss_url": "",
+      "interests": [
         "hardware",
-        "open-source"
+        "space"
       ],
       "lead": false,
-      "featured": true
+      "featured": false
     },
     {
-      "id": "google-cloud-overtaking-azure",
-      "kicker": "CLOUD",
-      "headline": "Deedy Das: Google Cloud is set to pass Azure next quarter, and AWS by end of 2027",
-      "why_read": "Twenty years into cloud, the order of the big three may flip, which matters for anyone picking where AI workloads land.",
+      "id": "blackwell-china-ban-law",
+      "kicker": "CHIP POLICY",
+      "headline": "The ban on selling Nvidia's top Blackwell chips to China is set to become law without Trump's signature",
+      "why_read": "Export rules for the most advanced inference silicon are about to be set by statute, not executive discretion.",
       "body": [
-        "Deedy Das, in a post you retweeted, argues that Google Cloud is on track to overtake Microsoft Azure in the fourth quarter of 2026 and is projected to become the No. 1 cloud, passing AWS, by the end of next year.",
-        "He frames it against the top three hyperscalers growing from about $500 billion in annual run rate. Treat it as a projection, not a reported result; the quarterly numbers will settle it."
+        "According to a tech-headlines roundup, Trump won't sign the bill banning sales of Nvidia's most advanced Blackwell chips to China but will let it become law. Congress passed it unanimously, so the president's objection doesn't change what Nvidia can sell.",
+        "Separately, Singapore has charged Megaspeed over $161.8 million in Nvidia-chip servers, 576 AI servers across two charges, a reminder of how hard smuggling is to police while demand stays this high."
       ],
       "authors": [
-        "@deedydas"
+        "@SantchiWeb",
+        "@AlphaNews24Live"
       ],
       "source": "x",
-      "source_label": "X (@deedydas)",
-      "source_url": "https://x.com/deedydas/status/2137359308333756543",
-      "discuss_url": "https://x.com/deedydas/status/2137359308333756543",
+      "source_label": "X (tech headlines)",
+      "source_url": "https://x.com/SantchiWeb/status/2137888884532867333",
+      "discuss_url": "https://x.com/AlphaNews24Live/status/2137888457577873464",
       "interests": [
-        "systems",
-        "ai"
-      ],
-      "lead": false,
-      "featured": true
-    },
-    {
-      "id": "medicare-at-55-momentum",
-      "kicker": "HEALTH POLICY",
-      "headline": "Medicare at 55 moves from fringe to talking point as Gallup finds a majority for government-run care",
-      "why_read": "You have been retweeting this debate all week, and an earlier Medicare age is the policy most likely to touch your own plans.",
-      "body": [
-        "Gallup now finds 53% of Americans favor a government-run health system, the first majority in 16 years of asking and up from 46% last year, per @unusual_whales. Bernie Sanders is pitching Medicare at 55 with dental, vision and hearing, and says 51 Senate votes could do it. Sen. Patty Murray called on Democrats to \"lower the Medicare age\" and cover \"eyes, ears, and teeth.\"",
-        "The pushback is about how, not whether: Dylan Ratigan argues health comes from food, sleep and exercise as much as coverage, and Mark Cuban warns hospitals and insurers will outplan any Medicare expansion."
-      ],
-      "authors": [
-        "@unusual_whales",
-        "@VionaReese",
-        "@ReallyAmerican1"
-      ],
-      "source": "x",
-      "source_label": "X (@unusual_whales)",
-      "source_url": "https://x.com/unusual_whales/status/2137277587718025406",
-      "discuss_url": "https://x.com/VionaReese/status/2137133026060705976",
-      "interests": [
-        "health",
+        "hardware",
         "policy"
       ],
       "lead": false,
-      "featured": true
+      "featured": false
     },
     {
-      "id": "json-huang-gpu-json-parser",
-      "kicker": "GPU",
-      "headline": "JSON Huang: parsing JSON on a GPU with maps, monoids and prefix scans",
-      "why_read": "A readable walk through turning an inherently sequential-looking parser into parallel GPU work, from the author of the pleasant library.",
+      "id": "inference-cooperative",
+      "kicker": "OPEN WEIGHTS",
+      "headline": "Inference Cooperative launches: member-governed access to open-weights models from $5 a month",
+      "why_read": "A different business model for inference: pooled buying, open models, privacy and renewable options, and everyone gets the same allowance.",
       "body": [
-        "Part 1 of a series explains the core algorithm behind parsing JSON on GPUs: express the parser as maps and associative operations so it can run as a prefix scan across thousands of threads instead of one character at a time.",
-        "The author says benchmarks against simdjson are coming in later posts and that local work on beating it in throughput and energy efficiency is \"very promising.\" HN (nearly 600 points) is mostly people asking for exactly those numbers."
+        "Inference.coop pitches itself as AI governed together: members pool purchasing power to back privacy-preserving and renewable-energy AI services, and choose among open-weights models.",
+        "Dues are a sliding scale starting at $5 a month, and every member gets the same $15 monthly credit for chat and API no matter what they pay, with add-on credits for heavier use."
       ],
       "authors": [
-        "chunkofcoal"
+        "Inference Cooperative"
       ],
       "source": "web",
-      "source_label": "chunkofcoal.com",
-      "source_url": "http://chunkofcoal.com/posts/gpu-json/",
-      "discuss_url": "https://news.ycombinator.com/item?id=51075712",
-      "interests": [
-        "systems",
-        "hardware"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "old-gpus-modern-models",
-      "kicker": "LOCAL AI",
-      "headline": "Decade-old GPUs are running modern open models at usable speeds",
-      "why_read": "Before buying a new workstation for local inference, check what software alone now gets out of used cards.",
-      "body": [
-        "Users are running open models like Qwen4-35B-A3B on GPUs from 2015 and 2017 using projects like m40forge and engines such as Strata that lean on quantization and offloading. One shared setup pairs a 2015 Tesla M40 with a GTX 1080 Ti for about 75 tokens per second on coding tasks.",
-        "Per X's summary, some benchmarks show an 8GB RTX 3070 beating a 128GB DGX Spark on certain tasks, and recent llama.cpp updates lift prompt processing by more than 50%, though unified-memory machines still win for very long contexts."
-      ],
-      "authors": [
-        "X News summary"
-      ],
-      "source": "x",
-      "source_label": "X News",
-      "source_url": "https://x.com/i/trending/2137432346261700940",
-      "discuss_url": "https://x.com/i/trending/2137432346261700940",
-      "interests": [
-        "ai",
-        "open-source",
-        "hardware"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "holiday-local-inference-kv-cache",
-      "kicker": "INFERENCE",
-      "headline": "Holiday hacking on KV cache: MFlashKV, HorizonKV and Krater push long-context local inference",
-      "why_read": "The KV cache is where long-context local inference breaks; these projects are attacking it from SSD paging, Apple Silicon and AMD at once.",
-      "body": [
-        "Engineers spent the break on long-context inference for 35B-class models on a single GPU. MFlashKV reports up to 9.2× throughput on an RTX 5090 with SSD paging and 905 tokens per second on long requests; HorizonKV cuts Apple Silicon memory use by 46% while holding over 50 tokens per second; Krater hits 370 tokens per second on AMD.",
-        "vLLM is adding broader hardware support, and Hugging Face's leaderboard shows compressed models competing with cloud options. All figures are project claims as summarized on X."
-      ],
-      "authors": [
-        "X News summary"
-      ],
-      "source": "x",
-      "source_label": "X News",
-      "source_url": "https://x.com/i/trending/2136466149944795528",
-      "discuss_url": "https://x.com/i/trending/2136466149944795528",
-      "interests": [
-        "ai",
-        "open-source",
-        "systems"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "claude-code-codex-relay",
-      "kicker": "AI CODING",
-      "headline": "Developers are pairing Claude Code and Codex as a relay team, with AGENTS.md and HANDOFF.md",
-      "why_read": "A practical pattern for multi-agent coding: one agent writes, another reviews, and plain markdown files carry the context between them.",
-      "body": [
-        "Many developers now run four or more agents side by side, using Anthropic's Claude Code and OpenAI's Codex from planning through review. Project rules live in AGENTS.md and handoff notes in HANDOFF.md so one agent can code while another checks the diff.",
-        "OpenAI's new plugin lets Claude users call Codex directly. The common caution: token costs climb fast without discipline about what each agent reads."
-      ],
-      "authors": [
-        "X News summary"
-      ],
-      "source": "x",
-      "source_label": "X News",
-      "source_url": "https://x.com/i/trending/2137486911178477981",
-      "discuss_url": "https://x.com/i/trending/2137486911178477981",
-      "interests": [
-        "ai",
-        "systems"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "astra-vs-opus-64-bit-cpu",
-      "kicker": "BENCHMARKS",
-      "headline": "Build a 64-bit CPU from scratch: GPT-6.3 Astra took 43 minutes and $8.78, Opus 5.6 took 24 hours and $96.67",
-      "why_read": "A concrete year-end comparison of the two newest frontier models on cost, speed and depth, rather than another leaderboard screenshot.",
-      "body": [
-        "GPT-6.3 Astra (released Dec. 11) and Claude Opus 5.6 (Dec. 21) are trading wins: Astra leads on speed, cost and multimodal tasks, Opus on coding depth and reasoning scores. In one shared challenge to design a 64-bit processor from scratch, Astra finished in 43 minutes for $8.78; Opus took 24 hours and cost $96.67.",
-        "Open-source efforts like Kye Gomez's single-file OpenNeon reconstruction of Gemini 4 Neon are also in the mix, and SpaceXAI's Grok 4.8 is close to release."
-      ],
-      "authors": [
-        "X News summary"
-      ],
-      "source": "x",
-      "source_label": "X News",
-      "source_url": "https://x.com/i/trending/2137385230654951446",
-      "discuss_url": "https://x.com/i/trending/2137385230654951446",
-      "interests": [
-        "ai"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "pulling-up-the-ladder-ai-labs",
-      "kicker": "OPINION",
-      "headline": "\"Pulling up the ladder\": a developer argues frontier labs are using safety to block competition",
-      "why_read": "The top HN essay of the weekend (1,500+ points) puts words to a worry many builders share about who decides what models may be used for.",
-      "body": [
-        "Josh Strange argues that technology used to be an equalizer, since big companies and hobbyists built on roughly the same tools, and that frontier labs are now deciding what users may build. He cites models refusing to help build LLMs, agent access to sites being blocked without explanation, and safeguards that get in the way of fixing bugs in your own code.",
-        "He says he is not dismissing safety, but that recent Anthropic and OpenAI announcements read like keeping others from using their models to compete. Read it alongside today's Claude Desktop story."
-      ],
-      "authors": [
-        "Josh Strange"
-      ],
-      "source": "web",
-      "source_label": "joshstrange.com",
-      "source_url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "discuss_url": "https://news.ycombinator.com/item?id=51074546",
+      "source_label": "inference.coop",
+      "source_url": "https://inference.coop/",
+      "discuss_url": "https://news.ycombinator.com/item?id=51096845",
       "interests": [
         "ai",
         "open-source"
@@ -337,90 +354,66 @@
       "featured": false
     },
     {
-      "id": "musk-naval-singleton-asi-light-speed",
-      "kicker": "AI + PHYSICS",
-      "headline": "Musk to Naval: the speed of light rules out a single superintelligence",
-      "why_read": "A rare AI-safety argument that comes down to physics: signal delay means distributed minds drift apart.",
+      "id": "china-humanoid-robot-surge",
+      "kicker": "ROBOTICS",
+      "headline": "China is on track for more than 100,000 humanoid robots in 2026",
+      "why_read": "Physical AI is scaling fastest in China, and the funding and policy numbers this week show it is accelerating.",
       "body": [
-        "Naval Ravikant described a first superintelligence as an unbeatable \"One Ring\" that whoever reaches it, whether a nation, lab or the AI itself, would use to stay dominant. Elon Musk replied that the speed of light prevents full synchronization even on Earth, so many distinct minds will emerge.",
-        "Replies extended the point to signal delays to Mars and beyond, arguing the size of space favors independent intelligences over central control."
+        "Industry trackers project China will produce more than 100,000 humanoid robots this year, after more than 40,000 in the first half alone. China accounts for 44% of the world's 510 humanoid models, and led CES 2027 robotics exhibitors with 237 booths.",
+        "The same day, Shanghai announced plans to grow its AI industry to $127 billion by 2028, including 20,000 embodied robots, and Ant Group-backed Robbyant raised 6 billion yuan (about $840 million) in a Series A. Experts in the thread stress that real-world reliability and costs will decide who profits."
       ],
       "authors": [
-        "X News summary"
+        "X News"
       ],
       "source": "x",
-      "source_label": "X News",
-      "source_url": "https://x.com/i/trending/2136694415968125416",
-      "discuss_url": "https://x.com/i/trending/2136694415968125416",
+      "source_label": "X News (humanoid robots)",
+      "source_url": "https://x.com/i/trending/2137620971951673622",
+      "discuss_url": "https://x.com/i/trending/2137887430602616890",
       "interests": [
-        "ai",
-        "science"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "grok-bot-grok-build-adeoressi",
-      "kicker": "GROK BOT",
-      "headline": "Adeo Ressi: Grok Bot with Grok Build \"can literally build and host anything\"",
-      "why_read": "A founder-investor's endorsement of exactly the setup that builds this page: a bot that runs parallel coding agents end to end.",
-      "body": [
-        "In a post you retweeted, @adeoressi recommends trying Grok Bot with Grok Build, saying it can build and host anything and that the bot manages the whole process end to end, including spinning up parallel coding agents on any model.",
-        "It fits the wider pattern in today's coding-agent stories: the work is shifting from typing code to directing several agents and checking what they hand back."
-      ],
-      "authors": [
-        "@adeoressi"
-      ],
-      "source": "x",
-      "source_label": "X (@adeoressi)",
-      "source_url": "https://x.com/adeoressi/status/2137229408713019408",
-      "discuss_url": "https://x.com/adeoressi/status/2137229408713019408",
-      "interests": [
+        "robotics",
         "ai"
       ],
       "lead": false,
       "featured": false
     },
     {
-      "id": "fsd-15-1-6-two-nights",
-      "kicker": "TESLA FSD",
-      "headline": "Two FSD 15.1.6 nights: a calm yield for an unseen pedestrian, and a disengagement with no warning",
-      "why_read": "Both sides of supervised FSD in one evening of retweets: why it impresses and why you still keep your eyes up.",
+      "id": "sweden-accepts-fsd",
+      "kicker": "FSD EUROPE",
+      "headline": "Sweden accepts the Dutch approval of Tesla FSD, and Tesla says rollout starts now",
+      "why_read": "A regulator that once urged the EU to reject Tesla's software has flipped, widening FSD's European footprint.",
       "body": [
-        "@raines1220 says FSD 15.1.6 spotted a man dressed in black crossing a highway on-ramp at night before he or his wife saw him, and slowed gently from 42 to 17 mph, turning a near emergency into an ordinary yield.",
-        "The same night, @_nightjuice_ reported that FSD 15.1.6 shut off on a curve on the expressway with no warning. Good thing, they said, they were paying attention."
+        "A Swedish road agency had once urged the EU to reject Tesla's driver-assist software. Now Sweden has accepted the Dutch approval, and Tesla says the rollout starts now."
       ],
       "authors": [
-        "@raines1220",
-        "@_nightjuice_"
+        "@theancientsky"
       ],
       "source": "x",
-      "source_label": "X (@raines1220)",
-      "source_url": "https://x.com/raines1220/status/2137404508838007081",
-      "discuss_url": "https://x.com/_nightjuice_/status/2137330514919133573",
+      "source_label": "X (The Ancient Sky)",
+      "source_url": "https://x.com/theancientsky/status/2137889134643458211",
+      "discuss_url": "",
       "interests": [
         "tesla",
-        "ai"
+        "policy"
       ],
       "lead": false,
       "featured": false
     },
     {
-      "id": "cybercab-grab-bars",
-      "kicker": "CYBERCAB",
-      "headline": "Tesla is adding grab bars to all new Cybercabs",
-      "why_read": "A small hardware change with a big audience: easier entry for older riders and people with accessibility needs.",
+      "id": "fsd-15-1-6-curve-disengage",
+      "kicker": "FSD",
+      "headline": "FSD 15.1.6 shuts off on an expressway curve with no warning",
+      "why_read": "A useful counterweight to the rave reviews: watch what a sudden disengagement on a curve looks like.",
       "body": [
-        "Sawyer Merritt reports that Tesla will soon put grab bars in all new Cybercabs so passengers can get in and out more easily.",
-        "With no driver to help, small cabin details like this decide whether a driverless car works for everyone. Elsewhere, Miami riders are already spotting Cybercab street art about three months after rides began there."
+        "A driver posted video of FSD 15.1.6 shutting off on an expressway curve without warning. It sits alongside Anand's other recent RTs, including a driver reporting more than 15,000 km on FSD without significant issues and USA Today columnist Nicole Russell coming around after several rides.",
+        "Together with the Round Rock Cybercab report, it shows where the edge cases still are: curves, forks and late path decisions at speed."
       ],
       "authors": [
-        "@SawyerMerritt"
+        "Night (@_nightjuice_)"
       ],
       "source": "x",
-      "source_label": "X (@SawyerMerritt)",
-      "source_url": "https://x.com/SawyerMerritt/status/2137386521678516382",
-      "discuss_url": "https://x.com/WorldlyReviewer/status/2137405375112470764",
+      "source_label": "X (FSD video)",
+      "source_url": "https://x.com/_nightjuice_/status/2137330514919133573",
+      "discuss_url": "",
       "interests": [
         "tesla"
       ],
@@ -428,224 +421,112 @@
       "featured": false
     },
     {
-      "id": "fsd-v15-2-107-parking-jobs",
-      "kicker": "TESLA FSD",
-      "headline": "FSD v15.2: 107 parking jobs in six hours of city driving",
-      "why_read": "The new tap-to-park and voice features, tested at volume rather than in one clip.",
+      "id": "tesla-robotaxi-maps-job",
+      "kicker": "HIRING",
+      "headline": "Tesla posts a Staff Maps & Navigation engineer role for Robotaxi",
+      "why_read": "Routing, not driving, is the quiet bottleneck, and Tesla is hiring for it.",
       "body": [
-        "David Moss logged 107 parking maneuvers on FSD v15.2 over more than six hours of city driving, including a 9-minute wait at a railroad crossing. Version 15.2 rolled out to early-access AI4 owners in the US and Canada over Christmas weekend.",
-        "It adds Grok voice commands like \"Start Self-Driving\" and tap-to-park on the Reality View display, so you can choose a spot, pull over or leave a garage without waiting for the car to detect it."
+        "Tesla listed a Staff Maps & Navigation, Robotaxi engineer job posting. @scotsrule08, in a post Anand retweeted, notes that FSD routing has been challenging for years.",
+        "For a fleet that has to pick pickup spots, lanes and exits on its own, better maps and navigation feed directly into the late-lane-change problems seen this week."
       ],
       "authors": [
-        "David Moss"
+        "@scotsrule08"
       ],
       "source": "x",
-      "source_label": "X (@DavidMoss)",
-      "source_url": "https://x.com/DavidMoss/status/2137196482185044313",
-      "discuss_url": "https://x.com/i/trending/2136452973190606995",
+      "source_label": "X (via @indrayam RT)",
+      "source_url": "https://x.com/indrayam/status/2137753982932017346",
+      "discuss_url": "",
       "interests": [
         "tesla",
-        "ai"
+        "careers"
       ],
       "lead": false,
       "featured": false
     },
     {
-      "id": "columbia-recorded-meeting",
-      "kicker": "SPACE HISTORY",
-      "headline": "The recorded NASA meeting where managers discussed the foam strike while Columbia's crew was still in orbit",
-      "why_read": "A hard reminder of how organizations talk themselves out of acting, relevant to every incident review you have ever sat in.",
+      "id": "musk-moon-photon-counters",
+      "kicker": "SPACE SCIENCE",
+      "headline": "Musk: photon counters on the far side of the Moon, shielded from Earth, would tell us a lot",
+      "why_read": "Starship's payoff isn't only Mars; quiet instruments in deep space are the physics case.",
       "body": [
-        "A thread you retweeted revisits the recording of the meeting in which NASA managers discussed the foam strike that would doom Columbia while its seven astronauts were still alive in orbit. \"I don't think there's much we can do,\" the woman running it says.",
-        "Investigators later concluded that a rescue might still have been possible. It is a classic case study in normalized risk and in how hard it is to escalate when the room has already decided."
+        "Musk posted that big photon counters on the backside of the Moon, shielded from Earth transmissions, would tell us a lot, and separately that Starship will enable radical breakthroughs in understanding the universe through instruments in the vast quiet clarity of space.",
+        "The far side has long been prized by astronomers for radio quiet. Cheap heavy lift is what would make large instruments there practical."
       ],
       "authors": [
-        "@Altarenx"
+        "Elon Musk"
       ],
       "source": "x",
-      "source_label": "X (@Altarenx)",
-      "source_url": "https://x.com/Altarenx/status/2137315551609254278",
-      "discuss_url": "https://x.com/Altarenx/status/2137315551609254278",
+      "source_label": "X (Elon Musk)",
+      "source_url": "https://x.com/elonmusk/status/2137581132069699832",
+      "discuss_url": "https://x.com/elonmusk/status/2137538405051535698",
       "interests": [
         "space",
-        "systems"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "ansible-galaxy-outage",
-      "kicker": "DEVOPS",
-      "headline": "Ansible Galaxy has been down for more than 24 hours with no recovery ETA",
-      "why_read": "If your pipelines pull roles or collections from Galaxy, today is the day to check your mirror or cache.",
-      "body": [
-        "The community status page shows an active \"Ansible Galaxy is down\" incident opened Dec. 26 at 11:30 a.m., with Galaxy availability at 93.33% over the tracked window. The page notes it is community-run and not an official Red Hat status page.",
-        "HN commenters (170+ points) are swapping workarounds: pinning collections in requirements files, vendoring them, and pointing at private Automation Hub or Git sources."
-      ],
-      "authors": [
-        "Ansible community"
-      ],
-      "source": "web",
-      "source_label": "Ansible Community Status",
-      "source_url": "https://status.ansible.community",
-      "discuss_url": "https://news.ycombinator.com/item?id=51079983",
-      "interests": [
-        "systems"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "china-passport-rsa-weak-keys",
-      "kicker": "CRYPTO",
-      "headline": "Hanno Böck finds two ways to recover the private keys of China's passport-signing certificates",
-      "why_read": "A real-world PKI failure in the most trusted kind of certificate, and an old, simple attack still works.",
-      "body": [
-        "Passport chips carry signed data, and ICAO publishes the issuing certificates. Hanno Böck found two distinct flaws in the RSA keys of China's passport-issuing certificates, both of which trivially allow recovering the private key.",
-        "One set of keys falls to Fermat factorization, which works when a key's two primes are too close together. He found a similar bug in 2022 in printer keys generated by Rambus's Safezone library."
-      ],
-      "authors": [
-        "Hanno Böck"
-      ],
-      "source": "web",
-      "source_label": "Hanno's blog",
-      "source_url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
-      "discuss_url": "https://news.ycombinator.com/item?id=51085553",
-      "interests": [
-        "security"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "university-of-arizona-cyber-incident",
-      "kicker": "SECURITY",
-      "headline": "University of Arizona systems are down after a cybersecurity incident",
-      "why_read": "A live example of what losing single sign-on takes down at once: email, Teams, Zoom, Box and the learning platform.",
-      "body": [
-        "The University of Arizona says it is responding to a cybersecurity incident with an investigation in its early stages, and has mobilized its Critical Incident Response Team. UAWiFi and systems that need a NetID sign-in remain unavailable, including Microsoft 365, UAccess, Brightspace, Zoom and Box.",
-        "Winter session classes will be briefly delayed, with instructions to students and instructors due Dec. 28."
-      ],
-      "authors": [
-        "University of Arizona UITS"
-      ],
-      "source": "web",
-      "source_label": "University of Arizona",
-      "source_url": "https://it.arizona.edu/incident",
-      "discuss_url": "https://news.ycombinator.com/item?id=51081476",
-      "interests": [
-        "security",
-        "systems"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "botswana-craton-cracking",
-      "kicker": "GEOLOGY",
-      "headline": "A 3.7-billion-year-old continental core in Botswana appears to be cracking open",
-      "why_read": "Cratons were supposed to be too cold and rigid to rift; this one shows how that rule can break.",
-      "body": [
-        "In April 2017 a magnitude 6.5 earthquake struck the Kalahari craton in eastern Botswana, one of the planet's oldest and most stable continental cores. Scientists from Columbia University and the Botswana International University of Science and Technology sampled rocks near the quake and used electrical resistivity to image what lies beneath.",
-        "They found a reactivated fault that challenges long-held assumptions and gives geologists a rare view of how continental rifts begin, reports the Guardian's Kate Ravilious."
-      ],
-      "authors": [
-        "Kate Ravilious"
-      ],
-      "source": "web",
-      "source_label": "The Guardian",
-      "source_url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-      "discuss_url": "https://news.ycombinator.com/item?id=51027024",
-      "interests": [
         "science"
       ],
       "lead": false,
       "featured": false
     },
     {
-      "id": "bee-nutrients-15x-colonies",
-      "kicker": "SCIENCE",
-      "headline": "Supplying the nutrients missing from pollen let bee colonies raise up to 15× more young",
-      "why_read": "A good-news science story: better bee food nearly halved winter colony losses in field trials.",
+      "id": "artemis-iii-core-on-pad",
+      "kicker": "NASA",
+      "headline": "Artemis III's core stage is on the pad, with a fueling test planned for Jan. 6",
+      "why_read": "The hydrogen leaks that delayed earlier Artemis flights get their next test in a week.",
       "body": [
-        "An Oxford-led team with Kew, the University of Greenwich and the Technical University of Denmark engineered a supplement with nutrients bees normally get from pollen. Colonies fed it raised up to 15 times as many larvae to the pupal stage as colonies on control diets.",
-        "The work was first published in Nature in August 2025; later field trials of a related feed nearly halved winter colony losses."
+        "NASA rolled the Artemis III rocket core to the launch pad. Engineers plan to fuel it on January 6 to check whether the hydrogen leaks that delayed earlier Artemis flights are fixed.",
+        "It's a small milestone, but a clean tanking test would keep NASA's crewed lunar timeline on track while Starship works toward its own lander role."
       ],
       "authors": [
-        "ScienceDaily"
-      ],
-      "source": "web",
-      "source_label": "ScienceDaily",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-      "discuss_url": "https://news.ycombinator.com/item?id=51085572",
-      "interests": [
-        "science"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "iren-ai-data-center-hurdles",
-      "kicker": "ENERGY + AI",
-      "headline": "Deutsche Bank on IREN: plans to grow from $707M to $14B in revenue run into power, memory and GPU limits",
-      "why_read": "IREN's Texas power story has been on your fold before; this is the funding and execution check.",
-      "body": [
-        "A Deutsche Bank analysis says IREN, which is turning former Bitcoin mining sites into AI data centers, faces the same bottlenecks as the rest of the industry: power, memory and GPUs, constraints that could leave some Nvidia chips idle until 2028.",
-        "IREN targets revenue rising from $707 million in 2026 to $14 billion by 2029, but per the analysis needs heavy capital with about $6 billion still to fund. Supporters point to its control of power and land; the stock was around $13.74 after recent drops."
-      ],
-      "authors": [
-        "X News summary"
+        "@theancientsky"
       ],
       "source": "x",
-      "source_label": "X News",
-      "source_url": "https://x.com/i/trending/2137040498200031723",
-      "discuss_url": "https://x.com/i/trending/2137040498200031723",
+      "source_label": "X (The Ancient Sky)",
+      "source_url": "https://x.com/theancientsky/status/2137889161432485991",
+      "discuss_url": "",
+      "interests": [
+        "space"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "natural-gas-15-percent-drop",
+      "kicker": "ENERGY",
+      "headline": "US natural gas prices fall more than 15% in a day on a warm winter",
+      "why_read": "Warm weather just knocked a big chunk off the fuel that sets much of the grid's marginal price.",
+      "body": [
+        "The Kobeissi Letter, in a post Anand retweeted, reported US natural gas prices collapsing more than 15% in one day amid unusually warm winter weather.",
+        "With data-center load growing, gas prices flow straight into power costs, so a soft winter is a meaningful relief valve for utilities and big compute buyers."
+      ],
+      "authors": [
+        "@KobeissiLetter"
+      ],
+      "source": "x",
+      "source_label": "X (via @indrayam RT)",
+      "source_url": "https://x.com/indrayam/status/2137776765204349375",
+      "discuss_url": "",
       "interests": [
         "energy",
-        "ai"
+        "economics"
       ],
       "lead": false,
       "featured": false
     },
     {
-      "id": "trades-name-their-price",
-      "kicker": "CAREERS",
-      "headline": "\"Go try and get an electrician\": the trades debate as AI reshapes office work",
-      "why_read": "You retweeted the punchline; the replies are the useful part, about what it really takes to switch careers into a trade.",
-      "body": [
-        "@energyburrito: \"We spent 30 years telling kids that working with your hands meant you failed. Now go try and get an electrician. Or a pipefitter. Or somebody who can weld inside a nuclear plant.\"",
-        "The wider debate on X pits predictions of displaced white-collar workers flooding electrical, plumbing and HVAC against tradespeople pointing to 7,000-hour apprenticeships, brutal weather and costly tools, with AI data centers driving up demand for exactly those skills."
-      ],
-      "authors": [
-        "@energyburrito"
-      ],
-      "source": "x",
-      "source_label": "X (@energyburrito)",
-      "source_url": "https://x.com/energyburrito/status/2137179692738519059",
-      "discuss_url": "https://x.com/i/trending/2136646952066625682",
-      "interests": [
-        "careers",
-        "energy"
-      ],
-      "lead": false,
-      "featured": false
-    },
-    {
-      "id": "texas-fortune-500-passes-california",
+      "id": "houston-austin-startups",
       "kicker": "TEXAS",
-      "headline": "Texas now has more Fortune 500 companies than California, 57 to 56",
-      "why_read": "A milestone for the state you live in, with New York third at 53.",
+      "headline": "Houston leads on scaling companies, Austin on starting them",
+      "why_read": "A sharp read on the Texas startup map from an energy-and-Austin voice.",
       "body": [
-        "Per a chart shared by @Marlin_Moves that you bookmarked, Texas has edged past California in Fortune 500 headquarters, 57 to 56, with New York third at 53.",
-        "It fits the pattern in recent folds of large projects and fabs moving to Texas."
+        "Michael E. Webber says Houston beats everybody at scaling companies but lags at starting them, while Austin ranks top-10 for starting companies.",
+        "For Austin's tech crowd the implied play is pairing the two: found here, scale with Houston's industrial and energy base."
       ],
       "authors": [
-        "learnz (@Marlin_Moves)"
+        "Michael E. Webber"
       ],
       "source": "x",
-      "source_label": "X (@Marlin_Moves)",
-      "source_url": "https://x.com/Marlin_Moves/status/2136980970503082150",
-      "discuss_url": "https://x.com/Marlin_Moves/status/2136980970503082150",
+      "source_label": "X (Michael E. Webber)",
+      "source_url": "https://x.com/MichaelEWebber/status/2137585111155777593",
+      "discuss_url": "",
       "interests": [
         "texas",
         "economics"
@@ -654,48 +535,160 @@
       "featured": false
     },
     {
-      "id": "follow-the-fabs-part-5-texas",
-      "kicker": "CHIPS + CAREERS",
-      "headline": "Pick a college by following the fabs, Part 5: Terafab, TSMC Texas and Texas A&M",
-      "why_read": "The Texas installment of the fab-to-campus series you have been bookmarking.",
+      "id": "cloudflare-pingora-rust",
+      "kicker": "SYSTEMS",
+      "headline": "How Cloudflare replaced NGINX with Pingora, its own Rust proxy",
+      "why_read": "A durable case study in rewriting core infrastructure, and getting big efficiency wins from it.",
       "body": [
-        "Part 5 of @explorewildwood's series maps chip fabs to nearby universities, this time Terafab, TSMC's Texas plans and Texas A&M.",
-        "The idea is simple: students who study near a fab get internships, research ties and jobs. Part 3 covered Intel Oregon and Oregon State."
+        "A widely shared thread recaps Cloudflare's switch from NGINX to Pingora, its in-house Rust proxy, which handles more than a trillion requests a day on about a third of the CPU and memory.",
+        "Cloudflare has open-sourced Pingora, so the thread doubles as a pointer for anyone weighing a proxy rewrite of their own."
       ],
       "authors": [
-        "Explore (@explorewildwood)"
+        "Ishrat"
       ],
       "source": "x",
-      "source_label": "X (@explorewildwood)",
-      "source_url": "https://x.com/explorewildwood/status/2137031455553564698",
-      "discuss_url": "https://x.com/explorewildwood/status/2137031455553564698",
+      "source_label": "X (Ishrat)",
+      "source_url": "https://x.com/ishrratumar/status/2137400647066816566",
+      "discuss_url": "",
       "interests": [
-        "hardware",
-        "careers",
-        "texas"
+        "systems",
+        "open-source"
       ],
       "lead": false,
       "featured": false
     },
     {
-      "id": "clint-eastwood-tributes",
-      "kicker": "LIFE",
-      "headline": "Clint Eastwood, actor and Oscar-winning director, has died at 96",
-      "why_read": "The tributes you retweeted have been, in @KLSouth's words, \"well-done, and in good taste.\"",
+      "id": "lockfree-mental-model",
+      "kicker": "SYSTEMS",
+      "headline": "Lockfree programming: a mental model instead of \"stay away\"",
+      "why_read": "A friendly, framework-first take on a topic most engineers are told to avoid.",
       "body": [
-        "Clint Eastwood, the tough-guy star who became an Oscar-winning director, has died at 96, Reuters and NPR reported.",
-        "@KLSouth, who says he rarely cares about celebrity deaths, wrote that Eastwood was different and shared one tribute he liked, titled \"The last ride.\""
+        "xorvoid wrote this while helping a friend build a lockfree data structure, pushing back on the internet's habit of calling the topic too complex and scary.",
+        "The essay argues every unfamiliar idea feels scary until people find the right framing, and offers one for reasoning about concurrent memory. A good read before you reach for atomics."
       ],
       "authors": [
-        "@KLSouth",
-        "Reuters"
+        "xorvoid"
+      ],
+      "source": "hn",
+      "source_label": "xorvoid",
+      "source_url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "discuss_url": "https://news.ycombinator.com/item?id=51069475",
+      "interests": [
+        "systems"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "mit-bacteria-plastic-protein",
+      "kicker": "BIOTECH",
+      "headline": "MIT engineers turn plastic waste into vitamins and protein with a soil bacterium",
+      "why_read": "A plastic-recycling story that ends in a protein bar.",
+      "body": [
+        "MIT engineers taught a soil bacterium to turn broken-down plastic waste into vitamins and protein, then mixed the result into a demo protein bar.",
+        "It's early-stage, but it points to plastic waste as a feedstock for useful biochemistry rather than landfill."
+      ],
+      "authors": [
+        "@theancientsky"
+      ],
+      "source": "x",
+      "source_label": "X (The Ancient Sky)",
+      "source_url": "https://x.com/theancientsky/status/2137888939230761303",
+      "discuss_url": "",
+      "interests": [
+        "science"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "glp1-slow-ageing",
+      "kicker": "HEALTH",
+      "headline": "Weight-loss drugs could slow ageing itself, scientists say",
+      "why_read": "GLP-1 drugs are in nearly one in ten UK homes, and researchers think their effects may go beyond weight.",
+      "body": [
+        "The Guardian reports growing research that GLP-1 drugs like Mounjaro, Wegovy and Ozempic may slow biological ageing, not just help with glucose, weight and heart risk. \"There's very, very good evidence now in animals that GLP-1s have effects on life expectancy that are independent of their effect on body mass,\" said Richard Faragher of the University of Brighton.",
+        "Scientists are still working out the mechanism, and the strongest evidence so far is in animals."
+      ],
+      "authors": [
+        "The Guardian"
       ],
       "source": "web",
-      "source_label": "Reuters",
-      "source_url": "https://www.reuters.com/business/media-telecom/clint-eastwood-famed-tough-guy-actor-oscar-winning-director-dies-96-2026-12-23/",
-      "discuss_url": "https://x.com/KLSouth/status/2137072386230894807",
+      "source_label": "The Guardian",
+      "source_url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
+      "discuss_url": "https://news.ycombinator.com/item?id=51101638",
+      "interests": [
+        "health",
+        "science"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "mosquito-magnet-festival",
+      "kicker": "LAUGHTER",
+      "headline": "Blood, sweat and beers: scientists ran a mosquito lab at a music festival",
+      "why_read": "A real peer-reviewed paper about why some people are mosquito magnets, run at a festival.",
+      "body": [
+        "In the \"Mosquito Magnet Trial,\" Radboud researchers set up a pop-up lab at Lowlands Festival in the Netherlands. Festivalgoers put an arm next to a perforated cage where mosquitoes could smell but not bite, choosing between the arm and a sugar feeder.",
+        "Researchers correlated attraction with questionnaires on hygiene, diet and festival behavior, plus skin-microbe swabs. The paper is in PLOS Neglected Tropical Diseases, and HN loved the title."
+      ],
+      "authors": [
+        "Sara Lynn Blanken",
+        "et al."
+      ],
+      "source": "web",
+      "source_label": "PLOS NTDs",
+      "source_url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+      "discuss_url": "https://news.ycombinator.com/item?id=51092939",
+      "interests": [
+        "science",
+        "life"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "public-domain-2027",
+      "kicker": "CULTURE",
+      "headline": "What enters the public domain on Jan. 1, 2027",
+      "why_read": "Your new-year reading and remix list, free to use.",
+      "body": [
+        "The Public Domain Review's annual countdown covers the three main copyright rules: in the US, films and books published in 1931 become free to use, and many countries free works by people who died in 1956.",
+        "It's a festive daily reveal of highlights, worth bookmarking before New Year's."
+      ],
+      "authors": [
+        "The Public Domain Review"
+      ],
+      "source": "web",
+      "source_label": "The Public Domain Review",
+      "source_url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "discuss_url": "https://news.ycombinator.com/item?id=51092981",
       "interests": [
         "life"
+      ],
+      "lead": false,
+      "featured": false
+    },
+    {
+      "id": "taylor-larimore-boglehead",
+      "kicker": "KINDNESS",
+      "headline": "Taylor Larimore, creator of the Boglehead three-fund portfolio, has died",
+      "why_read": "The person behind the simplest good investing advice on the internet, remembered as you plan your own next chapter.",
+      "body": [
+        "Cullen Roche, in a post Anand retweeted, noted that Taylor Larimore, the creator of the Boglehead three-fund portfolio, passed away last week.",
+        "His approach of total US stock, total international stock and total bonds made low-cost investing approachable for millions. On the same theme, Ben Dicken's nudge to make 2027 the year you read 100 research papers is a nice way to keep sharpening your mind."
+      ],
+      "authors": [
+        "@cullenroche"
+      ],
+      "source": "x",
+      "source_label": "X (via @indrayam RT)",
+      "source_url": "https://x.com/indrayam/status/2137773086011425150",
+      "discuss_url": "https://x.com/indrayam/status/2137741913763750095",
+      "interests": [
+        "life",
+        "economics"
       ],
       "lead": false,
       "featured": false
